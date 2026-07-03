@@ -1,6 +1,6 @@
 import {Fragment, useState} from 'react';
 
-import {CodeBlock} from '@sentry/scraps/code';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {StructuredEventData} from 'sentry/components/structuredEventData';

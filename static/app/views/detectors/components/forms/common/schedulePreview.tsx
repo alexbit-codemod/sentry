@@ -2,8 +2,8 @@ import {Fragment, useEffect, useRef, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Container} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {CheckInPlaceholder} from 'sentry/components/checkInTimeline/checkInPlaceholder';
 import {CheckInTimeline} from 'sentry/components/checkInTimeline/checkInTimeline';

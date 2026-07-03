@@ -2,9 +2,10 @@ import {Fragment, useCallback, useEffect, useMemo} from 'react';
 import {forceCheck} from 'react-lazyload';
 import styled from '@emotion/styled';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {TabList} from '@sentry/scraps/tabs';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {TabList} from '@sentry/scraps/tabs/tabList';
 
 import {fetchTagValues} from 'sentry/actionCreators/tags';
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';

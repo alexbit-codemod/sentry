@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import {useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';

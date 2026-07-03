@@ -16,14 +16,13 @@ import {mergeRefs} from '@react-aria/utils';
 import {useComboBoxState, type ComboBoxState} from '@react-stately/combobox';
 import type {CollectionChildren, Key, KeyboardEvent} from '@react-types/shared';
 
-import {
-  getDisabledOptions,
-  getHiddenOptions,
-  ListBox,
-} from '@sentry/scraps/compactSelect';
-import type {SelectKey, SelectOptionOrSectionWithKey} from '@sentry/scraps/compactSelect';
-import {Input, useAutosizeInput} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
+import type {SelectKey} from '@sentry/scraps/compactSelect/compactSelect';
+import {ListBox} from '@sentry/scraps/compactSelect/listBox';
+import type {SelectOptionOrSectionWithKey} from '@sentry/scraps/compactSelect/types';
+import {getDisabledOptions, getHiddenOptions} from '@sentry/scraps/compactSelect/utils';
+import {Input} from '@sentry/scraps/input/input';
+import {useAutosizeInput} from '@sentry/scraps/input/useAutosizeInput';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Overlay} from 'sentry/components/overlay';

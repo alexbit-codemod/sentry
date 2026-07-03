@@ -1,7 +1,9 @@
 import styled from '@emotion/styled';
 
-import type {ButtonProps, LinkButtonProps} from '@sentry/scraps/button';
-import {Button, LinkButton} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import {Button} from '@sentry/scraps/button/button';
+import type {LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 interface FooterWithButtonsProps {
   buttonText: string;

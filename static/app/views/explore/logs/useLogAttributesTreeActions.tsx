@@ -1,6 +1,6 @@
 import {useCallback} from 'react';
 
-import type {MenuItemProps} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
 import {t} from 'sentry/locale';
 import type {AttributesTreeContent} from 'sentry/views/explore/components/traceItemAttributes/attributesTree';
 import {OurLogKnownFieldKey} from 'sentry/views/explore/logs/types';

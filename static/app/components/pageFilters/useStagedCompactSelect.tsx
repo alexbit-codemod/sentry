@@ -3,13 +3,13 @@ import {isAppleDevice, isMac} from '@react-aria/utils';
 
 import type {
   MultipleSelectProps,
-  SearchMatchResult,
   SelectKey,
   SelectOption,
   SelectOptionOrSection,
   SelectSection,
-} from '@sentry/scraps/compactSelect';
-import {Grid} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import type {SearchMatchResult} from '@sentry/scraps/compactSelect/types';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {fzf} from 'sentry/utils/search/fzf';
 

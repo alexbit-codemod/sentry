@@ -1,6 +1,6 @@
-import {SentryAppAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Link} from '@sentry/scraps/link/link';
 
 import {
   addErrorMessage,

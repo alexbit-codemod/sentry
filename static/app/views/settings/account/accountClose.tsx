@@ -1,9 +1,10 @@
 import {useEffect, useRef, useState} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
-import {Text} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Text} from '@sentry/scraps/text/text';
 
 import {addErrorMessage, addLoadingMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';

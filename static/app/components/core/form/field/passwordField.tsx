@@ -1,6 +1,6 @@
 import {useState} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {InputField} from '@sentry/scraps/form/field/inputField';
 
 import {IconHide} from 'sentry/icons/iconHide';

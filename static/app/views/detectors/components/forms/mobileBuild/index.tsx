@@ -1,7 +1,7 @@
 import {useCallback, useContext} from 'react';
 import {useTheme} from '@emotion/react';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {FormContext} from 'sentry/components/forms/formContext';
 import {PreprodSearchBar} from 'sentry/components/preprod/preprodSearchBar';

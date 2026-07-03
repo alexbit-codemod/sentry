@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
 import type {DateTimeObject} from 'sentry/components/charts/utils';
 import {Count} from 'sentry/components/count';

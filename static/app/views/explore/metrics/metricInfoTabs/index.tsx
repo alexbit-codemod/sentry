@@ -1,5 +1,7 @@
-import {Flex} from '@sentry/scraps/layout';
-import {TabList, TabPanels, TabStateProvider} from '@sentry/scraps/tabs';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {TabStateProvider} from '@sentry/scraps/tabs/tabs';
 
 import {t} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';

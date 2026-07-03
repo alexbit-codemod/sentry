@@ -1,15 +1,15 @@
 import {useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {FeedbackActions} from 'sentry/components/feedback/feedbackItem/feedbackActions';
 import {FeedbackShortId} from 'sentry/components/feedback/feedbackItem/feedbackShortId';
 import {FeedbackViewers} from 'sentry/components/feedback/feedbackItem/feedbackViewers';
 import {ExternalIssueList} from 'sentry/components/group/externalIssuesList';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

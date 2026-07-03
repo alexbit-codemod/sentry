@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {findBestThread} from 'sentry/components/events/interfaces/threads/threadSelector/findBestThread';
 import {getThreadException} from 'sentry/components/events/interfaces/threads/threadSelector/getThreadException';

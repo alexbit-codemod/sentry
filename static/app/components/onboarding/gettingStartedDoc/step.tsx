@@ -2,8 +2,9 @@ import type React from 'react';
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex, Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {ContentBlocksRenderer} from 'sentry/components/onboarding/gettingStartedDoc/contentBlocks/renderer';
 import {StepIndexProvider} from 'sentry/components/onboarding/gettingStartedDoc/selectedCodeTabContext';
@@ -11,7 +12,7 @@ import {
   StepType,
   type OnboardingStep,
 } from 'sentry/components/onboarding/gettingStartedDoc/types';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 
 export const StepTitles: Record<StepType, string> = {

@@ -1,6 +1,6 @@
 import {render, screen, userEvent} from 'sentry-test/reactTestingLibrary';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {Collapsible} from 'sentry/components/collapsible';
 

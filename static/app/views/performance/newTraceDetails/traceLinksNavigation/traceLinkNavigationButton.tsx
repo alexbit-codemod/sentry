@@ -1,10 +1,10 @@
 import {useMemo} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {normalizeDateTimeParams} from 'sentry/components/pageFilters/parse';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t, tct} from 'sentry/locale';
 import {useLocation} from 'sentry/utils/useLocation';
 import {useOrganization} from 'sentry/utils/useOrganization';

@@ -2,8 +2,8 @@ import {Fragment, useCallback, useEffect, useMemo, useRef, useState} from 'react
 import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 
-import {ExternalLink} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {AssignableEntity} from 'sentry/components/assigneeSelectorDropdown';
 import {FieldHelp} from 'sentry/components/forms/fieldGroup/fieldHelp';

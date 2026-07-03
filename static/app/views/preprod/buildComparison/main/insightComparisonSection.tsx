@@ -1,7 +1,8 @@
 import {useMemo, useState} from 'react';
 
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {t} from 'sentry/locale';
 import {FileInsightItemDiffTable} from 'sentry/views/preprod/buildComparison/main/insights/fileInsightDiffTable';

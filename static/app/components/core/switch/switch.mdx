@@ -2,7 +2,7 @@
 title: Switch
 description: Switches are toggle controls that allow users to quickly switch between two possible states.
 category: forms
-source: '@sentry/scraps/switch'
+source: '@sentry/scraps/switch/switch'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/switch/switch.tsx
@@ -17,12 +17,12 @@ resources:
 import {useState} from 'react';
 
 import {Flex, Stack} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
-import {Text} from '@sentry/scraps/text';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Text} from '@sentry/scraps/text/text';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/switch');
+export const documentation = import('!!type-loader!@sentry/scraps/switch/switch');
 
 To create a basic switch, use the `<Switch>` component with `checked` and `onChange` props. The switch doesn't include a label, so you'll need to provide your own accompanying label using HTML `<label>` element for accessibility.
 

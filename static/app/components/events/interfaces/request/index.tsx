@@ -1,11 +1,11 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
-import {Text} from '@sentry/scraps/text';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
+import {Text} from '@sentry/scraps/text/text';
 
 import {ClippedBox} from 'sentry/components/clippedBox';
 import ErrorBoundary from 'sentry/components/errorBoundary';
@@ -17,7 +17,7 @@ import {
   type KeyValueDataContentProps,
 } from 'sentry/components/keyValueData';
 import {Truncate} from 'sentry/components/truncate';
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t, tct} from 'sentry/locale';
 import type {EntryRequest, Event} from 'sentry/types/event';
 import {EntryType} from 'sentry/types/event';

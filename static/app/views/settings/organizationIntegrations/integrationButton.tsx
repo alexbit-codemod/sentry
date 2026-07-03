@@ -1,8 +1,8 @@
 import {useContext} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import type {Integration} from 'sentry/types/integrations';
 import {useOrganization} from 'sentry/utils/useOrganization';
 import {AddIntegrationButton} from 'sentry/views/settings/organizationIntegrations/addIntegrationButton';

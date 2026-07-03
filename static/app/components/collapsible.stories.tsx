@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {Collapsible} from 'sentry/components/collapsible';
 import * as Storybook from 'sentry/stories';

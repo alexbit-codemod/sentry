@@ -1,9 +1,9 @@
 import {useEffect, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Input} from '@sentry/scraps/input';
-import {Slider} from '@sentry/scraps/slider';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Input} from '@sentry/scraps/input/input';
+import {Slider} from '@sentry/scraps/slider/slider';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';

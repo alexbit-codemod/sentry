@@ -1,6 +1,6 @@
 import {useEffect} from 'react';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import {t} from 'sentry/locale';
 import {useMembers} from 'sentry/utils/useMembers';

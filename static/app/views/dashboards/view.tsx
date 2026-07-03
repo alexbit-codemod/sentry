@@ -1,6 +1,6 @@
 import {useEffect} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {updateDashboardVisit} from 'sentry/actionCreators/dashboards';
 import Feature from 'sentry/components/acl/feature';

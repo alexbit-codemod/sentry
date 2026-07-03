@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {OnboardingConfig} from 'sentry/components/onboarding/gettingStartedDoc/types';
 import {StepType} from 'sentry/components/onboarding/gettingStartedDoc/types';

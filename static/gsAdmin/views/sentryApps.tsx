@@ -1,7 +1,7 @@
-import {SentryAppAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
 import {PageHeader} from 'admin/components/pageHeader';
 import ResultGrid from 'admin/components/resultGrid';

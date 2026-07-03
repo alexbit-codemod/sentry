@@ -1,5 +1,5 @@
-import type {LinkButtonProps} from '@sentry/scraps/button';
-import {LinkButton} from '@sentry/scraps/button';
+import type {LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {useOrganization} from 'sentry/utils/useOrganization';
 import {makeAlertsPathname} from 'sentry/views/alerts/pathnames';

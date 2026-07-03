@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {ExportProfileButton} from 'sentry/components/profiling/exportProfileButton';
 import {t, tct} from 'sentry/locale';

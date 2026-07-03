@@ -1,9 +1,10 @@
 import {Fragment, useEffect, useState} from 'react';
 import type {Location} from 'history';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

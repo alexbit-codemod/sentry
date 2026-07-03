@@ -1,8 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import type {PromptResponse} from 'sentry/actionCreators/prompts';
 import {
@@ -10,7 +11,8 @@ import {
   promptsUpdate,
   usePromptsCheck,
 } from 'sentry/actionCreators/prompts';
-import {IconClose, IconEdit} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t} from 'sentry/locale';
 import type {Project} from 'sentry/types/project';
 import {promptIsDismissed} from 'sentry/utils/promptIsDismissed';

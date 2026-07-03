@@ -1,6 +1,6 @@
 import {useTheme} from '@emotion/react';
 
-import {IconUser} from 'sentry/icons';
+import {IconUser} from 'sentry/icons/iconUser';
 import {formatAbbreviatedNumber} from 'sentry/utils/formatters';
 
 export function UserCell({value}: {value: number}) {

@@ -1,6 +1,7 @@
 import {Fragment} from 'react';
 
-import {Container, Flex} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {AutofixStartBox} from 'sentry/components/events/autofix/autofixStartBox';
 import {AutofixSteps} from 'sentry/components/events/autofix/autofixSteps';

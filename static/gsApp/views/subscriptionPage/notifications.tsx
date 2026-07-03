@@ -3,11 +3,12 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import isEqual from 'lodash/isEqual';
 
-import {AlertLink} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
-import {Text} from '@sentry/scraps/text';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Select} from '@sentry/scraps/select/select';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   addErrorMessage,
@@ -20,7 +21,8 @@ import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {PanelBody} from 'sentry/components/panels/panelBody';
 import {Redirect} from 'sentry/components/redirect';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
-import {IconCheckmark, IconInfo} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconInfo} from 'sentry/icons/iconInfo';
 import {t} from 'sentry/locale';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';
 import {useApiQuery} from 'sentry/utils/queryClient';

@@ -1,6 +1,6 @@
 import {MarkLine} from 'sentry/components/charts/components/markLine';
 import {t} from 'sentry/locale';
-import type {Theme} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 interface Props {
   theme: Theme;

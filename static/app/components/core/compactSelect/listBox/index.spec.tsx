@@ -1,6 +1,6 @@
 import {render, screen, userEvent, waitFor} from 'sentry-test/reactTestingLibrary';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 
 describe('ListBox', () => {
   it('does not reserve scrollbar gutter if the list never overflowed', async () => {

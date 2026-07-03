@@ -1,8 +1,8 @@
 import {Component} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

@@ -1,12 +1,16 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Select} from '@sentry/scraps/select/select';
 
 import {components} from 'sentry/components/forms/controls/reactSelectWrapper';
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';
-import {IconGraph, IconMarkdown, IconNumber, IconSettings, IconTable} from 'sentry/icons';
+import {IconGraph} from 'sentry/icons/iconGraph';
+import {IconMarkdown} from 'sentry/icons/iconMarkdown';
+import {IconNumber} from 'sentry/icons/iconNumber';
+import {IconSettings} from 'sentry/icons/iconSettings';
+import {IconTable} from 'sentry/icons/iconTable';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {WidgetBuilderVersion} from 'sentry/utils/analytics/dashboardsAnalyticsEvents';

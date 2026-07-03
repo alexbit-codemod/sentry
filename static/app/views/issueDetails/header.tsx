@@ -3,10 +3,11 @@ import styled from '@emotion/styled';
 import type {LocationDescriptor} from 'history';
 import omit from 'lodash/omit';
 
-import {Badge, FeatureBadge} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {TabList} from '@sentry/scraps/tabs';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {TabList} from '@sentry/scraps/tabs/tabList';
 
 import {GuideAnchor} from 'sentry/components/assistant/guideAnchor';
 import {Breadcrumbs} from 'sentry/components/breadcrumbs';
@@ -17,7 +18,7 @@ import {GroupTitle} from 'sentry/components/groupTitle';
 import * as Layout from 'sentry/components/layouts/thirds';
 import {EnvironmentPageFilter} from 'sentry/components/pageFilters/environment/environmentPageFilter';
 import {ReplayCountBadge} from 'sentry/components/replays/replayCountBadge';
-import {IconChat} from 'sentry/icons';
+import {IconChat} from 'sentry/icons/iconChat';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

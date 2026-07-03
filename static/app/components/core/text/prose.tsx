@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {inlineCodeStyles} from '@sentry/scraps/code';
+import {inlineCodeStyles} from '@sentry/scraps/code/inlineCode';
 
 type ProsePropsWithChildren<T extends keyof HTMLElementTagNameMap = 'div'> = {
   as?: T;

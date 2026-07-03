@@ -1,9 +1,9 @@
 import {useCallback, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Grid} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {GuideAnchor} from 'sentry/components/assistant/guideAnchor';
 import {EventTags} from 'sentry/components/events/eventTags';

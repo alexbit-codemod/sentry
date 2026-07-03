@@ -2,7 +2,7 @@ import {useState} from 'react';
 import styled from '@emotion/styled';
 import omit from 'lodash/omit';
 
-import {InputGroup} from '@sentry/scraps/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import {FormField} from 'sentry/components/forms/formField';
 import {FormFieldControlState} from 'sentry/components/forms/formField/controlState';

@@ -7,7 +7,8 @@ import {
   ProfilingContextMenuItemButton,
   ProfilingContextMenuLayer,
 } from 'sentry/components/profiling/profilingContextMenu';
-import {IconCopy, IconOpen} from 'sentry/icons';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t, tct} from 'sentry/locale';
 import type {useContextMenu} from 'sentry/utils/profiling/hooks/useContextMenu';
 import type {SpanChartNode} from 'sentry/utils/profiling/spanChart';

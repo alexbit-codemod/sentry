@@ -4,9 +4,9 @@ import {isMac} from '@react-aria/utils';
 import {Item, Section} from '@react-stately/collections';
 import type {KeyboardEvent} from '@react-types/shared';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
-import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {DeviceName} from 'sentry/components/deviceName';
 import {

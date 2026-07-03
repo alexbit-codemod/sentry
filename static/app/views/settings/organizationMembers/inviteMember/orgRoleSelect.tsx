@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Radio} from '@sentry/scraps/radio';
+import {Radio} from '@sentry/scraps/radio/radio';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';

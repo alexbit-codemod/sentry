@@ -1,11 +1,12 @@
 import {Fragment} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Text} from '@sentry/scraps/text/text';
 
 import {AskSeerLabel} from 'sentry/components/searchQueryBuilder/askSeer/components';
 import {useSearchQueryBuilder} from 'sentry/components/searchQueryBuilder/context';
-import {IconSeer, IconThumb} from 'sentry/icons';
+import {IconSeer} from 'sentry/icons/iconSeer';
+import {IconThumb} from 'sentry/icons/iconThumb';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useOrganization} from 'sentry/utils/useOrganization';

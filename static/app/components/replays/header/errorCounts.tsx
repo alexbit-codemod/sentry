@@ -2,10 +2,10 @@ import {Fragment, useCallback, useMemo} from 'react';
 import styled from '@emotion/styled';
 import countBy from 'lodash/countBy';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {Badge} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {CountTooltipContent} from 'sentry/components/replays/countTooltipContent';
 import {t} from 'sentry/locale';

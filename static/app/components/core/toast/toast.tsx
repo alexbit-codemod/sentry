@@ -3,16 +3,19 @@ import * as Sentry from '@sentry/react';
 import classNames from 'classnames';
 import {motion, type HTMLMotionProps} from 'framer-motion';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {Indicator} from 'sentry/actionCreators/indicator';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconCheckmark, IconRefresh, IconWarning} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import {testableTransition} from 'sentry/utils/testableTransition';
-import type {Theme} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 interface ToastProps {
   indicator: Indicator;

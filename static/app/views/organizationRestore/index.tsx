@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import {Navigate} from 'react-router-dom';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {ApiForm} from 'sentry/components/forms/apiForm';

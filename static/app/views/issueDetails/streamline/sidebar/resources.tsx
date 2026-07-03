@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

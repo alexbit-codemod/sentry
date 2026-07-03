@@ -2,11 +2,12 @@ import React from 'react';
 import styled from '@emotion/styled';
 import {AnimatePresence, motion, type MotionNodeAnimationOptions} from 'framer-motion';
 
-import {Tag, type TagProps} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Grid, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {Tag, type TagProps} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {
@@ -18,7 +19,8 @@ import {
   type SeerRepoDefinition,
 } from 'sentry/components/events/autofix/types';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconCode, IconOpen} from 'sentry/icons';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 import {sanitizedMarkedNoHeadings} from 'sentry/utils/marked/marked';
 import {testableTransition} from 'sentry/utils/testableTransition';

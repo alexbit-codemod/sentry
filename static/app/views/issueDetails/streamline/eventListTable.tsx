@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {
@@ -12,7 +12,7 @@ import {
   GridResizer,
   GridRow,
 } from 'sentry/components/tables/gridEditable/styles';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t, tct} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {parseCursor} from 'sentry/utils/cursor';

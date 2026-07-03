@@ -1,11 +1,14 @@
 import styled from '@emotion/styled';
 
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {useDrawer} from 'sentry/components/globalDrawer';
-import {IconFocus, IconStack} from 'sentry/icons';
+import {IconFocus} from 'sentry/icons/iconFocus';
+import {IconStack} from 'sentry/icons/iconStack';
 import {t, tn} from 'sentry/locale';
 import {SupergroupDetailDrawer} from 'sentry/views/issueList/supergroups/supergroupDrawer';
 import type {SupergroupDetail} from 'sentry/views/issueList/supergroups/types';

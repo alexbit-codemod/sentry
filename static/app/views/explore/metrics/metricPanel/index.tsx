@@ -1,6 +1,6 @@
 import {useState} from 'react';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';

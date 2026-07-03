@@ -1,6 +1,6 @@
 import {Fragment, useCallback, useEffect, useMemo, useState, type ReactNode} from 'react';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {MultipleCheckbox} from 'sentry/components/forms/controls/multipleCheckbox';
 import {useCreateProjectRules} from 'sentry/components/onboarding/useCreateProjectRules';

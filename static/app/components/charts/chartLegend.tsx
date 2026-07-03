@@ -3,11 +3,11 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import {mergeRefs} from '@react-aria/utils';
 
-import type {SelectOption} from '@sentry/scraps/compactSelect';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 import type {SpaceSize} from 'sentry/utils/theme';

@@ -1,12 +1,13 @@
 import {useContext, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Tag, type TagProps} from '@sentry/scraps/badge';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Input} from '@sentry/scraps/input';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Tag, type TagProps} from '@sentry/scraps/badge/tag';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Input} from '@sentry/scraps/input/input';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {FormContext} from 'sentry/components/forms/formContext';
 import {t} from 'sentry/locale';

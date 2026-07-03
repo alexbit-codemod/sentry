@@ -1,8 +1,8 @@
 import type {CSSProperties} from 'react';
 import styled from '@emotion/styled';
 
-import type {Responsive} from '@sentry/scraps/layout';
-import {getRadius, rc} from '@sentry/scraps/layout';
+import type {Responsive} from '@sentry/scraps/layout/styles';
+import {getRadius, rc} from '@sentry/scraps/layout/styles';
 
 import type {RadiusSize} from 'sentry/utils/theme';
 

@@ -1,9 +1,9 @@
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {usePrompt} from 'sentry/actionCreators/prompts';
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {tct} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';
 

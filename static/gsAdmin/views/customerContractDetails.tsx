@@ -2,10 +2,10 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

@@ -1,4 +1,4 @@
-import {ProjectAvatar} from '@sentry/scraps/avatar';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
 
 import {
   CrumbContainer,

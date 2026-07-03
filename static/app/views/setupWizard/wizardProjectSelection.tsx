@@ -2,11 +2,12 @@ import {Fragment, useCallback, useEffect, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 import {PlatformIcon} from 'platformicons';
 
-import {OrganizationAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import {Input} from '@sentry/scraps/input';
-import {Stack} from '@sentry/scraps/layout';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Input} from '@sentry/scraps/input/input';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
@@ -15,7 +16,7 @@ import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {canCreateProject} from 'sentry/components/projects/canCreateProject';
 import {createablePlatforms} from 'sentry/data/platformPickerCategories';
 import {allPlatforms as platforms} from 'sentry/data/platforms';
-import {IconAdd} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
 import {t} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import type {Organization} from 'sentry/types/organization';

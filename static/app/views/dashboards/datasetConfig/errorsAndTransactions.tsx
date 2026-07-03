@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {doEventsRequest} from 'sentry/actionCreators/events';
 import type {ResponseMeta} from 'sentry/api';

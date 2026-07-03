@@ -1,11 +1,7 @@
 import {useState} from 'react';
 
-import {
-  Button,
-  LinkButton,
-  type ButtonProps,
-  type LinkButtonProps,
-} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button/linkButton';
 
 import type {Client} from 'sentry/api';
 import type {DATA_CATEGORY_INFO} from 'sentry/constants';

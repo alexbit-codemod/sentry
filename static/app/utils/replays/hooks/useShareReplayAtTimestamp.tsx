@@ -1,8 +1,8 @@
 import {useCallback, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Input} from '@sentry/scraps/input';
-import {Stack} from '@sentry/scraps/layout';
+import {Input} from '@sentry/scraps/input/input';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {RadioGroup} from 'sentry/components/forms/controls/radioGroup';

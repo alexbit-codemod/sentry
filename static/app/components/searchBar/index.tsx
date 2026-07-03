@@ -1,12 +1,12 @@
 import {useCallback, useEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import type {InputProps} from '@sentry/scraps/input';
-import {InputGroup} from '@sentry/scraps/input';
+import {Button} from '@sentry/scraps/button/button';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
-import {IconSearch} from 'sentry/icons';
 import {IconClose} from 'sentry/icons/iconClose';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 
 interface SearchBarProps extends Omit<InputProps, 'onChange'> {

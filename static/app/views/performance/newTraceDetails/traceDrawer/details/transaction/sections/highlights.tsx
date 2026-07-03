@@ -2,11 +2,11 @@ import {useMemo} from 'react';
 import styled from '@emotion/styled';
 import omit from 'lodash/omit';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {CopyToClipboardButton} from 'sentry/components/copyToClipboardButton';
 import {PAGE_URL_PARAM} from 'sentry/components/pageFilters/constants';
-import {IconGraph} from 'sentry/icons';
+import {IconGraph} from 'sentry/icons/iconGraph';
 import {t} from 'sentry/locale';
 import type {EventTransaction} from 'sentry/types/event';
 import type {Organization} from 'sentry/types/organization';

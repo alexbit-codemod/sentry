@@ -1,8 +1,9 @@
 import {useMemo, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex, Grid, type GridProps} from '@sentry/scraps/layout';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {NegativeSpaceContainer} from 'sentry/components/container/negativeSpaceContainer';

@@ -1,9 +1,10 @@
 import moment from 'moment-timezone';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Tag} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {t, tct} from 'sentry/locale';

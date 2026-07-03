@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {AdminConfirmationModal} from 'admin/components/adminConfirmationModal';
 import ResultGrid from 'admin/components/resultGrid';

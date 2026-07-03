@@ -5,8 +5,8 @@ import styled from '@emotion/styled';
 import {isString} from '@sentry/core';
 import type {Location} from 'history';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Tabs} from '@sentry/scraps/tabs';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import Feature from 'sentry/components/acl/feature';

@@ -1,7 +1,7 @@
 import {useState} from 'react';
 
-import {Flex} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {getKnownData} from 'sentry/components/events/contexts/utils';
 import {StructuredData} from 'sentry/components/structuredEventData';

@@ -1,6 +1,9 @@
 import {useCallback} from 'react';
 
-import {Container, Flex, Grid, Stack} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {useOrganization} from 'sentry/utils/useOrganization';
 import {type TraceMetric} from 'sentry/views/explore/metrics/metricQuery';

@@ -3,7 +3,7 @@ import {ThemeFixture} from 'sentry-fixture/theme';
 
 import {act, renderHook} from 'sentry-test/reactTestingLibrary';
 
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 
 import {useRenderToString} from './renderToString';
 

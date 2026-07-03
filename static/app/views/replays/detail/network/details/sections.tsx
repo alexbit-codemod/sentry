@@ -2,7 +2,7 @@ import type {MouseEvent} from 'react';
 import {useEffect, useMemo} from 'react';
 import queryString from 'query-string';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
 import {useReplayContext} from 'sentry/components/replays/replayContext';

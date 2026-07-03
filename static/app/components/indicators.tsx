@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 import {AnimatePresence} from 'framer-motion';
 
-import {Toast} from '@sentry/scraps/toast';
+import {Toast} from '@sentry/scraps/toast/toast';
 
 import {IndicatorStore} from 'sentry/stores/indicatorStore';
 import {useLegacyStore} from 'sentry/stores/useLegacyStore';

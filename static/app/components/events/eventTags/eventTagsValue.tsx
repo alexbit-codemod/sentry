@@ -1,4 +1,4 @@
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {DeviceName} from 'sentry/components/deviceName';
 import {AnnotatedText} from 'sentry/components/events/meta/annotatedText';

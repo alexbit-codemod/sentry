@@ -1,7 +1,7 @@
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {t} from 'sentry/locale';
 import {MODULE_DOC_LINK} from 'sentry/views/insights/browser/webVitals/settings';

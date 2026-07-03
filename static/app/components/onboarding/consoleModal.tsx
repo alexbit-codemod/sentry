@@ -2,10 +2,10 @@ import {Fragment, useEffect} from 'react';
 import {css} from '@emotion/react';
 import {PlatformIcon} from 'platformicons';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import ExternalLink from 'sentry/components/links/externalLink';

@@ -1,7 +1,7 @@
 import {Fragment, useState} from 'react';
 import type {Range} from 'react-date-range';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {DatePicker, DateRangePicker} from 'sentry/components/calendar';
 import * as Storybook from 'sentry/stories';

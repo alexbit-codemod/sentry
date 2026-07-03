@@ -1,13 +1,14 @@
 import {Fragment, useContext} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {useFrontendVersion} from 'sentry/components/frontendVersionContext';
 import Hook from 'sentry/components/hook';
-import {IconSentry, IconSentryPrideLogo} from 'sentry/icons';
+import {IconSentry} from 'sentry/icons/iconSentry';
+import {IconSentryPrideLogo} from 'sentry/icons/iconSentryPrideLogo';
 import type {SVGIconProps} from 'sentry/icons/svgIcon';
 import {t} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';

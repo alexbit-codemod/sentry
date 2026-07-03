@@ -2,8 +2,8 @@ import {Component, Fragment, useContext, useEffect} from 'react';
 import styled from '@emotion/styled';
 import type {Location, LocationDescriptor} from 'history';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {GuideAnchor} from 'sentry/components/assistant/guideAnchor';

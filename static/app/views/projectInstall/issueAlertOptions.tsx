@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {Input} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
+import {Input} from '@sentry/scraps/input/input';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Select} from '@sentry/scraps/select/select';
 
 import {RadioGroup} from 'sentry/components/forms/controls/radioGroup';
 import {t, tct} from 'sentry/locale';

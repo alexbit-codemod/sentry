@@ -4,10 +4,10 @@ import styled from '@emotion/styled';
 import dataConsentImage from 'sentry-images/spot/add-integration-provider.svg';
 import bannerStars from 'sentry-images/spot/ai-suggestion-banner-stars.svg';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {usePrompt} from 'sentry/actionCreators/prompts';
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {getOrganizationAge} from 'sentry/utils/getOrganizationAge';

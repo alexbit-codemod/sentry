@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Text} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Text} from '@sentry/scraps/text/text';
 
 import {List} from 'sentry/components/list';
 import {ListItem} from 'sentry/components/list/listItem';

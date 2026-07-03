@@ -2,7 +2,7 @@ import {useEffect, useState} from 'react';
 import type {Location} from 'history';
 import pick from 'lodash/pick';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {doSessionsRequest} from 'sentry/actionCreators/sessions';
 import {shouldFetchPreviousPeriod} from 'sentry/components/charts/utils';

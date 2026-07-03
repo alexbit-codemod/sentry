@@ -1,6 +1,7 @@
 import styled from '@emotion/styled';
 
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

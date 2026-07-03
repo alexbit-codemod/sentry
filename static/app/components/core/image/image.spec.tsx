@@ -2,7 +2,7 @@ import React from 'react';
 
 import {render, screen} from 'sentry-test/reactTestingLibrary';
 
-import {Image} from '@sentry/scraps/image';
+import {Image} from '@sentry/scraps/image/image';
 
 describe('Image', () => {
   it('forwards ref', () => {

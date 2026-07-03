@@ -1,10 +1,11 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Badge} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {
   addErrorMessage,
@@ -13,11 +14,12 @@ import {
 } from 'sentry/actionCreators/indicator';
 import {Card} from 'sentry/components/card';
 import {openConfirmModal} from 'sentry/components/confirm';
-import type {MenuItemProps} from 'sentry/components/dropdownMenu';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
 import {OnCallServiceForm} from 'sentry/components/notificationActions/forms/onCallServiceForm';
 import {SlackForm} from 'sentry/components/notificationActions/forms/slackForm';
-import {IconEllipsis, IconMail} from 'sentry/icons';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconMail} from 'sentry/icons/iconMail';
 import {t} from 'sentry/locale';
 import {PluginIcon} from 'sentry/plugins/components/pluginIcon';
 import type {

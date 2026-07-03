@@ -2,8 +2,8 @@ import {Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState} from 'r
 import styled from '@emotion/styled';
 import partition from 'lodash/partition';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Stack} from '@sentry/scraps/layout';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {useDrawer} from 'sentry/components/globalDrawer';

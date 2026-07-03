@@ -1,7 +1,7 @@
 import {useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   SearchQueryBuilderProvider,

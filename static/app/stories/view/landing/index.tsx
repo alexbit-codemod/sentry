@@ -6,13 +6,13 @@ import type {LocationDescriptor} from 'history';
 
 import heroImg from 'sentry-images/stories/landing/robopigeon.png';
 
-import type {LinkButtonProps} from '@sentry/scraps/button';
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import type {LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {Acronym} from 'sentry/stories/view/landing/acronym';
 import {StoryDarkModeProvider} from 'sentry/stories/view/useStoriesDarkMode';
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';

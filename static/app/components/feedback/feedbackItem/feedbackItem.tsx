@@ -18,7 +18,9 @@ import {TraceDataSection} from 'sentry/components/feedback/feedbackItem/traceDat
 import {KeyValueData} from 'sentry/components/keyValueData';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconChat, IconFire, IconTag} from 'sentry/icons';
+import {IconChat} from 'sentry/icons/iconChat';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconTag} from 'sentry/icons/iconTag';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

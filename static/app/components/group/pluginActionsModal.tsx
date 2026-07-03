@@ -1,7 +1,8 @@
 import {Component, Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {openModal} from 'sentry/actionCreators/modal';

@@ -4,12 +4,16 @@ import lowerFirst from 'lodash/lowerFirst';
 import {parseAsString, useQueryState} from 'nuqs';
 import {PlatformIcon, platforms} from 'platformicons';
 
-import {Tag} from '@sentry/scraps/badge';
-import {InlineCode} from '@sentry/scraps/code';
-import {Input} from '@sentry/scraps/input';
-import {Container, Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {InlineCode} from '@sentry/scraps/code/inlineCode';
+import {Input} from '@sentry/scraps/input/input';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Sticky} from 'sentry/components/sticky';
 import * as Icons from 'sentry/icons';

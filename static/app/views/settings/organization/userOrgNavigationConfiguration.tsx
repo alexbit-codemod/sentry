@@ -1,4 +1,4 @@
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 
 import {t} from 'sentry/locale';
 import {hasDynamicSamplingCustomFeature} from 'sentry/utils/dynamicSampling/features';

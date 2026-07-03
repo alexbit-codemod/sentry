@@ -2,8 +2,8 @@ import styled from '@emotion/styled';
 
 import replaysInlineOnboarding from 'sentry-images/spot/replay-onboarding-backend.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {PageBanner} from 'sentry/components/alerts/pageBanner';
 import {IconBroadcast} from 'sentry/icons/iconBroadcast';

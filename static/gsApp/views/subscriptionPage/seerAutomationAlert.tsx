@@ -1,11 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
 
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {useDismissAlert} from 'sentry/utils/useDismissAlert';

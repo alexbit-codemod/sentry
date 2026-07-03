@@ -2,8 +2,8 @@ import {Component} from 'react';
 import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 
-import {Select} from '@sentry/scraps/select';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Select} from '@sentry/scraps/select/select';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {Client} from 'sentry/api';
 import {IdBadge} from 'sentry/components/idBadge';

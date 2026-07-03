@@ -1,6 +1,6 @@
 import {DropdownButton} from 'sentry/components/dropdownButton';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {tn} from 'sentry/locale';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';
 import {keepPreviousData, useApiQuery} from 'sentry/utils/queryClient';

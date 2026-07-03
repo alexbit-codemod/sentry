@@ -2,7 +2,8 @@ import {Fragment, useEffect} from 'react';
 import {mutationOptions, useMutation, useQueryClient} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {AutoSaveForm, FieldGroup} from '@sentry/scraps/form';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

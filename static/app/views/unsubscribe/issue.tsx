@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {ApiForm} from 'sentry/components/forms/apiForm';
 import {HiddenField} from 'sentry/components/forms/fields/hiddenField';

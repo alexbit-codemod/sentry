@@ -3,14 +3,14 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {Location, LocationDescriptor} from 'history';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Link} from '@sentry/scraps/link/link';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {PanelTable} from 'sentry/components/panels/panelTable';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
 import {SortLink} from 'sentry/components/tables/gridEditable/sortLink';
-import {IconProfiling} from 'sentry/icons';
+import {IconProfiling} from 'sentry/icons/iconProfiling';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {trackAnalytics} from 'sentry/utils/analytics';

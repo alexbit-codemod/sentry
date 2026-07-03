@@ -6,8 +6,8 @@ import color from 'color';
 import type {LineSeriesOption, TooltipComponentOption} from 'echarts';
 import moment from 'moment-timezone';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import Feature from 'sentry/components/acl/feature';
 import {OnDemandMetricAlert} from 'sentry/components/alerts/onDemandMetricAlert';
@@ -34,7 +34,10 @@ import {parseStatsPeriod} from 'sentry/components/pageFilters/parse';
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconCheckmark, IconClock, IconFire, IconWarning} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import type {DateString} from 'sentry/types/core';
 import type {Series} from 'sentry/types/echarts';

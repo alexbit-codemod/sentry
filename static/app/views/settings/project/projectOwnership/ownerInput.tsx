@@ -1,9 +1,9 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {Client} from 'sentry/api';

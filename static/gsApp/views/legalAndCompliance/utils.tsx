@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {tct} from 'sentry/locale';

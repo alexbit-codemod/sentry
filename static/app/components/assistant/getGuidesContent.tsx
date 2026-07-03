@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {GuidesContent} from 'sentry/components/assistant/types';
 import {t, tct} from 'sentry/locale';

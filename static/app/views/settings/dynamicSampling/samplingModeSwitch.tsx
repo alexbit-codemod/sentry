@@ -1,7 +1,7 @@
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Switch} from '@sentry/scraps/switch';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t, tct} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';

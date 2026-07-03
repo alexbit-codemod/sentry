@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 
 interface MenuProps extends React.DetailedHTMLProps<
   React.HTMLAttributes<HTMLDivElement>,

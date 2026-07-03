@@ -2,7 +2,8 @@ import type React from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {CircleIndicator} from 'sentry/components/circleIndicator';
 import {Hovercard} from 'sentry/components/hovercard';

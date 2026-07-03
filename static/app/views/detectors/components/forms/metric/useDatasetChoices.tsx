@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 
 import {t} from 'sentry/locale';
 import type {SelectValue} from 'sentry/types/core';

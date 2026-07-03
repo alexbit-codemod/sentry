@@ -2,10 +2,12 @@ import styled from '@emotion/styled';
 
 import tracingTelescopeImg from 'sentry-images/spot/tracing-telescope.svg';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Image} from '@sentry/scraps/image';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Image} from '@sentry/scraps/image/image';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Access} from 'sentry/components/acl/access';
 import {t} from 'sentry/locale';

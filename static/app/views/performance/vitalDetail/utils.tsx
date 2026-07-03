@@ -1,6 +1,8 @@
 import type {Theme} from '@emotion/react';
 
-import {IconHappy, IconMeh, IconSad} from 'sentry/icons';
+import {IconHappy} from 'sentry/icons/iconHappy';
+import {IconMeh} from 'sentry/icons/iconMeh';
+import {IconSad} from 'sentry/icons/iconSad';
 import {WebVital} from 'sentry/utils/fields';
 import {Browser} from 'sentry/utils/performance/vitals/constants';
 

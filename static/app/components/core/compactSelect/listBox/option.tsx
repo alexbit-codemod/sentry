@@ -6,15 +6,15 @@ import {mergeRefs} from '@react-aria/utils';
 import type {ListState} from '@react-stately/list';
 import type {Node} from '@react-types/shared';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {LeadWrap} from '@sentry/scraps/compactSelect';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {LeadWrap} from '@sentry/scraps/compactSelect/styles';
 import {
   InnerWrap,
   MenuListItem,
   type MenuListItemProps,
-} from '@sentry/scraps/menuListItem';
+} from '@sentry/scraps/menuListItem/menuListItem';
 
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 
 export interface ListBoxOptionProps extends AriaOptionProps {
   item: Node<any>;

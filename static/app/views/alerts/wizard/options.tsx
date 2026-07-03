@@ -1,6 +1,6 @@
 import mapValues from 'lodash/mapValues';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 
 import {STATIC_FIELD_TAGS_WITHOUT_TRANSACTION_FIELDS} from 'sentry/components/events/searchBarFieldConstants';
 import {t} from 'sentry/locale';

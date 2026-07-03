@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {addLoadingMessage} from 'sentry/actionCreators/indicator';
 import {

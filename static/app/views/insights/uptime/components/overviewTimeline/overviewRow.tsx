@@ -3,10 +3,12 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import pick from 'lodash/pick';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Link, type LinkProps} from '@sentry/scraps/link';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link, type LinkProps} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {CheckInPlaceholder} from 'sentry/components/checkInTimeline/checkInPlaceholder';
 import {CheckInTimeline} from 'sentry/components/checkInTimeline/checkInTimeline';
@@ -14,7 +16,10 @@ import type {TimeWindowConfig} from 'sentry/components/checkInTimeline/types';
 import {ActorBadge} from 'sentry/components/idBadge/actorBadge';
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconClock, IconStats, IconTimer, IconUser} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconStats} from 'sentry/icons/iconStats';
+import {IconTimer} from 'sentry/icons/iconTimer';
+import {IconUser} from 'sentry/icons/iconUser';
 import {IconDefaultsProvider} from 'sentry/icons/useIconDefaults';
 import {t, tn} from 'sentry/locale';
 import type {UptimeDetector} from 'sentry/types/workflowEngine/detectors';

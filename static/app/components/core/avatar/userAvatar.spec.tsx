@@ -2,7 +2,7 @@ import {UserFixture} from 'sentry-fixture/user';
 
 import {act, render, screen, waitFor} from 'sentry-test/reactTestingLibrary';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import type {AvatarUser} from 'sentry/types/user';
 

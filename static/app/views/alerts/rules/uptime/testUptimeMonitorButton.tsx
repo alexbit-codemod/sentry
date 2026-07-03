@@ -1,6 +1,6 @@
 import {useCallback} from 'react';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {t} from 'sentry/locale';

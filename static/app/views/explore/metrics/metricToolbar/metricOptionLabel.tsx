@@ -1,4 +1,4 @@
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 
 import type {TraceMetricTypeValue} from 'sentry/views/explore/metrics/types';
 

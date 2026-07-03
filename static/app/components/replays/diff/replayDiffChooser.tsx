@@ -1,6 +1,8 @@
 import styled from '@emotion/styled';
 
-import {TabList, TabPanels, TabStateProvider} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {TabStateProvider} from '@sentry/scraps/tabs/tabs';
 
 import {ReplayMutationTree} from 'sentry/components/replays/diff/replayMutationTree';
 import {ReplaySideBySideImageDiff} from 'sentry/components/replays/diff/replaySideBySideImageDiff';

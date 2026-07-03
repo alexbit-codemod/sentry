@@ -3,11 +3,12 @@ import {PlatformIcon} from 'platformicons';
 
 import onboardingImg from 'sentry-images/spot/onboarding-preview.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {OnboardingPanel} from 'sentry/components/onboardingPanel';
-import {IconGlobe, IconTerminal} from 'sentry/icons';
+import {IconGlobe} from 'sentry/icons/iconGlobe';
+import {IconTerminal} from 'sentry/icons/iconTerminal';
 import {t} from 'sentry/locale';
 
 import {platformGuides, type SupportedPlatform} from './upsertPlatformGuides';

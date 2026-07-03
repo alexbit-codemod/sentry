@@ -9,7 +9,7 @@ import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import {TourAction, TourGuide} from 'sentry/components/tours/components';
 import {StartTourModal, startTourModalCss} from 'sentry/components/tours/startTour';
 import {useMutateAssistant} from 'sentry/components/tours/useAssistant';
-import {IconLab} from 'sentry/icons';
+import {IconLab} from 'sentry/icons/iconLab';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {isActiveSuperuser} from 'sentry/utils/isActiveSuperuser';

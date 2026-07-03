@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ActorAvatar} from '@sentry/scraps/avatar';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
 
 import {Count} from 'sentry/components/count';
 import {GroupMetaRow} from 'sentry/components/groupMetaRow';
@@ -12,7 +12,7 @@ import {PanelHeader} from 'sentry/components/panels/panelHeader';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {IconWrapper} from 'sentry/components/sidebarSection';
 import {GroupChart} from 'sentry/components/stream/groupChart';
-import {IconUser} from 'sentry/icons';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t, tn} from 'sentry/locale';
 import type {Group} from 'sentry/types/group';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

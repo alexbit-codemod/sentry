@@ -4,20 +4,21 @@ import {mergeProps} from '@react-aria/utils';
 import {useQuery} from '@tanstack/react-query';
 import type {DistributedOmit} from 'type-fest';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {
   CompactSelect,
   type SelectOption,
   type SingleSelectProps,
-} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import type {ControlProps} from '@sentry/scraps/select';
-import {Select} from '@sentry/scraps/select';
+import type {ControlProps} from '@sentry/scraps/select/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import {Client} from 'sentry/api';
 import {FormField} from 'sentry/components/forms/formField';
-import {IconAdd, IconDelete} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {isEmptyObject} from 'sentry/utils/object/isEmptyObject';

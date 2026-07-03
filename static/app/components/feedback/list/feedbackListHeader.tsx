@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {FeedbackListBulkSelection} from 'sentry/components/feedback/list/feedbackListBulkSelection';
 import {MailboxPicker} from 'sentry/components/feedback/list/mailboxPicker';
@@ -10,7 +10,7 @@ import {useFeedbackCache} from 'sentry/components/feedback/useFeedbackCache';
 import {useFeedbackHasNewItems} from 'sentry/components/feedback/useFeedbackHasNewItems';
 import {useFeedbackQueryKeys} from 'sentry/components/feedback/useFeedbackQueryKeys';
 import {useMailbox} from 'sentry/components/feedback/useMailbox';
-import {IconRefresh} from 'sentry/icons';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
 import {t} from 'sentry/locale';
 import type {useListItemCheckboxContext} from 'sentry/utils/list/useListItemCheckboxState';
 

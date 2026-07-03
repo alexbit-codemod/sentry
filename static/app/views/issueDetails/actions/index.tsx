@@ -3,8 +3,8 @@ import {Fragment, useMemo} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {bulkDelete, bulkUpdate} from 'sentry/actionCreators/group';
 import {
@@ -22,13 +22,11 @@ import {renderArchiveReason} from 'sentry/components/archivedBox';
 import {openConfirmModal} from 'sentry/components/confirm';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import {renderResolutionReason} from 'sentry/components/resolutionBox';
-import {
-  IconCheckmark,
-  IconEllipsis,
-  IconSubscribed,
-  IconUnsubscribed,
-  IconUpload,
-} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconSubscribed} from 'sentry/icons/iconSubscribed';
+import {IconUnsubscribed} from 'sentry/icons/iconUnsubscribed';
+import {IconUpload} from 'sentry/icons/iconUpload';
 import {t} from 'sentry/locale';
 import {GroupStore} from 'sentry/stores/groupStore';
 import {IssueListCacheStore} from 'sentry/stores/IssueListCacheStore';

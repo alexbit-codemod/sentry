@@ -1,9 +1,9 @@
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import InputField from 'sentry/components/deprecatedforms/inputField';
 import {withFormContext} from 'sentry/components/deprecatedforms/withFormContext';
-import {IconQuestion} from 'sentry/icons';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
 import {defined} from 'sentry/utils';
 
 type Props = InputField['props'];

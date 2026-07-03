@@ -1,8 +1,8 @@
 import type {Dispatch, SetStateAction} from 'react';
 
-import {InputGroup} from '@sentry/scraps/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
-import {IconSearch} from 'sentry/icons';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 
 interface Props {

@@ -1,14 +1,15 @@
 import {Fragment} from 'react';
 
-import {AlertLink} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {Confirm} from 'sentry/components/confirm';
 import {PanelTable} from 'sentry/components/panels/panelTable';
 import {TextCopyInput} from 'sentry/components/textCopyInput';
-import {IconAdd, IconDelete} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {SettingsPageHeader} from 'sentry/views/settings/components/settingsPageHeader';

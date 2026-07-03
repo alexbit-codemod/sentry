@@ -2,10 +2,11 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import {parseAsStringEnum, useQueryState} from 'nuqs';
 
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Radio} from '@sentry/scraps/radio';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Text} from '@sentry/scraps/text/text';
 
 import Hook from 'sentry/components/hook';
 import {t, tct} from 'sentry/locale';

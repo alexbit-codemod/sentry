@@ -1,11 +1,12 @@
 import {Fragment, useCallback} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {

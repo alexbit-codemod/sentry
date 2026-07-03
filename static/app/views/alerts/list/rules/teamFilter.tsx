@@ -3,13 +3,13 @@ import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 import partition from 'lodash/partition';
 
-import {TeamAvatar} from '@sentry/scraps/avatar';
-import {Badge} from '@sentry/scraps/badge';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {DEFAULT_DEBOUNCE_DURATION} from 'sentry/constants';
-import {IconUser} from 'sentry/icons';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t} from 'sentry/locale';
 import type {Team} from 'sentry/types/organization';
 import {isDemoModeActive} from 'sentry/utils/demoMode';

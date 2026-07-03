@@ -1,7 +1,7 @@
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {TabPanels} from '@sentry/scraps/tabs';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
 
 import {SimpleTable} from 'sentry/components/tables/simpleTable';
 import {TopResultsIndicator} from 'sentry/views/discover/table/topResultsIndicator';

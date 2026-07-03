@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import type {IntegrationProvider} from 'sentry/types/integrations';

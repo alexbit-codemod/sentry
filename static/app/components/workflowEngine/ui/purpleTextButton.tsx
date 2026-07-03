@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 export const PurpleTextButton = styled(Button)`
   color: ${p => p.theme.tokens.content.accent};

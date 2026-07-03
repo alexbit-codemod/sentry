@@ -2,7 +2,7 @@ import type React from 'react';
 import {useCallback, useEffect, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
 
 import {
   CALL_TREE_FRAME_WEIGHT_CELL_WIDTH_PX,
@@ -20,7 +20,7 @@ import {
   syncCallTreeTableScroll,
 } from 'sentry/components/profiling/flamegraph/callTreeTable';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import type {
   CanvasPoolManager,

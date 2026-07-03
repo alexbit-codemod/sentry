@@ -3,13 +3,17 @@ import {DragOverlay, useDraggable} from '@dnd-kit/core';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {CompositeSelect, type SelectOption} from '@sentry/scraps/compactSelect';
-import {Container, Stack} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompositeSelect} from '@sentry/scraps/compactSelect/composite';
+import {Container} from '@sentry/scraps/layout/container';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconAdd, IconDelete, IconGrabbable} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconGrabbable} from 'sentry/icons/iconGrabbable';
 import {t} from 'sentry/locale';
 import {uniqueId} from 'sentry/utils/guid';
 import {

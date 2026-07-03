@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconClock} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
 import {t} from 'sentry/locale';
 
 /**

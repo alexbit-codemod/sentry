@@ -2,15 +2,11 @@ import {useContext} from 'react';
 import styled from '@emotion/styled';
 import type {DistributedOmit} from 'type-fest';
 
-import {Alert, type AlertProps} from '@sentry/scraps/alert';
-import {
-  Button,
-  LinkButton,
-  type ButtonProps,
-  type LinkButtonProps,
-} from '@sentry/scraps/button';
-import {Checkbox, type CheckboxProps} from '@sentry/scraps/checkbox';
-import {Text} from '@sentry/scraps/text';
+import {Alert, type AlertProps} from '@sentry/scraps/alert/alert';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {Checkbox, type CheckboxProps} from '@sentry/scraps/checkbox/checkbox';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 

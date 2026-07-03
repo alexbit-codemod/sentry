@@ -6,7 +6,7 @@ import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {EmailField} from 'sentry/components/forms/fields/emailField';
 import {Form} from 'sentry/components/forms/form';
 import {NarrowLayout} from 'sentry/components/narrowLayout';
-import {IconMegaphone} from 'sentry/icons';
+import {IconMegaphone} from 'sentry/icons/iconMegaphone';
 import {t, tct} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {decodeScalar} from 'sentry/utils/queryString';

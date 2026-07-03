@@ -1,8 +1,8 @@
 import {useCallback} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {

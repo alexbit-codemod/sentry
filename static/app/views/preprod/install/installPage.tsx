@@ -1,5 +1,6 @@
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';

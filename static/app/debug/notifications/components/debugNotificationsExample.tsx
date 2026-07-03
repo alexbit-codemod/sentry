@@ -1,12 +1,15 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
-import {Heading, Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {NotificationTemplateRegistration} from 'sentry/debug/notifications/types';
 import {useLocalStorageState} from 'sentry/utils/useLocalStorageState';

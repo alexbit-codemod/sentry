@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';
 import {useOrganization} from 'sentry/utils/useOrganization';

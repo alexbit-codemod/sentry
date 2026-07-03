@@ -1,9 +1,9 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {LinkButton} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
 
 import * as Storybook from 'sentry/stories';
 import type {MetaType} from 'sentry/utils/discover/eventView';

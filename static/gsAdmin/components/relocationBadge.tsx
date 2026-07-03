@@ -1,4 +1,4 @@
-import {Tag, type TagProps} from '@sentry/scraps/badge';
+import {Tag, type TagProps} from '@sentry/scraps/badge/tag';
 
 import type {Relocation} from 'admin/types';
 

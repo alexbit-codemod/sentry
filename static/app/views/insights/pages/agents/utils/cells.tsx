@@ -1,4 +1,4 @@
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {TextAlignRight} from 'sentry/views/insights/common/components/textAlign';

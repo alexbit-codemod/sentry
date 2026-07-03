@@ -2,14 +2,14 @@ import {useCallback, useMemo} from 'react';
 
 import {
   CompactSelect,
-  MenuComponents,
   type SelectOption,
-} from '@sentry/scraps/compactSelect';
-import {ExternalLink} from '@sentry/scraps/link';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {ExternalLink} from '@sentry/scraps/link/link';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {openModal} from 'sentry/actionCreators/modal';
-import {IconSettings} from 'sentry/icons';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t, tct} from 'sentry/locale';
 import type {Project} from 'sentry/types/project';
 import {useOrganization} from 'sentry/utils/useOrganization';

@@ -3,8 +3,8 @@ import styled from '@emotion/styled';
 import type {Scope} from '@sentry/core';
 import * as Sentry from '@sentry/react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {getLastEventId} from 'sentry/bootstrap/initializeSdk';
 import {List} from 'sentry/components/list';

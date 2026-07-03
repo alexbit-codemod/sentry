@@ -1,10 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
-import {IconBusiness, IconLock} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
+import {IconLock} from 'sentry/icons/iconLock';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 

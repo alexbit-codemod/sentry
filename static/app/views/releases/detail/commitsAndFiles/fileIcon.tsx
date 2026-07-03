@@ -1,6 +1,6 @@
 import {PlatformIcon} from 'platformicons';
 
-import {IconFile} from 'sentry/icons';
+import {IconFile} from 'sentry/icons/iconFile';
 import {SvgIcon} from 'sentry/icons/svgIcon';
 import {fileExtensionToPlatform, getFileExtension} from 'sentry/utils/fileExtension';
 

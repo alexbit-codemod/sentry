@@ -2,7 +2,7 @@
 title: CompositeSelect
 description: A specialized dropdown component that combines multiple independent select sections, each with its own single or multi-select behavior.
 category: controls
-source: '@sentry/scraps/compactSelect'
+source: '@sentry/scraps/compactSelect/compactSelect'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/compactSelect/composite.tsx
@@ -14,13 +14,14 @@ resources:
 
 import {useState} from 'react';
 
-import {CompositeSelect} from '@sentry/scraps/compactSelect';
+import {CompositeSelect} from '@sentry/scraps/compactSelect/composite';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {IconSentry} from 'sentry/icons';
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/compactSelect');
+export const documentation =
+  import('!!type-loader!@sentry/scraps/compactSelect/compactSelect');
 
 `<CompositeSelect>` is a specialized dropdown component that allows you to combine multiple independent select sections, each with its own single or multi-select behavior. This is useful when users need to make selections across different categories within a single dropdown.
 

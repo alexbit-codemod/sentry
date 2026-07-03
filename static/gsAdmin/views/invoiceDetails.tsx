@@ -1,7 +1,7 @@
 import moment from 'moment-timezone';
 
-import {Tag, type TagProps} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
+import {Tag, type TagProps} from '@sentry/scraps/badge/tag';
+import {Link} from '@sentry/scraps/link/link';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {DateTime} from 'sentry/components/dateTime';

@@ -1,9 +1,9 @@
 import {Fragment, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   DiffFileType,
@@ -12,7 +12,7 @@ import {
   type FilePatch,
 } from 'sentry/components/events/autofix/types';
 import {DIFF_COLORS} from 'sentry/components/splitDiff';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 import {getPrismLanguage} from 'sentry/utils/prism';
 import {usePrismTokens} from 'sentry/utils/usePrismTokens';

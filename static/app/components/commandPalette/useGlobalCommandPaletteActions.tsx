@@ -10,21 +10,19 @@ import type {
   CommandPaletteActionChild,
 } from 'sentry/components/commandPalette/types';
 import {useCommandPaletteActions} from 'sentry/components/commandPalette/useCommandPaletteActions';
-import {
-  IconAdd,
-  IconChevron,
-  IconCompass,
-  IconDashboard,
-  IconDiscord,
-  IconDocs,
-  IconGithub,
-  IconGraph,
-  IconIssues,
-  IconOpen,
-  IconSettings,
-  IconStar,
-  IconUser,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconCompass} from 'sentry/icons/iconCompass';
+import {IconDashboard} from 'sentry/icons/iconDashboard';
+import {IconDiscord} from 'sentry/icons/iconDiscord';
+import {IconDocs} from 'sentry/icons/iconDocs';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconGraph} from 'sentry/icons/iconGraph';
+import {IconIssues} from 'sentry/icons/iconIssues';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconSettings} from 'sentry/icons/iconSettings';
+import {IconStar} from 'sentry/icons/iconStar';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t} from 'sentry/locale';
 import {useMutateUserOptions} from 'sentry/utils/useMutateUserOptions';
 import {useOrganization} from 'sentry/utils/useOrganization';

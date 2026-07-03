@@ -1,7 +1,7 @@
 import {Fragment, memo, useEffect, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type AutoComplete from 'sentry/components/autoComplete';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

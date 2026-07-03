@@ -9,11 +9,15 @@ import isEqual from 'lodash/isEqual';
 import trimStart from 'lodash/trimStart';
 import moment from 'moment-timezone';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {Select, SelectOption} from '@sentry/scraps/select';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {SelectOption} from '@sentry/scraps/select/option';
+import {Select} from '@sentry/scraps/select/select';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {fetchTotalCount} from 'sentry/actionCreators/events';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
@@ -56,7 +60,7 @@ import {
   decodeScalar,
   decodeSorts,
 } from 'sentry/utils/queryString';
-import type {Theme} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 import {useApi} from 'sentry/utils/useApi';
 import {useLocation} from 'sentry/utils/useLocation';
 import type {ReactRouter3Navigate} from 'sentry/utils/useNavigate';

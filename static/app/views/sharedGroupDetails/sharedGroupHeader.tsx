@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {EventMessage} from 'sentry/components/events/eventMessage';

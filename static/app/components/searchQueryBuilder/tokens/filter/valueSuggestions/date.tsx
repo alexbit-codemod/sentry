@@ -6,7 +6,7 @@ import {
   Token,
   type TokenResult,
 } from 'sentry/components/searchSyntax/parser';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t, tn} from 'sentry/locale';
 
 const RELATIVE_DATE_INPUT_REGEX = /^(\d+)\s*([mhdw]?)/;

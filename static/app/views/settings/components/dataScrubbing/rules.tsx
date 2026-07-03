@@ -1,11 +1,12 @@
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {ConfirmDelete} from 'sentry/components/confirmDelete';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconDelete, IconEdit} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t} from 'sentry/locale';
 
 import type {Rule} from './types';

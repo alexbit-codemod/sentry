@@ -2,8 +2,10 @@ import {useContext, type HTMLAttributes} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Container, Stack, type FlexProps} from '@sentry/scraps/layout';
-import {Tabs} from '@sentry/scraps/tabs';
+import {Container} from '@sentry/scraps/layout/container';
+import type {FlexProps} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {SecondaryNavigationContext} from 'sentry/views/navigation/secondaryNavigationContext';
 import {useHasPageFrameFeature} from 'sentry/views/navigation/useHasPageFrameFeature';

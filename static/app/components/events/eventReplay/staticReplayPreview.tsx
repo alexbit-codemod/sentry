@@ -1,13 +1,13 @@
 import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button';
+import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button/linkButton';
 
 import {REPLAY_LOADING_HEIGHT} from 'sentry/components/events/eventReplay/constants';
 import {Provider as ReplayContextProvider} from 'sentry/components/replays/replayContext';
 import {SentryPlayerRoot as ReplayPlayer} from 'sentry/components/replays/replayPlayer';
 import {ReplayProcessingError} from 'sentry/components/replays/replayProcessingError';
-import {IconPlay} from 'sentry/icons';
+import {IconPlay} from 'sentry/icons/iconPlay';
 import {t} from 'sentry/locale';
 import {getRouteStringFromRoutes} from 'sentry/utils/getRouteStringFromRoutes';
 import {TabKey} from 'sentry/utils/replays/hooks/useActiveReplayTab';

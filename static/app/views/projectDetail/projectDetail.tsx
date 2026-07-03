@@ -2,9 +2,9 @@ import {Fragment, useCallback, useEffect, useMemo} from 'react';
 import styled from '@emotion/styled';
 import pick from 'lodash/pick';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Link} from '@sentry/scraps/link/link';
 
 import {fetchOrganizationDetails} from 'sentry/actionCreators/organization';
 import {fetchTagValues} from 'sentry/actionCreators/tags';
@@ -23,7 +23,7 @@ import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {MissingProjectMembership} from 'sentry/components/projects/missingProjectMembership';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
 import {DEFAULT_RELATIVE_PERIODS} from 'sentry/constants';
-import {IconSettings} from 'sentry/icons';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t, tctCode} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {PageAlert, usePageAlert} from 'sentry/utils/performance/contexts/pageAlert';

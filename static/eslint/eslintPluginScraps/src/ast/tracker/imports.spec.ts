@@ -72,7 +72,7 @@ ruleTester.run('createImportTracker', testRule, {
     {
       // Named import resolves correctly
       code: `
-        import {Button} from '@sentry/scraps/button';
+        import { Button } from '@sentry/scraps/button/button';
         const x = <Button />;
       `,
       filename: '/project/src/file.tsx',
@@ -86,7 +86,7 @@ ruleTester.run('createImportTracker', testRule, {
     {
       // Aliased import resolves correctly
       code: `
-        import {Button as Btn} from '@sentry/scraps/button';
+        import { Button as Btn } from '@sentry/scraps/button/button';
         const x = <Btn />;
       `,
       filename: '/project/src/file.tsx',

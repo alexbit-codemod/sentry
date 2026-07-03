@@ -3,7 +3,9 @@
 import styled from '@emotion/styled';
 
 import {SimpleTable} from 'sentry/components/tables/simpleTable';
-import {IconAdd, IconFix, IconSubtract} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconFix} from 'sentry/icons/iconFix';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import {t} from 'sentry/locale';
 import type {DiffItem, DiffType} from 'sentry/views/preprod/types/appSizeTypes';
 

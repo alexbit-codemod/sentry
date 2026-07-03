@@ -1,6 +1,6 @@
 import {useQueryState} from 'nuqs';
 
-import type {SelectKey} from '@sentry/scraps/compactSelect';
+import type {SelectKey} from '@sentry/scraps/compactSelect/compactSelect';
 
 const DEFAULT_VALUE = 'ALL';
 

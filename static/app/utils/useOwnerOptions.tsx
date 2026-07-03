@@ -1,7 +1,8 @@
 import groupBy from 'lodash/groupBy';
 
-import type {AvatarProps} from '@sentry/scraps/avatar';
-import {TeamAvatar, UserAvatar} from '@sentry/scraps/avatar';
+import type {AvatarProps} from '@sentry/scraps/avatar/avatar';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import {t} from 'sentry/locale';
 import type {DetailedTeam, Team} from 'sentry/types/organization';

@@ -4,10 +4,10 @@ import * as Sentry from '@sentry/react';
 
 import configureCodeReviewImg from 'sentry-images/spot/seer-config-check.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Separator} from '@sentry/scraps/separator';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Separator} from '@sentry/scraps/separator/separator';
+import {Text} from '@sentry/scraps/text/text';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {

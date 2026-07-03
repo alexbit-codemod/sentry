@@ -1,7 +1,7 @@
 import {useCallback, useEffect} from 'react';
 import type {Location} from 'history';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {useDrawer} from 'sentry/components/globalDrawer';
 import {t} from 'sentry/locale';

@@ -1,13 +1,15 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';
 import {PanelHeader} from 'sentry/components/panels/panelHeader';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconGithub, IconGitlab, IconSentry} from 'sentry/icons';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconGitlab} from 'sentry/icons/iconGitlab';
+import {IconSentry} from 'sentry/icons/iconSentry';
 import {t} from 'sentry/locale';
 
 type Props = {

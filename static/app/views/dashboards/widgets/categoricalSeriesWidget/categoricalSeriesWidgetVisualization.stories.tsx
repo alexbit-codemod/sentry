@@ -2,8 +2,8 @@ import {Fragment, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Heading} from '@sentry/scraps/text';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import * as Storybook from 'sentry/stories';
 import type {LegendSelection} from 'sentry/views/dashboards/widgets/common/types';

@@ -1,9 +1,10 @@
 import type {CSSProperties, ReactNode} from 'react';
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconArrow, IconInfo} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconInfo} from 'sentry/icons/iconInfo';
 
 type BaseRecord = Record<string, unknown>;
 export interface SortConfig<RecordType extends BaseRecord> {

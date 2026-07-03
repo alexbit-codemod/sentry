@@ -3,10 +3,11 @@ import styled from '@emotion/styled';
 import type {Location} from 'history';
 import pick from 'lodash/pick';
 
-import {Badge, FeatureBadge} from '@sentry/scraps/badge';
-import {ExternalLink} from '@sentry/scraps/link';
-import {TabList} from '@sentry/scraps/tabs';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Breadcrumbs} from 'sentry/components/breadcrumbs';
 import {CopyToClipboardButton} from 'sentry/components/copyToClipboardButton';
@@ -14,7 +15,7 @@ import {IdBadge} from 'sentry/components/idBadge';
 import * as Layout from 'sentry/components/layouts/thirds';
 import {URL_PARAM} from 'sentry/components/pageFilters/constants';
 import {Version} from 'sentry/components/version';
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {Release, ReleaseMeta, ReleaseProject} from 'sentry/types/release';

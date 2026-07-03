@@ -1,4 +1,5 @@
-import {Button, ButtonBar} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
 
 import {formatDuration} from 'sentry/utils/duration/formatDuration';
 import {intervalToMilliseconds} from 'sentry/utils/duration/intervalToMilliseconds';

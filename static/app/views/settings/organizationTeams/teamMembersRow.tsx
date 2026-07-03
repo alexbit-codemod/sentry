@@ -1,14 +1,14 @@
 import type {Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {IdBadge} from 'sentry/components/idBadge';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {TeamRoleSelect} from 'sentry/components/teamRoleSelect';
-import {IconSubtract} from 'sentry/icons';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import {t} from 'sentry/locale';
 import type {Organization, Team, TeamMember} from 'sentry/types/organization';
 import type {User} from 'sentry/types/user';

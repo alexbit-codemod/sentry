@@ -1,4 +1,4 @@
-import type {AlertProps} from '@sentry/scraps/alert';
+import type {AlertProps} from '@sentry/scraps/alert/alert';
 
 import type {CodeSnippetTab} from 'sentry/components/onboarding/gettingStartedDoc/onboardingCodeSnippet';
 

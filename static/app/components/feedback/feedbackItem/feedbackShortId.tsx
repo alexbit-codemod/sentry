@@ -3,13 +3,13 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import queryString from 'query-string';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import {useCurrentFeedbackProject} from 'sentry/components/feedback/useCurrentFeedbackProject';
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 import type {FeedbackIssue} from 'sentry/utils/feedback/types';
 import {useCopyToClipboard} from 'sentry/utils/useCopyToClipboard';

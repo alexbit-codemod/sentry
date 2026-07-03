@@ -1,8 +1,8 @@
-import {CompositeSelect} from '@sentry/scraps/compactSelect';
+import {CompositeSelect} from '@sentry/scraps/compactSelect/composite';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {ReleasesSortOption} from 'sentry/constants/releases';
-import {IconSort} from 'sentry/icons';
+import {IconSort} from 'sentry/icons/iconSort';
 import {t} from 'sentry/locale';
 
 export const SORT_BY_OPTIONS = {

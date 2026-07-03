@@ -1,11 +1,11 @@
 import styled from '@emotion/styled';
 import {AnimatePresence, motion} from 'framer-motion';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {HotkeysLabel} from 'sentry/components/hotkeysLabel';
-import {IconSeer} from 'sentry/icons';
+import {IconSeer} from 'sentry/icons/iconSeer';
 import {t} from 'sentry/locale';
 
 interface AskSeerFabProps {

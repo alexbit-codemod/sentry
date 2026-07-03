@@ -1,23 +1,24 @@
 import styled from '@emotion/styled';
 import {PlatformIcon} from 'platformicons';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Breadcrumbs, type Crumb} from 'sentry/components/breadcrumbs';
 import {DropdownButton} from 'sentry/components/dropdownButton';
-import {DropdownMenu, type MenuItemProps} from 'sentry/components/dropdownMenu';
+import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
-import {
-  IconCode,
-  IconDownload,
-  IconEllipsis,
-  IconJson,
-  IconMobile,
-  IconRefresh,
-} from 'sentry/icons';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconDownload} from 'sentry/icons/iconDownload';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconJson} from 'sentry/icons/iconJson';
+import {IconMobile} from 'sentry/icons/iconMobile';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
 import {t} from 'sentry/locale';
 import {useIsSentryEmployee} from 'sentry/utils/useIsSentryEmployee';
 import {useOrganization} from 'sentry/utils/useOrganization';

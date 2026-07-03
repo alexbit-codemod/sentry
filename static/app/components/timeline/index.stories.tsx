@@ -1,20 +1,18 @@
 import {Fragment} from 'react';
 import {useTheme} from '@emotion/react';
 
-import {Button} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
+import {Button} from '@sentry/scraps/button/button';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {StructuredData} from 'sentry/components/structuredEventData';
 import {Timeline} from 'sentry/components/timeline';
-import {
-  IconClock,
-  IconCursorArrow,
-  IconDashboard,
-  IconFire,
-  IconSentry,
-  IconSort,
-} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconCursorArrow} from 'sentry/icons/iconCursorArrow';
+import {IconDashboard} from 'sentry/icons/iconDashboard';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconSentry} from 'sentry/icons/iconSentry';
+import {IconSort} from 'sentry/icons/iconSort';
 import * as Storybook from 'sentry/stories';
 
 export default Storybook.story('Timeline', story => {

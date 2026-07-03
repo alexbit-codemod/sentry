@@ -8,7 +8,10 @@ import {replaceHeadersWithBold} from 'sentry/components/events/autofix/autofixRo
 import {AutofixInsightSources} from 'sentry/components/events/autofix/insights/autofixInsightSources';
 import type {TimelineItemProps} from 'sentry/components/timeline';
 import {Timeline} from 'sentry/components/timeline';
-import {IconBroadcast, IconChevron, IconCode, IconUser} from 'sentry/icons';
+import {IconBroadcast} from 'sentry/icons/iconBroadcast';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconUser} from 'sentry/icons/iconUser';
 import {singleLineRenderer} from 'sentry/utils/marked/marked';
 import {MarkedText} from 'sentry/utils/marked/markedText';
 

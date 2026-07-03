@@ -1,7 +1,7 @@
 import type {FormEvent, ReactNode} from 'react';
 
-import {Switch, type SwitchProps} from '@sentry/scraps/switch';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Switch, type SwitchProps} from '@sentry/scraps/switch/switch';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Confirm} from 'sentry/components/confirm';
 import {FormField} from 'sentry/components/forms/formField';

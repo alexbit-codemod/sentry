@@ -1,14 +1,14 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import {CommitLink} from 'sentry/components/commitLink';
 import {BannerContainer, BannerSummary} from 'sentry/components/events/styles';
 import {TimeSince} from 'sentry/components/timeSince';
 import {Version} from 'sentry/components/version';
 import {VersionHoverCard} from 'sentry/components/versionHoverCard';
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 import {t, tct} from 'sentry/locale';
 import type {GroupActivity, ResolvedStatusDetails} from 'sentry/types/group';
 import {GroupActivityType} from 'sentry/types/group';

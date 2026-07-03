@@ -2,7 +2,7 @@
 title: Toast
 description: Temporary notification messages that provide feedback for user actions, with support for success, error, loading, and undoable states.
 category: status
-source: '@sentry/scraps/toast'
+source: '@sentry/scraps/toast/toast'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/toast/index.tsx
@@ -11,11 +11,11 @@ resources:
     WAI-ARIA Alert: https://www.w3.org/WAI/ARIA/apg/patterns/alert/
 ---
 
-import {Toast} from '@sentry/scraps/toast';
+import {Toast} from '@sentry/scraps/toast/toast';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/toast');
+export const documentation = import('!!type-loader!@sentry/scraps/toast/toast');
 
 `<Toast>` is a notification component that displays temporary messages to provide feedback for user actions. Toasts appear briefly to confirm actions, report errors, show loading states, or offer undo functionality.
 

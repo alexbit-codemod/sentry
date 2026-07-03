@@ -1,4 +1,4 @@
-import type {TooltipProps} from '@sentry/scraps/tooltip';
+import type {TooltipProps} from '@sentry/scraps/tooltip/tooltip';
 
 /**
  * Props that control UI elements that are part of a Form Group

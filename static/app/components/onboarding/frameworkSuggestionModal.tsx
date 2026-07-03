@@ -6,8 +6,8 @@ import partition from 'lodash/partition';
 import sortBy from 'lodash/sortBy';
 import {PlatformIcon} from 'platformicons';
 
-import {Button} from '@sentry/scraps/button';
-import {Radio} from '@sentry/scraps/radio';
+import {Button} from '@sentry/scraps/button/button';
+import {Radio} from '@sentry/scraps/radio/radio';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {COLLAPSE_COUNT, CollapsePanel} from 'sentry/components/collapsePanel';

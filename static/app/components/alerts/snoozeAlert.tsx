@@ -1,11 +1,12 @@
 import {useCallback, useEffect, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
-import {IconMute, IconSound} from 'sentry/icons';
+import {IconMute} from 'sentry/icons/iconMute';
+import {IconSound} from 'sentry/icons/iconSound';
 import {t} from 'sentry/locale';
 import {useApi} from 'sentry/utils/useApi';
 import {useLocation} from 'sentry/utils/useLocation';

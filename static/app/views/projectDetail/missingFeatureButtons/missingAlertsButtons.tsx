@@ -1,5 +1,5 @@
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {CreateAlertButton} from 'sentry/components/createAlertButton';
 import {t} from 'sentry/locale';

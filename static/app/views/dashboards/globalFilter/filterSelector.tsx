@@ -3,14 +3,15 @@ import styled from '@emotion/styled';
 import isEqual from 'lodash/isEqual';
 import xor from 'lodash/xor';
 
-import {Button} from '@sentry/scraps/button';
-import {Checkbox} from '@sentry/scraps/checkbox';
+import {Button} from '@sentry/scraps/button/button';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
 import {
   CompactSelect,
-  MenuComponents,
   type SelectOption,
-} from '@sentry/scraps/compactSelect';
-import {Container, Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
@@ -34,7 +35,7 @@ import {
   tokenSupportsMultipleValues,
 } from 'sentry/components/searchQueryBuilder/tokens/filter/valueCombobox';
 import {TermOperator} from 'sentry/components/searchSyntax/parser';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 import {prettifyTagKey} from 'sentry/utils/fields';
 import {keepPreviousData, useQuery} from 'sentry/utils/queryClient';

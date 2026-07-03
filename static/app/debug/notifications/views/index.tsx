@@ -1,8 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {DebugNotificationsExample} from 'sentry/debug/notifications/components/debugNotificationsExample';
 import {DebugNotificationsHeader} from 'sentry/debug/notifications/components/debugNotificationsHeader';

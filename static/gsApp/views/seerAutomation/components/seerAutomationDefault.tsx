@@ -2,7 +2,8 @@ import {Fragment} from 'react';
 import {mutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {AutoSaveForm, FieldGroup} from '@sentry/scraps/form';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
 
 import {hasEveryAccess} from 'sentry/components/acl/access';
 import {t} from 'sentry/locale';

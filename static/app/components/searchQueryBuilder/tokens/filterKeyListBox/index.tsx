@@ -6,10 +6,11 @@ import {useOption} from '@react-aria/listbox';
 import type {ComboBoxState} from '@react-stately/combobox';
 import type {Key} from '@react-types/shared';
 
-import {Button} from '@sentry/scraps/button';
-import {ListBox} from '@sentry/scraps/compactSelect';
-import type {SelectKey, SelectOptionOrSectionWithKey} from '@sentry/scraps/compactSelect';
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
+import {Button} from '@sentry/scraps/button/button';
+import type {SelectKey} from '@sentry/scraps/compactSelect/compactSelect';
+import {ListBox} from '@sentry/scraps/compactSelect/listBox';
+import type {SelectOptionOrSectionWithKey} from '@sentry/scraps/compactSelect/types';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
 
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import {Overlay} from 'sentry/components/overlay';

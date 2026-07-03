@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {DataSection} from 'sentry/components/events/styles';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconLink} from 'sentry/icons';
+import {IconLink} from 'sentry/icons/iconLink';
 
 export interface EventDataSectionProps {
   children: React.ReactNode;

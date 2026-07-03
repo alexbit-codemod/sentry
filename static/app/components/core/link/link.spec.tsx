@@ -1,6 +1,6 @@
 import {render, screen} from 'sentry-test/reactTestingLibrary';
 
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 describe('Link', () => {
   // Note: Links should not support a disabled option, as disabled links are just text elements

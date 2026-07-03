@@ -6,13 +6,14 @@ import {css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import {mergeRefs} from '@react-aria/utils';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Container} from '@sentry/scraps/layout';
-import type {TooltipProps} from '@sentry/scraps/tooltip';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Container} from '@sentry/scraps/layout/container';
+import type {TooltipProps} from '@sentry/scraps/tooltip/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Overlay, PositionWrapper} from 'sentry/components/overlay';
-import type {FormSize, Theme} from 'sentry/utils/theme';
+import type {FormSize} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 /**
  * Menu item priority. Determines the text and background color.

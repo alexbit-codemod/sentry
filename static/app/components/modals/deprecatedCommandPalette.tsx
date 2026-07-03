@@ -2,7 +2,7 @@ import {useEffect} from 'react';
 import {ClassNames, css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {InputGroup} from '@sentry/scraps/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {Search} from 'sentry/components/search';

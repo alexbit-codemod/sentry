@@ -1,6 +1,6 @@
 import {useCallback, useMemo, useRef} from 'react';
 
-import type {SelectKey, SelectOption} from '@sentry/scraps/compactSelect';
+import type {SelectKey, SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
 
 type Option = SelectOption<SelectKey>;
 

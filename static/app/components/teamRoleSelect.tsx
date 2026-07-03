@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import type {ControlProps} from '@sentry/scraps/select';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {ControlProps} from '@sentry/scraps/select/select';
 
 import {RoleSelectControl} from 'sentry/components/roleSelectControl';
 import type {Organization, Team, TeamMember} from 'sentry/types/organization';

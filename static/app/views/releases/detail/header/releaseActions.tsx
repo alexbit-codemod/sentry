@@ -1,9 +1,11 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Button, ButtonBar, LinkButton} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {archiveRelease, restoreRelease} from 'sentry/actionCreators/release';
 import {Client} from 'sentry/api';
@@ -11,7 +13,10 @@ import {openConfirmModal} from 'sentry/components/confirm';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconEllipsis, IconMegaphone, IconNext, IconPrevious} from 'sentry/icons';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconMegaphone} from 'sentry/icons/iconMegaphone';
+import {IconNext} from 'sentry/icons/iconNext';
+import {IconPrevious} from 'sentry/icons/iconPrevious';
 import {t, tct, tn} from 'sentry/locale';
 import type {Release, ReleaseMeta} from 'sentry/types/release';
 import {trackAnalytics} from 'sentry/utils/analytics';

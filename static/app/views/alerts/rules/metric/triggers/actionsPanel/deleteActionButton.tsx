@@ -1,7 +1,7 @@
-import type {ButtonProps} from '@sentry/scraps/button';
-import {Button} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconDelete} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t} from 'sentry/locale';
 
 interface DeleteActionButtonProps extends Omit<ButtonProps, 'onClick'> {

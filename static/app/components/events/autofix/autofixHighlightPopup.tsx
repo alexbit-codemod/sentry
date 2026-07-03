@@ -13,10 +13,10 @@ import styled from '@emotion/styled';
 import {useMutation, useQueryClient} from '@tanstack/react-query';
 import {AnimatePresence, motion} from 'framer-motion';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {TextArea} from '@sentry/scraps/textarea';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {addErrorMessage, addLoadingMessage} from 'sentry/actionCreators/indicator';
 import {FlippedReturnIcon} from 'sentry/components/events/autofix/insights/autofixInsightCard';
@@ -25,7 +25,8 @@ import {
   useAutofixData,
 } from 'sentry/components/events/autofix/useAutofix';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconClose, IconSeer} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconSeer} from 'sentry/icons/iconSeer';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {MarkedText} from 'sentry/utils/marked/markedText';

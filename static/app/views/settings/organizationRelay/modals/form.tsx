@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Input} from '@sentry/scraps/input';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Input} from '@sentry/scraps/input/input';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';

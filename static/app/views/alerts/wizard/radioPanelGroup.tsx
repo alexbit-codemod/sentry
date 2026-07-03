@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Radio} from '@sentry/scraps/radio';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Radio} from '@sentry/scraps/radio/radio';
 
 type RadioPanelGroupProps<C extends string> = {
   /**

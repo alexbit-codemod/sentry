@@ -1,6 +1,6 @@
 import {ThemeProvider} from '@emotion/react';
 
-import {Checkbox, type CheckboxProps} from '@sentry/scraps/checkbox';
+import {Checkbox, type CheckboxProps} from '@sentry/scraps/checkbox/checkbox';
 
 // eslint-disable-next-line no-restricted-imports -- SSR snapshot rendering needs direct theme access
 import {darkTheme, lightTheme} from 'sentry/utils/theme/theme';

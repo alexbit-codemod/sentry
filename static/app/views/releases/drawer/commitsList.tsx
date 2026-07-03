@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {Container} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {Pagination} from 'sentry/components/pagination';

@@ -1,6 +1,6 @@
 import React, {useEffect} from 'react';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {Organization} from 'sentry/types/organization';
 import {withOrganization} from 'sentry/utils/withOrganization';

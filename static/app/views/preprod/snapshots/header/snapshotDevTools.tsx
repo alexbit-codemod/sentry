@@ -2,12 +2,13 @@ import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {keyframes} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Client} from 'sentry/api';
-import {IconAdd, IconSubtract} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import {t} from 'sentry/locale';
 import {formatDuration} from 'sentry/utils/duration/formatDuration';
 import {

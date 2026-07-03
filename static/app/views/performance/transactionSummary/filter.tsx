@@ -2,13 +2,13 @@ import type {Theme} from '@emotion/react';
 import {useTheme} from '@emotion/react';
 import type {Location} from 'history';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Container} from '@sentry/scraps/layout';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Container} from '@sentry/scraps/layout/container';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {GuideAnchor} from 'sentry/components/assistant/guideAnchor';
 import {pickBarColor} from 'sentry/components/performance/waterfall/utils';
-import {IconFilter} from 'sentry/icons';
+import {IconFilter} from 'sentry/icons/iconFilter';
 import {t} from 'sentry/locale';
 import type {OrganizationSummary} from 'sentry/types/organization';
 import {SpanOpBreakdown} from 'sentry/utils/fields';

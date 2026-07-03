@@ -1,8 +1,10 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {IconArrow, IconMute, IconNot} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconMute} from 'sentry/icons/iconMute';
+import {IconNot} from 'sentry/icons/iconNot';
 import type {SVGIconProps} from 'sentry/icons/svgIcon';
 import {t} from 'sentry/locale';
 import {hasActiveIncident} from 'sentry/views/alerts/list/rules/utils';

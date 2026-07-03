@@ -1,6 +1,7 @@
 import {useCallback, useEffect, useState} from 'react';
 
-import {Alert, AlertLink} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
 
 import type {Client} from 'sentry/api';
 import {t} from 'sentry/locale';

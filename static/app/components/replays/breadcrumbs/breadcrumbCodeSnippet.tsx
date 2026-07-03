@@ -1,7 +1,7 @@
 import beautify from 'js-beautify';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Container} from '@sentry/scraps/layout';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import type {Extraction} from 'sentry/utils/replays/extractDomNodes';

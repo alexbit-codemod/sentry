@@ -1,7 +1,7 @@
-import type {ButtonProps} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
 
 import {type SVGIconProps} from 'sentry/icons/svgIcon';
-import type {StrictCSSObject, Theme} from 'sentry/utils/theme';
+import type {StrictCSSObject, SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 import type {DO_NOT_USE_CommonButtonProps as CommonButtonProps} from './types';
 

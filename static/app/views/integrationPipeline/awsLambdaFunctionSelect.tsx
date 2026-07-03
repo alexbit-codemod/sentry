@@ -4,9 +4,9 @@ import reduce from 'lodash/reduce';
 import {computed, makeObservable} from 'mobx';
 import {Observer} from 'mobx-react-lite';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {FormProps} from 'sentry/components/forms/form';
 import {Form} from 'sentry/components/forms/form';

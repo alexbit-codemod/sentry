@@ -10,12 +10,15 @@ import {
 } from 'react';
 import type {Query} from 'history';
 
-import {ProjectAvatar, TeamAvatar} from '@sentry/scraps/avatar';
-import {Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import type {StylesConfig} from '@sentry/scraps/select';
-import {Select} from '@sentry/scraps/select';
-import {Heading} from '@sentry/scraps/text';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
+import type {StylesConfig} from '@sentry/scraps/select/select';
+import {Select} from '@sentry/scraps/select/select';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {LoadingError} from 'sentry/components/loadingError';

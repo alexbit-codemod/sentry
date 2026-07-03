@@ -32,15 +32,21 @@ import {mergeProps, mergeRefs} from '@react-aria/utils';
 import {AnimatePresence, motion} from 'framer-motion';
 import PlatformIcon from 'platformicons/build/platformIcon';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex, Grid, Stack, type FlexProps} from '@sentry/scraps/layout';
-import {Link, type LinkProps} from '@sentry/scraps/link';
-import {Separator} from '@sentry/scraps/separator';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link, type LinkProps} from '@sentry/scraps/link/link';
+import {Separator} from '@sentry/scraps/separator/separator';
+import {Text} from '@sentry/scraps/text/text';
 import {useScrollLock} from '@sentry/scraps/useScrollLock';
 
 import {useHovercardContext} from 'sentry/components/hovercard';
-import {IconAllProjects, IconChevron, IconGrabbable, IconMyProjects} from 'sentry/icons';
+import {IconAllProjects} from 'sentry/icons/iconAllProjects';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconGrabbable} from 'sentry/icons/iconGrabbable';
+import {IconMyProjects} from 'sentry/icons/iconMyProjects';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {testableTransition} from 'sentry/utils/testableTransition';

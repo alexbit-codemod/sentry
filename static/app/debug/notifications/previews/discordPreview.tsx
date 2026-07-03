@@ -1,11 +1,13 @@
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {Image} from '@sentry/scraps/image';
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {Image} from '@sentry/scraps/image/image';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {DebugNotificationsPreview} from 'sentry/debug/notifications/components/debugNotificationsPreview';
 import {NotificationBodyRenderer} from 'sentry/debug/notifications/components/notificationBodyRenderer';

@@ -1,7 +1,7 @@
 import moment from 'moment-timezone';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Link} from '@sentry/scraps/link/link';
 
 import ResultGrid from 'admin/components/resultGrid';
 

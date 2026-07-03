@@ -3,10 +3,11 @@ import {createPortal} from 'react-dom';
 import styled from '@emotion/styled';
 import {diffWords, type Change} from 'diff';
 
-import {Button} from '@sentry/scraps/button';
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Button} from '@sentry/scraps/button/button';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {AutofixHighlightWrapper} from 'sentry/components/events/autofix/autofixHighlightWrapper';
@@ -17,7 +18,10 @@ import {
 } from 'sentry/components/events/autofix/types';
 import {makeAutofixQueryKey} from 'sentry/components/events/autofix/useAutofix';
 import {DIFF_COLORS} from 'sentry/components/splitDiff';
-import {IconChevron, IconClose, IconDelete, IconEdit} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t} from 'sentry/locale';
 import {getPrismLanguage} from 'sentry/utils/prism';
 import {useMutation, useQueryClient} from 'sentry/utils/queryClient';

@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {Panel} from 'sentry/components/panels/panel';
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {t, tct} from 'sentry/locale';
 
 import ZendeskLink from 'getsentry/components/zendeskLink';

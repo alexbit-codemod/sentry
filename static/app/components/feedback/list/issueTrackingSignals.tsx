@@ -1,4 +1,4 @@
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {useHasLinkedIssues} from 'sentry/components/feedback/list/useHasLinkedIssues';
 import type {
@@ -7,7 +7,7 @@ import type {
   PluginIssueComponent,
   SentryAppIssueComponent,
 } from 'sentry/components/group/externalIssuesList/types';
-import {IconLink} from 'sentry/icons';
+import {IconLink} from 'sentry/icons/iconLink';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

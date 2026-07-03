@@ -1,9 +1,11 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {t} from 'sentry/locale';
 import {useApiQuery} from 'sentry/utils/queryClient';

@@ -7,8 +7,8 @@ import {
   Stack,
   type StackProps,
   type StackPropsWithRenderFunction,
-} from '@sentry/scraps/layout';
-import type {Responsive} from '@sentry/scraps/layout';
+} from '@sentry/scraps/layout/stack';
+import type {Responsive} from '@sentry/scraps/layout/styles';
 
 describe('Stack', () => {
   it('renders children', () => {

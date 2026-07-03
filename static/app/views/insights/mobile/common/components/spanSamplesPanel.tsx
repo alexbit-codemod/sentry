@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 import * as qs from 'query-string';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
 import {DrawerHeader} from 'sentry/components/globalDrawer/components';
 import {t} from 'sentry/locale';

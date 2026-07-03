@@ -2,8 +2,8 @@ import {useMemo, useState, type ReactNode} from 'react';
 import type {UseMutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {AutoSaveForm} from '@sentry/scraps/form';
-import {Stack} from '@sentry/scraps/layout';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {unreachable} from 'sentry/utils/unreachable';
 

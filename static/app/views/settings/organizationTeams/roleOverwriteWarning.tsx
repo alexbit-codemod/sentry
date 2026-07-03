@@ -1,7 +1,7 @@
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {PanelAlert} from 'sentry/components/panels/panelAlert';
-import {IconInfo} from 'sentry/icons';
+import {IconInfo} from 'sentry/icons/iconInfo';
 import {tct} from 'sentry/locale';
 import type {OrgRole, TeamRole} from 'sentry/types/organization';
 

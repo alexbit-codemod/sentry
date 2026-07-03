@@ -2,15 +2,19 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 import missionControl from 'getsentry-images/missionControl.jpg';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {updateOrganization} from 'sentry/actionCreators/organizations';
-import {IconClose, IconFix, IconLock} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconFix} from 'sentry/icons/iconFix';
 import {IconGraphBar} from 'sentry/icons/iconGraphBar';
+import {IconLock} from 'sentry/icons/iconLock';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {useMutation} from 'sentry/utils/queryClient';

@@ -1,8 +1,8 @@
 import {useCallback, useState} from 'react';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {KeyValueTableRow} from 'sentry/components/keyValueTable';
 import {DatePageFilter} from 'sentry/components/pageFilters/date/datePageFilter';

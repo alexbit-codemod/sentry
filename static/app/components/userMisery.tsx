@@ -1,6 +1,6 @@
 import {useTheme} from '@emotion/react';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {ScoreBar} from 'sentry/components/scoreBar';
 import {tct} from 'sentry/locale';

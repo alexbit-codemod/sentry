@@ -2,9 +2,11 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 import {motion} from 'framer-motion';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   CodingAgentProvider,
@@ -16,7 +18,9 @@ import {
   StyledMarkedText,
 } from 'sentry/components/events/autofix/v2/utils';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconCode, IconFix, IconOpen} from 'sentry/icons';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconFix} from 'sentry/icons/iconFix';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 import {FileDiffViewer} from 'sentry/views/seerExplorer/fileDiffViewer';
 import type {

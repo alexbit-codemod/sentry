@@ -4,9 +4,9 @@ import styled from '@emotion/styled';
 import shuffle from 'lodash/shuffle';
 import moment from 'moment-timezone';
 
-import {Button} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import * as Storybook from 'sentry/stories';
 import type {DateString} from 'sentry/types/core';

@@ -1,4 +1,4 @@
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {t} from 'sentry/locale';
 import type {Integration} from 'sentry/types/integrations';

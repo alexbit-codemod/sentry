@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {t, tct} from 'sentry/locale';
 

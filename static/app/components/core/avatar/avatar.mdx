@@ -2,7 +2,7 @@
 title: Avatar
 description: Avatars display an image of users, teams, organizations, and other Sentry-specific items.
 category: display
-source: '@sentry/scraps/avatar'
+source: '@sentry/scraps/avatar/avatar'
 resources:
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/alert/index.tsx
 ---
@@ -16,15 +16,13 @@ import * as Storybook from 'sentry/stories';
 import {useMembers} from 'sentry/utils/useMembers';
 import {useUserTeams} from 'sentry/utils/useUserTeams';
 
-import {
-  AvatarList,
-  DocIntegrationAvatar,
-  OrganizationAvatar,
-  ProjectAvatar,
-  SentryAppAvatar,
-  TeamAvatar,
-  UserAvatar,
-} from '@sentry/scraps/avatar';
+import {AvatarList} from '@sentry/scraps/avatar/avatarList';
+import {DocIntegrationAvatar} from '@sentry/scraps/avatar/docIntegrationAvatar';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import {
   DOC_INTEGRATION,
@@ -36,7 +34,7 @@ import {
   USER,
 } from './__stories__/fixtures';
 
-export const documentation = import('!!type-loader!@sentry/scraps/avatar');
+export const documentation = import('!!type-loader!@sentry/scraps/avatar/avatar');
 
 There are multiple avatar components which represent users, teams, organizations, projects, and integrations.
 

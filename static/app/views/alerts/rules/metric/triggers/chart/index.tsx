@@ -6,7 +6,7 @@ import isEqual from 'lodash/isEqual';
 import maxBy from 'lodash/maxBy';
 import minBy from 'lodash/minBy';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {fetchTotalCount} from 'sentry/actionCreators/events';
@@ -27,7 +27,7 @@ import {
 import {LoadingMask} from 'sentry/components/loadingMask';
 import {PanelAlert} from 'sentry/components/panels/panelAlert';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import type {Series} from 'sentry/types/echarts';
 import type {

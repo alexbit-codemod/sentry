@@ -1,5 +1,5 @@
-import {Button} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {shouldFetchPreviousPeriod} from 'sentry/components/charts/utils';
 import {normalizeDateTimeParams} from 'sentry/components/pageFilters/parse';

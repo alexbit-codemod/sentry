@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
 import type {RadioOption} from 'sentry/components/forms/controls/radioGroup';
 import {NumberField} from 'sentry/components/forms/fields/numberField';

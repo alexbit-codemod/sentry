@@ -4,7 +4,7 @@ import type {LocationDescriptorObject} from 'history';
 import pick from 'lodash/pick';
 import moment from 'moment-timezone';
 
-import {Select} from '@sentry/scraps/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import {TeamSelector} from 'sentry/components/teamSelector';
 import {

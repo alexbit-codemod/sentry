@@ -2,13 +2,15 @@ import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 import startCase from 'lodash/startCase';
 
-import type {AlertProps} from '@sentry/scraps/alert';
-import {Alert} from '@sentry/scraps/alert';
-import {Tag} from '@sentry/scraps/badge';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {TabList, Tabs} from '@sentry/scraps/tabs';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import type {AlertProps} from '@sentry/scraps/alert/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Access} from 'sentry/components/acl/access';
 import {EmptyMessage} from 'sentry/components/emptyMessage';

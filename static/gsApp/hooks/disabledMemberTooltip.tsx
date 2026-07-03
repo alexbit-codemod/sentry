@@ -1,4 +1,4 @@
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {tct} from 'sentry/locale';
 

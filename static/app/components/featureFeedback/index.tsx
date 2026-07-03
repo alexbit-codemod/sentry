@@ -1,11 +1,11 @@
-import type {ButtonProps} from '@sentry/scraps/button';
-import {Button} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import type {FeedbackModalProps} from 'sentry/components/featureFeedback/feedbackModal';
 import {FeedbackModal, modalCss} from 'sentry/components/featureFeedback/feedbackModal';
 import type {Data} from 'sentry/components/forms/types';
-import {IconMegaphone} from 'sentry/icons';
+import {IconMegaphone} from 'sentry/icons/iconMegaphone';
 import {t} from 'sentry/locale';
 
 type FeatureFeedbackProps<T extends Data> = FeedbackModalProps<T> & {

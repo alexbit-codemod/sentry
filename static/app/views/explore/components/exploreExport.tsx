@@ -1,9 +1,9 @@
 import type React from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {DataExport, ExportQueryType} from 'sentry/components/dataExport';
-import {IconDownload} from 'sentry/icons';
+import {IconDownload} from 'sentry/icons/iconDownload';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {trackAnalytics} from 'sentry/utils/analytics';

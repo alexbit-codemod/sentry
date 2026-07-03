@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {IconCircledNumber} from 'sentry/components/iconCircledNumber';
 import {ActionMetadata} from 'sentry/components/workflowEngine/ui/actionMetadata';

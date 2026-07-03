@@ -5,12 +5,12 @@ import styled from '@emotion/styled';
 import color from 'color';
 import moment, {type Moment} from 'moment-timezone';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import type {TimeWindowConfig} from 'sentry/components/checkInTimeline/types';
 import {Hovercard} from 'sentry/components/hovercard';
 import {ServiceIncidentDetails} from 'sentry/components/serviceIncidentDetails';
-import {IconExclamation} from 'sentry/icons';
+import {IconExclamation} from 'sentry/icons/iconExclamation';
 import {t} from 'sentry/locale';
 import {StatusPageComponent, type StatuspageIncident} from 'sentry/types/system';
 import {useServiceIncidents} from 'sentry/utils/useServiceIncidents';

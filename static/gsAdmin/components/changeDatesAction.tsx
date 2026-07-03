@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Heading} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {openModal, type ModalRenderProps} from 'sentry/actionCreators/modal';

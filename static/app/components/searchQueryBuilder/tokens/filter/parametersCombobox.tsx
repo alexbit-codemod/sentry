@@ -4,8 +4,8 @@ import type {ComboBoxState} from '@react-stately/combobox';
 import type {ListState} from '@react-stately/list';
 import type {KeyboardEvent} from '@react-types/shared';
 
-import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect';
-import {getEscapedKey} from '@sentry/scraps/compactSelect';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
+import {getEscapedKey} from '@sentry/scraps/compactSelect/utils';
 
 import {useSearchQueryBuilder} from 'sentry/components/searchQueryBuilder/context';
 import {SearchQueryBuilderCombobox} from 'sentry/components/searchQueryBuilder/tokens/combobox';

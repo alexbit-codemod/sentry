@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Button} from '@sentry/scraps/button/button';
 
 import {Collapsible} from 'sentry/components/collapsible';
 import {LoadingError} from 'sentry/components/loadingError';

@@ -2,7 +2,7 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconSeer} from 'sentry/icons';
+import {IconSeer} from 'sentry/icons/iconSeer';
 import {t, tct} from 'sentry/locale';
 
 interface EmptyStateProps {

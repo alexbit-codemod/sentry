@@ -1,10 +1,10 @@
 import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {InfoTip} from '@sentry/scraps/info';
-import {Flex} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {InfoTip} from '@sentry/scraps/info/infoTip';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';

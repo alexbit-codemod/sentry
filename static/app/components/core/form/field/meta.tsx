@@ -4,10 +4,12 @@ import {useFieldId, useHintTextId, useLabelId} from '@sentry/scraps/form/field/b
 import {useGroupContext} from '@sentry/scraps/form/field/groupContext';
 import {useFieldContext} from '@sentry/scraps/form/formContext';
 import {RequiredIndicator, Warning} from '@sentry/scraps/form/icons';
-import {DisabledTip, InfoText} from '@sentry/scraps/info';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {InfoText} from '@sentry/scraps/info/infoText';
+import {DisabledTip} from '@sentry/scraps/info/infoTip';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 function HintText(props: {children: React.ReactNode}) {
   const id = useHintTextId();

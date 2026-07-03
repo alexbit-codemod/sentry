@@ -1,12 +1,12 @@
 import type {LocationDescriptor} from 'history';
 
-import type {LinkButtonProps} from '@sentry/scraps/button';
-import {LinkButton} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import type {LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Link} from '@sentry/scraps/link/link';
 
 import {navigateTo} from 'sentry/actionCreators/navigation';
 import {hasEveryAccess} from 'sentry/components/acl/access';
-import {IconSiren} from 'sentry/icons';
+import {IconSiren} from 'sentry/icons/iconSiren';
 import type {SVGIconProps} from 'sentry/icons/svgIcon';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

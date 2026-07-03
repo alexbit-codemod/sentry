@@ -1,8 +1,8 @@
 import {Outlet} from 'react-router-dom';
 import {useProfiler} from '@sentry/react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Container} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {ORGANIZATION_FETCH_ERROR_TYPES, ROOT_ELEMENT} from 'sentry/constants';

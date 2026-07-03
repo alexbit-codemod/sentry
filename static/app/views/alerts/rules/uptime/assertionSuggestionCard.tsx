@@ -1,8 +1,10 @@
-import {Badge} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Flex, Stack, Surface} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Surface} from '@sentry/scraps/layout/surface';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {t, tct} from 'sentry/locale';

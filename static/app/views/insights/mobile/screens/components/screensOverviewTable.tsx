@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import * as qs from 'query-string';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {t} from 'sentry/locale';
 import type EventView from 'sentry/utils/discover/eventView';

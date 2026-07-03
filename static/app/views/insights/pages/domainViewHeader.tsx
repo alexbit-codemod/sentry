@@ -1,16 +1,16 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Grid} from '@sentry/scraps/layout';
-import type {TabListItemProps} from '@sentry/scraps/tabs';
-import {TabList} from '@sentry/scraps/tabs';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Grid} from '@sentry/scraps/layout/grid';
+import type {TabListItemProps} from '@sentry/scraps/tabs/item';
+import {TabList} from '@sentry/scraps/tabs/tabList';
 
 import {Breadcrumbs, type Crumb} from 'sentry/components/breadcrumbs';
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import * as Layout from 'sentry/components/layouts/thirds';
 import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {useLocation} from 'sentry/utils/useLocation';
 import {useOrganization} from 'sentry/utils/useOrganization';
 import {useModuleTitles} from 'sentry/views/insights/common/utils/useModuleTitle';

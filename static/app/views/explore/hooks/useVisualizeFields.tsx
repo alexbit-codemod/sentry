@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import type {SelectOption} from '@sentry/scraps/compactSelect';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
 
 import {t} from 'sentry/locale';
 import type {TagCollection} from 'sentry/types/group';

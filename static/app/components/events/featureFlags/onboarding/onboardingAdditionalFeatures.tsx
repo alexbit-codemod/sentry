@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

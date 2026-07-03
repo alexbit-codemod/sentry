@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip';
+import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 

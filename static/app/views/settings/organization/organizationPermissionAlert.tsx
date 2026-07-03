@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react';
 
-import {Alert, type AlertProps} from '@sentry/scraps/alert';
+import {Alert, type AlertProps} from '@sentry/scraps/alert/alert';
 
 import {Access} from 'sentry/components/acl/access';
 import {t} from 'sentry/locale';

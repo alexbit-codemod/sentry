@@ -1,19 +1,17 @@
 import {Fragment, useRef} from 'react';
 import {mergeProps} from '@react-aria/utils';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import Feature from 'sentry/components/acl/feature';
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import Hook from 'sentry/components/hook';
-import {
-  IconCompass,
-  IconDashboard,
-  IconGraph,
-  IconIssues,
-  IconSettings,
-  IconSiren,
-} from 'sentry/icons';
+import {IconCompass} from 'sentry/icons/iconCompass';
+import {IconDashboard} from 'sentry/icons/iconDashboard';
+import {IconGraph} from 'sentry/icons/iconGraph';
+import {IconIssues} from 'sentry/icons/iconIssues';
+import {IconSettings} from 'sentry/icons/iconSettings';
+import {IconSiren} from 'sentry/icons/iconSiren';
 import {t} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';
 import {getDefaultExploreRoute} from 'sentry/views/explore/utils';

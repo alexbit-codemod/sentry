@@ -1,10 +1,10 @@
 import {useState} from 'react';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {update} from 'sentry/actionCreators/projects';
-import {IconStar} from 'sentry/icons';
+import {IconStar} from 'sentry/icons/iconStar';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {Project} from 'sentry/types/project';

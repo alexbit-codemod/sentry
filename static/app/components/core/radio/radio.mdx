@@ -2,7 +2,7 @@
 title: Radio
 description: A radio button component for selecting a single option from a set of mutually exclusive choices.
 category: forms
-source: '@sentry/scraps/radio'
+source: '@sentry/scraps/radio/radio'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/radio/index.tsx
@@ -16,11 +16,11 @@ resources:
 import {useState} from 'react';
 
 import {Flex} from '@sentry/scraps/layout';
-import {Radio} from '@sentry/scraps/radio';
+import {Radio} from '@sentry/scraps/radio/radio';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/radio');
+export const documentation = import('!!type-loader!@sentry/scraps/radio/radio');
 
 `<Radio>` is a radio button component for selecting a single option from a set of mutually exclusive choices. Radio buttons should always be used in groups where only one option can be selected at a time.
 

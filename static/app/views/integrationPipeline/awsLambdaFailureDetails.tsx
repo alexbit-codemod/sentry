@@ -1,11 +1,12 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelItem} from 'sentry/components/panels/panelItem';
-import {IconCheckmark, IconWarning} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct, tn} from 'sentry/locale';
 
 import {FooterWithButtons} from './components/footerWithButtons';

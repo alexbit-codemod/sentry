@@ -1,8 +1,8 @@
 import {useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {AvatarList} from '@sentry/scraps/avatar';
-import {Flex} from '@sentry/scraps/layout';
+import {AvatarList} from '@sentry/scraps/avatar/avatarList';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {t, tn} from 'sentry/locale';
 import type {Actor} from 'sentry/types/core';

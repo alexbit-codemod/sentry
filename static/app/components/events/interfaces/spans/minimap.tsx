@@ -2,7 +2,7 @@ import {PureComponent} from 'react';
 import type {Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {pickBarColor} from 'sentry/components/performance/waterfall/utils';
 import {toPercent} from 'sentry/utils/number/toPercent';

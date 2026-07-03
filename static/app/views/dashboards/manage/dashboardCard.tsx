@@ -2,15 +2,15 @@ import {useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Flex} from '@sentry/scraps/layout';
-import type {LinkProps} from '@sentry/scraps/link';
-import {Link} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {ActivityAvatar} from 'sentry/components/activity/item/avatar';
 import {Card} from 'sentry/components/card';
-import {IconStar} from 'sentry/icons';
+import {IconStar} from 'sentry/icons/iconStar';
 import {t} from 'sentry/locale';
 import type {User} from 'sentry/types/user';
 

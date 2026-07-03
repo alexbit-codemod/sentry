@@ -1,16 +1,18 @@
 import {useCallback} from 'react';
 import {z} from 'zod';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
 import {
   defaultFormOptions,
-  FormSearch,
   setFieldErrors,
   useScrapsForm,
-} from '@sentry/scraps/form';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+} from '@sentry/scraps/form/scrapsForm';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   addLoadingMessage,

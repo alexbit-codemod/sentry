@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {ActorAvatar} from '@sentry/scraps/avatar';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
 
 import type {Actor} from 'sentry/types/core';
 

@@ -2,7 +2,7 @@ import styled from '@emotion/styled';
 
 import emptyStateImg from 'sentry-images/spot/alerts-empty-state.svg';
 
-import {Grid, type GridProps} from '@sentry/scraps/layout';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 
 import {OnboardingPanel} from 'sentry/components/onboardingPanel';
 import {t} from 'sentry/locale';

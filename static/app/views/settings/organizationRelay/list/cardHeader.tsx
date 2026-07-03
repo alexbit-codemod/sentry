@@ -1,12 +1,14 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 
 import {ConfirmDelete} from 'sentry/components/confirmDelete';
 import {DateTime} from 'sentry/components/dateTime';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconCopy, IconDelete, IconEdit} from 'sentry/icons';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t, tct} from 'sentry/locale';
 import type {Relay} from 'sentry/types/relay';
 import {useCopyToClipboard} from 'sentry/utils/useCopyToClipboard';

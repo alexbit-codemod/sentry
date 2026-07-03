@@ -1,4 +1,4 @@
-import type {TagProps} from '@sentry/scraps/badge';
+import type {TagProps} from '@sentry/scraps/badge/tag';
 
 import {GroupStatusTag} from 'sentry/components/group/inboxBadges/groupStatusTag';
 import {t} from 'sentry/locale';

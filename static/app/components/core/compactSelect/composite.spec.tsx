@@ -2,7 +2,7 @@ import {useState} from 'react';
 
 import {render, screen, userEvent, waitFor} from 'sentry-test/reactTestingLibrary';
 
-import {CompositeSelect} from '@sentry/scraps/compactSelect';
+import {CompositeSelect} from '@sentry/scraps/compactSelect/composite';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 describe('CompositeSelect', () => {

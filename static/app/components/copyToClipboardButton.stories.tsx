@@ -1,9 +1,9 @@
 import {Fragment} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {CopyToClipboardButton} from 'sentry/components/copyToClipboardButton';
-import {IconLink} from 'sentry/icons';
+import {IconLink} from 'sentry/icons/iconLink';
 import {t} from 'sentry/locale';
 import * as Storybook from 'sentry/stories';
 import {useCopyToClipboard} from 'sentry/utils/useCopyToClipboard';

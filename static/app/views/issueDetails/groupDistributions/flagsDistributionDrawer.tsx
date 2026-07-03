@@ -1,6 +1,6 @@
 import {Fragment, useState} from 'react';
 
-import {Grid} from '@sentry/scraps/layout';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {AnalyticsArea} from 'sentry/components/analyticsArea';
 import {

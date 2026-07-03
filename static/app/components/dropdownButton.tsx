@@ -2,10 +2,10 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {DistributedOmit} from 'type-fest';
 
-import type {ButtonProps} from '@sentry/scraps/button';
-import {Button} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 
 export type DropdownButtonProps = DistributedOmit<
   ButtonProps,

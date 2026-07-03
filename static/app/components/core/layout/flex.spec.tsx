@@ -7,8 +7,8 @@ import {
   Flex,
   type FlexProps,
   type FlexPropsWithRenderFunction,
-} from '@sentry/scraps/layout';
-import type {Responsive} from '@sentry/scraps/layout';
+} from '@sentry/scraps/layout/flex';
+import type {Responsive} from '@sentry/scraps/layout/styles';
 
 describe('Flex', () => {
   it('renders children', () => {

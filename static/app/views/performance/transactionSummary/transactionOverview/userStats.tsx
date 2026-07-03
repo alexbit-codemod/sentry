@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import type {Location} from 'history';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {SectionHeading} from 'sentry/components/charts/styles';
 import {Placeholder} from 'sentry/components/placeholder';

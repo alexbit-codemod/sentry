@@ -1,4 +1,4 @@
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {ErrorCounts} from 'sentry/components/replays/header/errorCounts';
 import {ReplaySlugChooser} from 'sentry/components/replays/player/__stories__/replaySlugChooser';

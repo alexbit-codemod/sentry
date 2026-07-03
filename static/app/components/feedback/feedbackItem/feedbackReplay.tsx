@@ -4,7 +4,7 @@ import {ReplayInlineCTAPanel} from 'sentry/components/feedback/feedbackItem/repl
 import {ReplaySection} from 'sentry/components/feedback/feedbackItem/replaySection';
 import {Placeholder} from 'sentry/components/placeholder';
 import {replayPlatforms} from 'sentry/data/platformCategories';
-import {IconPlay} from 'sentry/icons';
+import {IconPlay} from 'sentry/icons/iconPlay';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Organization} from 'sentry/types/organization';

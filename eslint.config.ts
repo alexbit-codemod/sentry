@@ -49,9 +49,7 @@ import globals from 'globals';
 import invariant from 'invariant';
 import typescript from 'typescript-eslint';
 
-// eslint-disable-next-line boundaries/element-types
 import * as sentryScrapsPlugin from './static/eslint/eslintPluginScraps/index';
-// eslint-disable-next-line boundaries/element-types
 import * as sentryPlugin from './static/eslint/eslintPluginSentry/index';
 
 invariant(react.configs.flat, 'For typescript');
@@ -273,6 +271,7 @@ export default typescript.config([
     'src/sentry/templates/sentry/**/*',
     'stylelint.config.js',
     '.artifacts/**/*',
+    '.agents/**/*',
   ]),
   /**
    * Rules are grouped by plugin. If you want to override a specific rule inside
@@ -1362,6 +1361,7 @@ export default typescript.config([
     rules: {
       'boundaries/element-types': 'off',
       'boundaries/entry-point': 'off',
+      '@sentry/scraps/restrict-jsx-slot-children': 'off',
     },
   },
 ]);

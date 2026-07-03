@@ -1,7 +1,7 @@
 import {useCallback} from 'react';
 import type {Location} from 'history';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {Count} from 'sentry/components/count';
 import {DateTime} from 'sentry/components/dateTime';

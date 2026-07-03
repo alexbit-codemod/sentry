@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import {NoPaddingColumns} from 'sentry/views/explore/metrics/constants';

@@ -1,10 +1,11 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {BannerContainer, BannerSummary} from 'sentry/components/events/styles';
-import {IconCheckmark, IconClose} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t, tct, tn} from 'sentry/locale';
 import type {GroupActivityReprocess} from 'sentry/types/group';
 import type {Organization} from 'sentry/types/organization';

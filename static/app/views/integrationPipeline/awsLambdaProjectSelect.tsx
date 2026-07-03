@@ -3,7 +3,7 @@ import styled from '@emotion/styled';
 import {Observer} from 'mobx-react-lite';
 import * as qs from 'query-string';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {addLoadingMessage} from 'sentry/actionCreators/indicator';
 import {SentryProjectSelectorField} from 'sentry/components/forms/fields/sentryProjectSelectorField';

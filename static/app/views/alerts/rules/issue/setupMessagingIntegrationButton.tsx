@@ -1,5 +1,5 @@
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {t} from 'sentry/locale';

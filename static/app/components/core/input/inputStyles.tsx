@@ -1,6 +1,7 @@
 import {type Theme} from '@emotion/react';
 
-import {type FormSize, type StrictCSSObject} from 'sentry/utils/theme';
+import {type FormSize} from 'sentry/utils/theme';
+import type {StrictCSSObject} from 'sentry/utils/theme/theme';
 
 export interface InputStylesProps {
   monospace?: boolean;

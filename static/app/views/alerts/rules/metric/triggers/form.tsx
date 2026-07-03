@@ -1,12 +1,12 @@
 import {Component, Fragment, PureComponent} from 'react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {fetchOrgMembers} from 'sentry/actionCreators/members';
 import type {Client} from 'sentry/api';
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';
-import {IconDiamond} from 'sentry/icons';
+import {IconDiamond} from 'sentry/icons/iconDiamond';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {Project} from 'sentry/types/project';

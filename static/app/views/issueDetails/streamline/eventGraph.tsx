@@ -3,10 +3,11 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import {mergeRefs, useResizeObserver} from '@react-aria/utils';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button, type ButtonProps} from '@sentry/scraps/button';
-import {Flex, Grid, type FlexProps} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {BarChart, type BarChartSeries} from 'sentry/components/charts/barChart';
 import {Legend} from 'sentry/components/charts/components/legend';

@@ -2,18 +2,19 @@
 title: ButtonBar
 description: ButtonBar is a specialized component for creating pill-like button layouts where buttons are visually joined together.
 category: controls
-source: '@sentry/scraps/button'
+source: '@sentry/scraps/button/button'
 resources:
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/button/buttonBar.tsx
 ---
 
 import {Fragment, useState} from 'react';
 
-import {Button, ButtonBar} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/button').then(
+export const documentation = import('!!type-loader!@sentry/scraps/button/button').then(
   module => {
     const buttonDocumentation = module.default;
     return {

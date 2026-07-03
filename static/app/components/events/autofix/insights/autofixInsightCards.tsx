@@ -2,7 +2,7 @@ import {Fragment, useEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 import {AnimatePresence, motion} from 'framer-motion';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {AutofixInsight} from 'sentry/components/events/autofix/types';
 import {t} from 'sentry/locale';

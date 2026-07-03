@@ -1,9 +1,9 @@
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
 
 import Feature from 'sentry/components/acl/feature';
 import {RadioGroup, type RadioOption} from 'sentry/components/forms/controls/radioGroup';

@@ -6,7 +6,7 @@ import {BarChart} from 'sentry/components/charts/barChart';
 import {BarChartZoom} from 'sentry/components/charts/barChartZoom';
 import {ErrorPanel} from 'sentry/components/charts/errorPanel';
 import {LoadingPanel} from 'sentry/components/charts/loadingPanel';
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import type {OrganizationSummary} from 'sentry/types/organization';
 import {toArray} from 'sentry/utils/array/toArray';

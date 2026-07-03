@@ -1,8 +1,10 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {openInsightChartModal} from 'sentry/actionCreators/modal';
 import {GroupHeaderRow} from 'sentry/components/groupHeaderRow';
@@ -10,7 +12,7 @@ import {GroupMetaRow} from 'sentry/components/groupMetaRow';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {Panel} from 'sentry/components/panels/panel';
 import {GroupSummary} from 'sentry/components/stream/group';
-import {IconExpand} from 'sentry/icons';
+import {IconExpand} from 'sentry/icons/iconExpand';
 import {t} from 'sentry/locale';
 import {useReleaseStats} from 'sentry/utils/useReleaseStats';
 import type {LegendSelection} from 'sentry/views/dashboards/widgets/common/types';

@@ -3,7 +3,7 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {CollapsePanel} from 'sentry/components/collapsePanel';
 import {DateTime} from 'sentry/components/dateTime';

@@ -1,9 +1,10 @@
 import {Fragment, useEffect, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconAdd, IconSubtract} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import {tct} from 'sentry/locale';
 
 interface GroupingComponentFramesProps {

@@ -1,10 +1,11 @@
 import {Fragment, useEffect} from 'react';
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import type {FlexProps} from '@sentry/scraps/layout';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import type {FlexProps} from '@sentry/scraps/layout/flex';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {useFetchIssueTag, useFetchIssueTagValues} from 'sentry/actionCreators/group';
 import {addMessage} from 'sentry/actionCreators/indicator';
@@ -19,7 +20,10 @@ import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
 import {Pagination} from 'sentry/components/pagination';
 import {PanelTable} from 'sentry/components/panels/panelTable';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconArrow, IconEllipsis, IconMail, IconOpen} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconMail} from 'sentry/icons/iconMail';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 import type {SavedQueryVersions} from 'sentry/types/organization';
 import {percent} from 'sentry/utils';

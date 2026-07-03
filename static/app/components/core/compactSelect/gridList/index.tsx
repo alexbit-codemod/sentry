@@ -5,18 +5,17 @@ import {mergeProps} from '@react-aria/utils';
 import type {ListState} from '@react-stately/list';
 import type {CollectionChildren} from '@react-types/shared';
 
+import type {SelectKey, SelectSection} from '@sentry/scraps/compactSelect/compactSelect';
+import {ControlContext} from '@sentry/scraps/compactSelect/control';
+import {SelectFilterContext} from '@sentry/scraps/compactSelect/list';
 import {
-  ControlContext,
   ListLabel,
   ListSeparator,
   ListWrap,
-  SelectFilterContext,
   SizeLimitMessage,
-  useVirtualizedItems,
-  type SelectKey,
-  type SelectSection,
-} from '@sentry/scraps/compactSelect';
-import {Container} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/styles';
+import {useVirtualizedItems} from '@sentry/scraps/compactSelect/useVirtualizedItems';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {t} from 'sentry/locale';
 

@@ -1,11 +1,11 @@
 import moment from 'moment-timezone';
 import {PlatformIcon} from 'platformicons';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
-import {IconProject} from 'sentry/icons';
+import {IconProject} from 'sentry/icons/iconProject';
 
 import ResultGrid from 'admin/components/resultGrid';
 

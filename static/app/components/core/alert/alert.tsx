@@ -5,10 +5,14 @@ import styled from '@emotion/styled';
 import classNames from 'classnames';
 import type {DistributedOmit} from 'type-fest';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {IconCheckmark, IconChevron, IconInfo, IconNot, IconWarning} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconInfo} from 'sentry/icons/iconInfo';
+import {IconNot} from 'sentry/icons/iconNot';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {PanelProvider} from 'sentry/utils/panelProvider';

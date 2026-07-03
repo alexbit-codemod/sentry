@@ -1,6 +1,7 @@
 import styled from '@emotion/styled';
 
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {t} from 'sentry/locale';
 import {useUrlParams} from 'sentry/utils/url/useUrlParams';

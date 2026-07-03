@@ -1,8 +1,8 @@
 import {cloneElement, memo} from 'react';
 import styled from '@emotion/styled';
 
-import type {LinkProps} from '@sentry/scraps/link';
-import {Link} from '@sentry/scraps/link';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {t} from 'sentry/locale';
 import type {AvatarProject} from 'sentry/types/project';

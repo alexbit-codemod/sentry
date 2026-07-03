@@ -2,7 +2,7 @@ import styled from '@emotion/styled';
 
 import campingImg from 'sentry-images/spot/onboarding-preview.svg';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {navigateTo} from 'sentry/actionCreators/navigation';
 import {t, tct} from 'sentry/locale';

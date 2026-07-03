@@ -2,9 +2,9 @@ import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {ActorAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Link} from '@sentry/scraps/link/link';
 
 import {Duration} from 'sentry/components/duration';
 import ErrorBoundary from 'sentry/components/errorBoundary';

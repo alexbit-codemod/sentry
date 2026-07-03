@@ -2,12 +2,14 @@ import {useMemo} from 'react';
 import type React from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconCheckmark, IconOpen, IconUpload} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconUpload} from 'sentry/icons/iconUpload';
 import {t} from 'sentry/locale';
 import type {MenuItemProps} from 'sentry/views/seerExplorer/explorerMenu';
 import type {Block, RepoPRState} from 'sentry/views/seerExplorer/types';

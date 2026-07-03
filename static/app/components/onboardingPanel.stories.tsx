@@ -3,8 +3,8 @@ import styled from '@emotion/styled';
 
 import emptyStateImg from 'sentry-images/spot/feedback-empty-state.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 
 import {OnboardingPanel} from 'sentry/components/onboardingPanel';
 import * as Storybook from 'sentry/stories';

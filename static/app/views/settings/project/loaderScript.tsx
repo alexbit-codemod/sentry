@@ -1,7 +1,7 @@
 import {Fragment, useCallback, useState} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
 import {LoadingError} from 'sentry/components/loadingError';

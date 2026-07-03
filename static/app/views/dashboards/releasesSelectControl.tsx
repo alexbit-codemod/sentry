@@ -3,16 +3,17 @@ import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 import isEqual from 'lodash/isEqual';
 
-import {Badge} from '@sentry/scraps/badge';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Container, Grid} from '@sentry/scraps/layout';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Container} from '@sentry/scraps/layout/container';
+import {Grid} from '@sentry/scraps/layout/grid';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {TextOverflow} from 'sentry/components/textOverflow';
 import {DEFAULT_DEBOUNCE_DURATION} from 'sentry/constants';
 import {RELEASES_SORT_OPTIONS, ReleasesSortOption} from 'sentry/constants/releases';
-import {IconReleases} from 'sentry/icons';
+import {IconReleases} from 'sentry/icons/iconReleases';
 import {t, tct, tn} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 

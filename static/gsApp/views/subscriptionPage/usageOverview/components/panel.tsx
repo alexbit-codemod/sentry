@@ -1,12 +1,15 @@
 import {Fragment} from 'react';
 
-import {Tag} from '@sentry/scraps/badge';
-import {LinkButton} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconClock, IconSettings, IconWarning} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconSettings} from 'sentry/icons/iconSettings';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct, tn} from 'sentry/locale';
 import {DataCategory} from 'sentry/types/core';
 import {getDaysSinceDate} from 'sentry/utils/getDaysSinceDate';

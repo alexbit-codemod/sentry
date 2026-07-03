@@ -1,8 +1,8 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {TicketRuleModal} from 'sentry/components/externalIssues/ticketRuleModal';
-import {IconSettings} from 'sentry/icons';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 import type {TicketActionData} from 'sentry/types/alerts';
 import type {Choices} from 'sentry/types/core';

@@ -1,8 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip';
+import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconLock, IconQuestion} from 'sentry/icons';
+import {IconLock} from 'sentry/icons/iconLock';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
 import type {SVGIconProps} from 'sentry/icons/svgIcon';
 import {t} from 'sentry/locale';
 

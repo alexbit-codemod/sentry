@@ -1,9 +1,9 @@
 import {parseAsBoolean, useQueryState} from 'nuqs';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t} from 'sentry/locale';
 
 export function InsightsRedirectNotice({children}: {children: React.ReactNode}) {

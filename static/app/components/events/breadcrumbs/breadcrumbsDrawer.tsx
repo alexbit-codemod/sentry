@@ -1,11 +1,11 @@
 import {useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {InputGroup} from '@sentry/scraps/input';
-import {Grid} from '@sentry/scraps/layout';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Grid} from '@sentry/scraps/layout/grid';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {BreadcrumbsTimeline} from 'sentry/components/events/breadcrumbs/breadcrumbsTimeline';
@@ -35,7 +35,11 @@ import {
   BreadcrumbSort,
 } from 'sentry/components/events/interfaces/breadcrumbs';
 import {useFocusControl} from 'sentry/components/events/useFocusControl';
-import {IconClock, IconFilter, IconSearch, IconSort, IconTimer} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconFilter} from 'sentry/icons/iconFilter';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconSort} from 'sentry/icons/iconSort';
+import {IconTimer} from 'sentry/icons/iconTimer';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

@@ -1,4 +1,4 @@
-import type {AlertProps} from '@sentry/scraps/alert';
+import type {AlertProps} from '@sentry/scraps/alert/alert';
 
 import type {createFilter} from 'sentry/components/forms/controls/reactSelectWrapper';
 import type {ChoiceMapperProps} from 'sentry/components/forms/fields/choiceMapperField';

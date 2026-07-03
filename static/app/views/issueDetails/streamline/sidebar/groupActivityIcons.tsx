@@ -1,33 +1,32 @@
 import styled from '@emotion/styled';
 
-import {SentryAppAvatar, UserAvatar} from '@sentry/scraps/avatar';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import {IconCellSignal} from 'sentry/components/badge/iconCellSignal';
-import {
-  IconAdd,
-  IconAsana,
-  IconBitbucket,
-  IconChat,
-  IconCheckmark,
-  IconClose,
-  IconCommit,
-  IconDelete,
-  IconFire,
-  IconFlag,
-  IconGithub,
-  IconGitlab,
-  IconGlobe,
-  IconGraph,
-  IconJira,
-  IconLock,
-  IconMute,
-  IconNext,
-  IconPlay,
-  IconPrevious,
-  IconRefresh,
-  IconUnsubscribed,
-  IconUser,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconAsana} from 'sentry/icons/iconAsana';
+import {IconBitbucket} from 'sentry/icons/iconBitbucket';
+import {IconChat} from 'sentry/icons/iconChat';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconCommit} from 'sentry/icons/iconCommit';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconFlag} from 'sentry/icons/iconFlag';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconGitlab} from 'sentry/icons/iconGitlab';
+import {IconGlobe} from 'sentry/icons/iconGlobe';
+import {IconGraph} from 'sentry/icons/iconGraph';
+import {IconJira} from 'sentry/icons/iconJira';
+import {IconLock} from 'sentry/icons/iconLock';
+import {IconMute} from 'sentry/icons/iconMute';
+import {IconNext} from 'sentry/icons/iconNext';
+import {IconPlay} from 'sentry/icons/iconPlay';
+import {IconPrevious} from 'sentry/icons/iconPrevious';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconUnsubscribed} from 'sentry/icons/iconUnsubscribed';
+import {IconUser} from 'sentry/icons/iconUser';
 import type {
   GroupActivity,
   GroupActivityCreateIssue,

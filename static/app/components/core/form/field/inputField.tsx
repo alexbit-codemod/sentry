@@ -1,4 +1,4 @@
-import {type InputProps} from '@sentry/scraps/input';
+import type {InputProps} from '@sentry/scraps/input/input';
 import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import {BaseField, type BaseFieldProps} from './baseField';

@@ -1,9 +1,12 @@
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Container, Flex} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {IconFire, IconStats, IconWarning} from 'sentry/icons';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconStats} from 'sentry/icons/iconStats';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct} from 'sentry/locale';
 import {DataCategory} from 'sentry/types/core';
 import {oxfordizeArray} from 'sentry/utils/oxfordizeArray';

@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {useDeleteEventAttachmentOptimistic} from 'sentry/actionCreators/events';
 import {openModal} from 'sentry/actionCreators/modal';
@@ -11,7 +11,7 @@ import {
   ScreenshotsModal,
 } from 'sentry/components/feedback/feedbackItem/screenshotsModal';
 import {useFeedbackScreenshot} from 'sentry/components/feedback/feedbackItem/useFeedbackHasScreenshot';
-import {IconDelete} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Organization} from 'sentry/types/organization';

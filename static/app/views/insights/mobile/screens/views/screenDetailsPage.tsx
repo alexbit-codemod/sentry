@@ -2,8 +2,9 @@ import type React from 'react';
 import {useState} from 'react';
 import omit from 'lodash/omit';
 
-import {FeatureBadge, type FeatureBadgeProps} from '@sentry/scraps/badge';
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {FeatureBadge, type FeatureBadgeProps} from '@sentry/scraps/badge/featureBadge';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {PageFiltersContainer} from 'sentry/components/pageFilters/container';

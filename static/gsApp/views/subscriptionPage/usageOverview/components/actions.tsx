@@ -1,10 +1,13 @@
 import {useTheme} from '@emotion/react';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
-import {IconDownload, IconEllipsis, IconTable} from 'sentry/icons';
+import {IconDownload} from 'sentry/icons/iconDownload';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconTable} from 'sentry/icons/iconTable';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {useMedia} from 'sentry/utils/useMedia';

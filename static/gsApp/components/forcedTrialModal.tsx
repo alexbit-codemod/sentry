@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {HighlightModalContainer} from 'sentry/components/highlightModalContainer';

@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconSeer} from 'sentry/icons';
+import {IconSeer} from 'sentry/icons/iconSeer';
 
 interface SeerSearchHeaderProps {
   title: string;

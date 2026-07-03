@@ -1,7 +1,7 @@
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {CircleIndicator} from 'sentry/components/circleIndicator';
 import {RadioGroup} from 'sentry/components/forms/controls/radioGroup';

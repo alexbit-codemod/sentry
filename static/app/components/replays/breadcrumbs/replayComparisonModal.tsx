@@ -1,10 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {AnalyticsArea} from 'sentry/components/analyticsArea';
@@ -15,8 +16,8 @@ import {DiffCompareContextProvider} from 'sentry/components/replays/diff/diffCom
 import {LearnMoreButton} from 'sentry/components/replays/diff/learnMoreButton';
 import {DiffTimestampPicker} from 'sentry/components/replays/diff/picker/diffTimestampPicker';
 import {ReplayDiffChooser} from 'sentry/components/replays/diff/replayDiffChooser';
-import {IconSliders} from 'sentry/icons';
 import {IconInfo} from 'sentry/icons/iconInfo';
+import {IconSliders} from 'sentry/icons/iconSliders';
 import {t, tct} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Organization} from 'sentry/types/organization';

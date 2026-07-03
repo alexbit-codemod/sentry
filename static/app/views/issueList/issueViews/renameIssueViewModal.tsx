@@ -1,4 +1,4 @@
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {TextField} from 'sentry/components/forms/fields/textField';

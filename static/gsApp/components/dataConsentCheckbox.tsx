@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {CheckboxField} from 'sentry/components/forms/fields/checkboxField';
 import {tct} from 'sentry/locale';

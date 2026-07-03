@@ -1,12 +1,12 @@
 import moment from 'moment-timezone';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
-import {IconMail} from 'sentry/icons';
+import {IconMail} from 'sentry/icons/iconMail';
 
 import ResultGrid from 'admin/components/resultGrid';
 

@@ -2,8 +2,8 @@ import {useMemo, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {InputGroup} from '@sentry/scraps/input';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {BreadcrumbsTimeline} from 'sentry/components/events/breadcrumbs/breadcrumbsTimeline';
@@ -19,7 +19,9 @@ import {
   BREADCRUMB_SORT_OPTIONS,
   BreadcrumbSort,
 } from 'sentry/components/events/interfaces/breadcrumbs';
-import {IconFilter, IconSearch, IconSort} from 'sentry/icons';
+import {IconFilter} from 'sentry/icons/iconFilter';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconSort} from 'sentry/icons/iconSort';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import {useLocalStorageState} from 'sentry/utils/useLocalStorageState';

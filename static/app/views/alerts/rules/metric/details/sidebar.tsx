@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import type {Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {ActorAvatar} from '@sentry/scraps/avatar';
-import {AlertBadge} from '@sentry/scraps/badge';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
+import {AlertBadge} from '@sentry/scraps/badge/alertBadge';
 
 import {OnDemandWarningIcon} from 'sentry/components/alerts/onDemandMetricAlert';
 import {SectionHeading} from 'sentry/components/charts/styles';
@@ -12,7 +12,7 @@ import {Duration} from 'sentry/components/duration';
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import {KeyValueTable, KeyValueTableRow} from 'sentry/components/keyValueTable';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconDiamond} from 'sentry/icons';
+import {IconDiamond} from 'sentry/icons/iconDiamond';
 import {t, tct} from 'sentry/locale';
 import type {Actor} from 'sentry/types/core';
 import {getSearchFilters, isOnDemandSearchKey} from 'sentry/utils/onDemandMetrics/index';

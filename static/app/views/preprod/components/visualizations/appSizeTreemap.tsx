@@ -3,23 +3,22 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {ECharts, TreemapSeriesOption, VisualMapComponentOption} from 'echarts';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {InputGroup} from '@sentry/scraps/input';
-import {Container, Flex} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {useRenderToString} from '@sentry/scraps/renderToString';
-import {Heading} from '@sentry/scraps/text';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {openInsightChartModal} from 'sentry/actionCreators/modal';
 import {BaseChart, type TooltipOption} from 'sentry/components/charts/baseChart';
-import {
-  IconClose,
-  IconContract,
-  IconExpand,
-  IconFix,
-  IconLightning,
-  IconSearch,
-} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconContract} from 'sentry/icons/iconContract';
+import {IconExpand} from 'sentry/icons/iconExpand';
+import {IconFix} from 'sentry/icons/iconFix';
+import {IconLightning} from 'sentry/icons/iconLightning';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 import {formatBytesBase10} from 'sentry/utils/bytes/formatBytesBase10';
 import {ChartRenderingContext} from 'sentry/views/insights/common/components/chart';

@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {t} from 'sentry/locale';
 import type {OrganizationSummary} from 'sentry/types/organization';

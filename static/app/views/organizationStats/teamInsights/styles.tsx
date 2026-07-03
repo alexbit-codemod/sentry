@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Flex, type FlexProps} from '@sentry/scraps/layout';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
 
 import {IdBadge} from 'sentry/components/idBadge';
 

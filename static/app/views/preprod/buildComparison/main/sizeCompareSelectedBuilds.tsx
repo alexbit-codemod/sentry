@@ -1,10 +1,15 @@
 import styled from '@emotion/styled';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconClose, IconCommit, IconFocus, IconLock, IconTelescope} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconCommit} from 'sentry/icons/iconCommit';
+import {IconFocus} from 'sentry/icons/iconFocus';
+import {IconLock} from 'sentry/icons/iconLock';
+import {IconTelescope} from 'sentry/icons/iconTelescope';
 import {t} from 'sentry/locale';
 import {ProjectsStore} from 'sentry/stores/projectsStore';
 import {trackAnalytics} from 'sentry/utils/analytics';

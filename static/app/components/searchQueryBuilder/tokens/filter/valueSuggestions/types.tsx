@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react';
 
-import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
 
 export type SuggestionItem = {
   value: string;

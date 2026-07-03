@@ -1,11 +1,11 @@
 import {useCallback, useState} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import type {ButtonProps} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconThumb} from 'sentry/icons';
+import {IconThumb} from 'sentry/icons/iconThumb';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useOrganization} from 'sentry/utils/useOrganization';

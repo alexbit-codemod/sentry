@@ -2,8 +2,8 @@ import {useMemo} from 'react';
 import styled from '@emotion/styled';
 import {PlatformIcon} from 'platformicons';
 
-import {Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {Count} from 'sentry/components/count';
 import {normalizeDateTimeParams} from 'sentry/components/pageFilters/parse';

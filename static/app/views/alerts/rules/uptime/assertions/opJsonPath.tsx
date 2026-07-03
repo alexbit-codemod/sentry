@@ -1,11 +1,12 @@
 import {useEffect, useId} from 'react';
 
-import {CompositeSelect} from '@sentry/scraps/compactSelect';
-import {InputGroup} from '@sentry/scraps/input';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {CompositeSelect} from '@sentry/scraps/compactSelect/composite';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t, tct} from 'sentry/locale';
 import {isNumericString} from 'sentry/utils';

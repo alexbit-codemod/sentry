@@ -1,8 +1,8 @@
 import {css, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {Actor} from 'sentry/types/core';
 import type {Team} from 'sentry/types/organization';

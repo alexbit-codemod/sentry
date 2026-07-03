@@ -1,5 +1,5 @@
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {defined} from 'sentry/utils';
 import {useLocation} from 'sentry/utils/useLocation';

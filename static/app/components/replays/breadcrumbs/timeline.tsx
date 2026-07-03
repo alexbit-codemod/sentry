@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Container, type ContainerProps} from '@sentry/scraps/layout';
+import {Container, type ContainerProps} from '@sentry/scraps/layout/container';
 
 /**
  * Use grid to create columns that we can place child nodes into.

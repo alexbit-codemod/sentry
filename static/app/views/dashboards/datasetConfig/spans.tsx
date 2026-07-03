@@ -1,6 +1,6 @@
 import pickBy from 'lodash/pickBy';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import type {TagCollection} from 'sentry/types/group';
 import type {

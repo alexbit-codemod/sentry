@@ -3,14 +3,18 @@ import styled from '@emotion/styled';
 import {motion} from 'framer-motion';
 import type {LocationDescriptor} from 'history';
 
-import {Button} from '@sentry/scraps/button';
-import {inlineCodeStyles} from '@sentry/scraps/code';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {inlineCodeStyles} from '@sentry/scraps/code/inlineCode';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {FlippedReturnIcon} from 'sentry/components/events/autofix/insights/autofixInsightCard';
-import {IconChevron, IconCopy, IconLink, IconThumb} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconLink} from 'sentry/icons/iconLink';
+import {IconThumb} from 'sentry/icons/iconThumb';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {MarkedText} from 'sentry/utils/marked/markedText';

@@ -2,10 +2,12 @@ import {Component, Fragment} from 'react';
 import styled from '@emotion/styled';
 import difference from 'lodash/difference';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
 
 import {openProjectCreationModal} from 'sentry/actionCreators/modal';
 import {components} from 'sentry/components/forms/controls/reactSelectWrapper';
@@ -15,14 +17,12 @@ import type {FormModel} from 'sentry/components/forms/model';
 import type {ProjectMapperType} from 'sentry/components/forms/types';
 import {IdBadge} from 'sentry/components/idBadge';
 import {PanelAlert} from 'sentry/components/panels/panelAlert';
-import {
-  IconAdd,
-  IconArrow,
-  IconDelete,
-  IconGeneric,
-  IconOpen,
-  IconVercel,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconGeneric} from 'sentry/icons/iconGeneric';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconVercel} from 'sentry/icons/iconVercel';
 import {t} from 'sentry/locale';
 import {removeAtArrayIndex} from 'sentry/utils/array/removeAtArrayIndex';
 import {safeGetQsParam} from 'sentry/utils/integrationUtil';

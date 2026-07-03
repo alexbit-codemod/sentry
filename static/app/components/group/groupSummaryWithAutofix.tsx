@@ -2,7 +2,8 @@ import React, {useMemo} from 'react';
 import styled from '@emotion/styled';
 import {motion} from 'framer-motion';
 
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {CopyToClipboardButton} from 'sentry/components/copyToClipboardButton';
 import {AutofixStepFeedback} from 'sentry/components/events/autofix/autofixStepFeedback';
@@ -20,7 +21,9 @@ import {
 } from 'sentry/components/events/autofix/utils';
 import {GroupSummary} from 'sentry/components/group/groupSummary';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconCode, IconFix, IconFocus} from 'sentry/icons';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconFix} from 'sentry/icons/iconFix';
+import {IconFocus} from 'sentry/icons/iconFocus';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

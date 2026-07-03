@@ -5,17 +5,20 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import cloneDeep from 'lodash/cloneDeep';
 
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect, TriggerLabel} from '@sentry/scraps/compactSelect';
-import {Input} from '@sentry/scraps/input';
-import {Flex, Stack, type FlexProps} from '@sentry/scraps/layout';
-import {Radio} from '@sentry/scraps/radio';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {TriggerLabel} from '@sentry/scraps/compactSelect/control';
+import {Input} from '@sentry/scraps/input/input';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openLinkToDashboardModal} from 'sentry/actionCreators/modal';
 import {RadioLineItem} from 'sentry/components/forms/controls/radioGroup';
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';
-import {IconDelete, IconLink} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconLink} from 'sentry/icons/iconLink';
 import {t, tct} from 'sentry/locale';
 import type {SelectValue} from 'sentry/types/core';
 import {defined} from 'sentry/utils';

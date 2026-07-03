@@ -1,6 +1,6 @@
 import {useCallback, useEffect, useRef, useState} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {BooleanField} from 'sentry/components/forms/fields/booleanField';

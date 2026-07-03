@@ -1,6 +1,7 @@
 import {Access} from 'sentry/components/acl/access';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconAdd, IconSettings} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';
 import type {AddIntegrationButton} from 'sentry/views/settings/organizationIntegrations/addIntegrationButton';

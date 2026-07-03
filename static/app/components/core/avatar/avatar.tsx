@@ -2,7 +2,7 @@ import type React from 'react';
 import styled from '@emotion/styled';
 import classNames from 'classnames';
 
-import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip';
+import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip/tooltip';
 
 import {ImageAvatar} from './imageAvatar/imageAvatar';
 import {LetterAvatar} from './letterAvatar/letterAvatar';

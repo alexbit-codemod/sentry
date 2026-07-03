@@ -1,9 +1,9 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
 
 import {
   addErrorMessage,
@@ -12,7 +12,7 @@ import {
 } from 'sentry/actionCreators/indicator';
 import {ConfirmDelete} from 'sentry/components/confirmDelete';
 import {PanelItem} from 'sentry/components/panels/panelItem';
-import {IconDelete} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t} from 'sentry/locale';
 import type {ApiApplication} from 'sentry/types/user';
 import {useApi} from 'sentry/utils/useApi';

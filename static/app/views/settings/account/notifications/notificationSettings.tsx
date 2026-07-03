@@ -3,9 +3,11 @@ import styled from '@emotion/styled';
 import {mutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {AutoSaveForm, FieldGroup, FormSearch} from '@sentry/scraps/form';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {Link} from '@sentry/scraps/link/link';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {LoadingError} from 'sentry/components/loadingError';

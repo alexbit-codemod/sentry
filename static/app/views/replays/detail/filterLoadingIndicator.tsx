@@ -1,7 +1,7 @@
 import type {ReactNode} from 'react';
 
-import {Stack} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {t} from 'sentry/locale';

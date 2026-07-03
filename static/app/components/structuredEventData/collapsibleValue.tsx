@@ -1,11 +1,11 @@
 import {Children, useState, type ReactNode} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Text} from '@sentry/scraps/text/text';
 
 import {useExpandedState} from 'sentry/components/structuredEventData/useExpandedState';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t, tn} from 'sentry/locale';
 
 interface Props {

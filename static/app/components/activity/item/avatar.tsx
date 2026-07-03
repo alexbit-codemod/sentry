@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Flex} from '@sentry/scraps/layout';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconSentry} from 'sentry/icons';
+import {IconSentry} from 'sentry/icons/iconSentry';
 import type {AvatarUser} from 'sentry/types/user';
 
 type Props = {

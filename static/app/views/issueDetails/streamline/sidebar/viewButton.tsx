@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button';
+import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button/linkButton';
 
 export function ViewButton({children, ...props}: LinkButtonProps) {
   return (

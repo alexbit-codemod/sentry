@@ -1,6 +1,6 @@
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {AutofixFeedback} from 'sentry/components/events/autofix/autofixFeedback';
 import {DrawerHeader} from 'sentry/components/globalDrawer/components';

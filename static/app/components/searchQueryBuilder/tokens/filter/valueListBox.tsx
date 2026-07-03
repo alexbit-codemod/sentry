@@ -3,8 +3,8 @@ import {createPortal} from 'react-dom';
 import styled from '@emotion/styled';
 import {isMac} from '@react-aria/utils';
 
-import {ListBox} from '@sentry/scraps/compactSelect';
-import type {SelectOptionOrSectionWithKey} from '@sentry/scraps/compactSelect';
+import {ListBox} from '@sentry/scraps/compactSelect/listBox';
+import type {SelectOptionOrSectionWithKey} from '@sentry/scraps/compactSelect/types';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Overlay} from 'sentry/components/overlay';

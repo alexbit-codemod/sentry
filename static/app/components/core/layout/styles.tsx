@@ -6,8 +6,8 @@ import type {
   BreakpointSize,
   RadiusSize,
   SpaceSize,
-  Theme,
 } from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 // It is unfortunate, but Emotion seems to use the fn callback name in the classname, so lets keep it short.
 export function rc<T>(

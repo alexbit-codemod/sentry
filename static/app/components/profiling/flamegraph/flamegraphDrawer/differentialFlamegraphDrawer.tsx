@@ -2,13 +2,13 @@ import type {MouseEventHandler} from 'react';
 import {memo, useCallback, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {ExportProfileButton} from 'sentry/components/profiling/exportProfileButton';
-import {IconPanel} from 'sentry/icons';
+import {IconPanel} from 'sentry/icons/iconPanel';
 import {t} from 'sentry/locale';
 import type {
   CanvasPoolManager,

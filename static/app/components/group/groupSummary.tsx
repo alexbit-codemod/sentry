@@ -2,21 +2,21 @@ import {isValidElement, useEffect, useLayoutEffect, useState} from 'react';
 import styled from '@emotion/styled';
 import {motion} from 'framer-motion';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
 import {AiPrivacyTooltip} from 'sentry/components/aiPrivacyTooltip';
 import {makeAutofixQueryKey} from 'sentry/components/events/autofix/useAutofix';
 import {Placeholder} from 'sentry/components/placeholder';
-import {
-  IconChevron,
-  IconDocs,
-  IconFatal,
-  IconFocus,
-  IconRefresh,
-  IconSpan,
-} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconDocs} from 'sentry/icons/iconDocs';
+import {IconFatal} from 'sentry/icons/iconFatal';
+import {IconFocus} from 'sentry/icons/iconFocus';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconSpan} from 'sentry/icons/iconSpan';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

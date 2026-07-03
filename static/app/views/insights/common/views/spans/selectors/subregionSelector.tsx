@@ -4,8 +4,8 @@ import {
   CompactSelect,
   type SelectOption,
   type SelectProps,
-} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {QuestionTooltip} from 'sentry/components/questionTooltip';

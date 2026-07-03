@@ -2,14 +2,14 @@ import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 import type {DistributedOmit} from 'type-fest';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 import type {
   MultipleSelectProps,
   SelectOption,
-  SelectOptionWithKey,
   SingleSelectProps,
-} from '@sentry/scraps/compactSelect';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {Truncate} from 'sentry/components/truncate';

@@ -1,8 +1,9 @@
 import {Component} from 'react';
 
-import type {ControlProps} from '@sentry/scraps/select';
-import {Select, SelectOption} from '@sentry/scraps/select';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {SelectOption} from '@sentry/scraps/select/option';
+import type {ControlProps} from '@sentry/scraps/select/select';
+import {Select} from '@sentry/scraps/select/select';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openConfirmModal} from 'sentry/components/confirm';
 import type {

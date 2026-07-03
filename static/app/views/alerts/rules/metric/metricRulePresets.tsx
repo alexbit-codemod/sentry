@@ -1,4 +1,4 @@
-import type {LinkProps} from '@sentry/scraps/link';
+import type {LinkProps} from '@sentry/scraps/link/link';
 
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

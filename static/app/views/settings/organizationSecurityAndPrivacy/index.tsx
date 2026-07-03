@@ -1,16 +1,13 @@
 import {mutationOptions, useMutation} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {
-  AutoSaveForm,
-  defaultFormOptions,
-  FieldGroup,
-  FormSearch,
-  useScrapsForm,
-} from '@sentry/scraps/form';
-import {Flex} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {updateOrganization} from 'sentry/actionCreators/organizations';

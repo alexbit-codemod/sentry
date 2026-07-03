@@ -3,11 +3,12 @@ import styled from '@emotion/styled';
 
 import replaysDeadRageBackground from 'sentry-images/spot/replay-dead-rage-changelog.svg';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {PageBanner} from 'sentry/components/alerts/pageBanner';
-import {IconBroadcast} from 'sentry/icons';
+import {IconBroadcast} from 'sentry/icons/iconBroadcast';
 import * as Storybook from 'sentry/stories';
 
 export default Storybook.story('PageBanner', story => {

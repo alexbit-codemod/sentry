@@ -2,21 +2,19 @@ import {useEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {InsightSources} from 'sentry/components/events/autofix/types';
-import {
-  IconChat,
-  IconCode,
-  IconCommit,
-  IconFatal,
-  IconGlobe,
-  IconList,
-  IconProfiling,
-  IconSpan,
-  IconStack,
-} from 'sentry/icons';
+import {IconChat} from 'sentry/icons/iconChat';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconCommit} from 'sentry/icons/iconCommit';
+import {IconFatal} from 'sentry/icons/iconFatal';
+import {IconGlobe} from 'sentry/icons/iconGlobe';
+import {IconList} from 'sentry/icons/iconList';
+import {IconProfiling} from 'sentry/icons/iconProfiling';
+import {IconSpan} from 'sentry/icons/iconSpan';
+import {IconStack} from 'sentry/icons/iconStack';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {MarkedText} from 'sentry/utils/marked/markedText';

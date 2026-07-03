@@ -1,9 +1,9 @@
 import {Fragment, useCallback, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
+import {Button} from '@sentry/scraps/button/button';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {
   addErrorMessage,

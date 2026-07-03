@@ -1,14 +1,18 @@
 import {useEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Image} from '@sentry/scraps/image';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
-import {Slider} from '@sentry/scraps/slider';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Image} from '@sentry/scraps/image/image';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
+import {Slider} from '@sentry/scraps/slider/slider';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {ContentSliderDiff} from 'sentry/components/contentSliderDiff';
-import {IconInput, IconPause, IconStack} from 'sentry/icons';
+import {IconInput} from 'sentry/icons/iconInput';
+import {IconPause} from 'sentry/icons/iconPause';
+import {IconStack} from 'sentry/icons/iconStack';
 import {t} from 'sentry/locale';
 import type {SnapshotDiffPair} from 'sentry/views/preprod/types/snapshotTypes';
 

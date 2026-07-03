@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {SeerDrawerHeader} from 'sentry/components/events/autofix/drawer/drawerHeader';
 import {SeerDrawerNavigator} from 'sentry/components/events/autofix/drawer/drawerNavigator';

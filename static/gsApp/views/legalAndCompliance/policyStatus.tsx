@@ -1,9 +1,10 @@
 import moment from 'moment-timezone';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconCheckmark, IconSubtract} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 
 import type {Policy} from 'getsentry/types';
 

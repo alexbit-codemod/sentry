@@ -7,7 +7,7 @@ import {
   type RenderFunctionBaggage,
 } from 'sentry/utils/discover/fieldRenderers';
 import {generateLinkToEventInTraceView} from 'sentry/utils/discover/urls';
-import type {Theme} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 import {useNavigate} from 'sentry/utils/useNavigate';
 import {
   AttributesTree,

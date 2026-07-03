@@ -1,7 +1,7 @@
 import clamp from 'lodash/clamp';
 
-import {InfoText} from '@sentry/scraps/info';
-import {ExternalLink} from '@sentry/scraps/link';
+import {InfoText} from '@sentry/scraps/info/infoText';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {tct} from 'sentry/locale';
 import {defined} from 'sentry/utils';

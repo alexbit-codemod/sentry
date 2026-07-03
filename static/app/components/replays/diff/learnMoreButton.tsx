@@ -2,12 +2,14 @@ import type {ComponentProps, ReactNode} from 'react';
 import {ClassNames, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {AnalyticsArea, useAnalyticsArea} from 'sentry/components/analyticsArea';
 import {Hovercard} from 'sentry/components/hovercard';
-import {IconOpen, IconQuestion} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
 import {t} from 'sentry/locale';
 
 function Resource({

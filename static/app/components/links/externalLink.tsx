@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 /**
  * @deprecated Use `ExternalLink` from `@sentry/scraps/link` instead.

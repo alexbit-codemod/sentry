@@ -1,8 +1,8 @@
 import {useEffect} from 'react';
 import * as Sentry from '@sentry/react';
 
-import {Container} from '@sentry/scraps/layout';
-import type {ContainerProps} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import type {ContainerProps} from '@sentry/scraps/layout/container';
 
 import {useHasPageFrameFeature} from 'sentry/views/navigation/useHasPageFrameFeature';
 

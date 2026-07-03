@@ -4,7 +4,7 @@ import {OrganizationFixture} from 'sentry-fixture/organization';
 import {ProjectFixture} from 'getsentry-test/fixtures/project';
 import {renderHook} from 'sentry-test/reactTestingLibrary';
 
-import type {ButtonProps} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
 
 import {OrganizationContext} from 'sentry/views/organizationContext';
 

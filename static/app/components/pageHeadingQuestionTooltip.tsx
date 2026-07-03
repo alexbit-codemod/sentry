@@ -1,7 +1,7 @@
-import {InfoTip} from '@sentry/scraps/info';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {InfoTip} from '@sentry/scraps/info/infoTip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 

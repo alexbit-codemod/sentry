@@ -2,8 +2,8 @@ import {useCallback, useMemo} from 'react';
 import styled from '@emotion/styled';
 import cloneDeep from 'lodash/cloneDeep';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Select} from '@sentry/scraps/select/select';
 
 import {t} from 'sentry/locale';
 import type {Project} from 'sentry/types/project';

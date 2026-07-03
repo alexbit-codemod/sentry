@@ -5,7 +5,7 @@ import {motion} from 'framer-motion';
 import BugAImage from 'sentry-images/spot/broken-code-light.svg';
 import BugBImage from 'sentry-images/spot/seer-config-bug-1.svg';
 
-import {Image} from '@sentry/scraps/image';
+import {Image} from '@sentry/scraps/image/image';
 
 import {testableTransition} from 'sentry/utils/testableTransition';
 

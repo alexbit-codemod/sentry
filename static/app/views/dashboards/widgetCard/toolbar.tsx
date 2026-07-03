@@ -2,10 +2,13 @@ import styled from '@emotion/styled';
 // eslint-disable-next-line no-restricted-imports
 import color from 'color';
 
-import {Button} from '@sentry/scraps/button';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconCopy, IconDelete, IconEdit, IconGrabbable} from 'sentry/icons';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconEdit} from 'sentry/icons/iconEdit';
+import {IconGrabbable} from 'sentry/icons/iconGrabbable';
 import {t} from 'sentry/locale';
 import {DRAG_HANDLE_CLASS} from 'sentry/views/dashboards/dashboard';
 

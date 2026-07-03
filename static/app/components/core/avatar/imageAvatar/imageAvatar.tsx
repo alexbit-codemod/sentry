@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 import type {Tagged} from 'type-fest';
 
-import {Image, type ImageProps} from '@sentry/scraps/image';
+import {Image, type ImageProps} from '@sentry/scraps/image/image';
 
 // eslint-disable-next-line no-relative-import-paths/no-relative-import-paths
 import {baseAvatarStyles, type BaseAvatarStyleProps} from '../avatarComponentStyles';

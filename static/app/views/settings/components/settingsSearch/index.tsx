@@ -1,10 +1,10 @@
 import {useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {InputGroup} from '@sentry/scraps/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import {Search} from 'sentry/components/search';
-import {IconSearch} from 'sentry/icons';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 import {useHotkeys} from 'sentry/utils/useHotkeys';
 

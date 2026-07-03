@@ -2,11 +2,12 @@ import {Fragment} from 'react';
 import {ClassNames} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {MenuListItem} from '@sentry/scraps/menuListItem';
-import {CheckWrap} from '@sentry/scraps/select';
+import {MenuListItem} from '@sentry/scraps/menuListItem/menuListItem';
+import {CheckWrap} from '@sentry/scraps/select/select';
 
 import type {components as selectComponents} from 'sentry/components/forms/controls/reactSelectWrapper';
-import {IconAdd, IconCheckmark} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 import {defined} from 'sentry/utils';
 
 type Props = React.ComponentProps<typeof selectComponents.Option>;

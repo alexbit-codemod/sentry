@@ -3,8 +3,8 @@ import pick from 'lodash/pick';
 import round from 'lodash/round';
 import moment from 'moment-timezone';
 
-import type {TagProps} from '@sentry/scraps/badge';
-import {ExternalLink} from '@sentry/scraps/link';
+import type {TagProps} from '@sentry/scraps/badge/tag';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {DateTimeObject} from 'sentry/components/charts/utils';
 import {PAGE_URL_PARAM, URL_PARAM} from 'sentry/components/pageFilters/constants';

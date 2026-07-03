@@ -5,8 +5,9 @@ import * as Sentry from '@sentry/react';
 import isEqual from 'lodash/isEqual';
 import * as qs from 'query-string';
 
-import {Container} from '@sentry/scraps/layout';
-import {TabPanels, Tabs} from '@sentry/scraps/tabs';
+import {Container} from '@sentry/scraps/layout/container';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {FloatingFeedbackButton} from 'sentry/components/feedbackButton/floatingFeedbackButton';
 import {useDrawer} from 'sentry/components/globalDrawer';

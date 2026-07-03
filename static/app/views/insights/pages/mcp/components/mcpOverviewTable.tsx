@@ -1,6 +1,6 @@
 import {useCallback} from 'react';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {

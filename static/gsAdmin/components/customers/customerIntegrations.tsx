@@ -1,5 +1,5 @@
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {PluginIcon} from 'sentry/plugins/components/pluginIcon';
 

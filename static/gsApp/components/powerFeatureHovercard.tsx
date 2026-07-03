@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Hovercard} from 'sentry/components/hovercard';
-import {IconLightning} from 'sentry/icons';
+import {IconLightning} from 'sentry/icons/iconLightning';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {withOrganization} from 'sentry/utils/withOrganization';

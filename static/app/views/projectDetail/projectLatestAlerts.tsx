@@ -2,8 +2,8 @@ import styled from '@emotion/styled';
 import type {Location} from 'history';
 import pick from 'lodash/pick';
 
-import {AlertBadge} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
+import {AlertBadge} from '@sentry/scraps/badge/alertBadge';
+import {Link} from '@sentry/scraps/link/link';
 
 import {SectionHeading} from 'sentry/components/charts/styles';
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';
@@ -12,7 +12,10 @@ import {URL_PARAM} from 'sentry/components/pageFilters/constants';
 import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
 import {Placeholder} from 'sentry/components/placeholder';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconCheckmark, IconExclamation, IconFire, IconOpen} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconExclamation} from 'sentry/icons/iconExclamation';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

@@ -1,6 +1,6 @@
 import {render, screen, userEvent} from 'sentry-test/reactTestingLibrary';
 
-import {TooltipContext} from '@sentry/scraps/tooltip';
+import {TooltipContext} from '@sentry/scraps/tooltip/tooltip';
 
 import {ActionType} from 'sentry/types/workflowEngine/actions';
 

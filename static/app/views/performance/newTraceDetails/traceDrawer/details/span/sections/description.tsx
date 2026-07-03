@@ -2,10 +2,11 @@ import {Fragment, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 import type {Location} from 'history';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Image} from '@sentry/scraps/image';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Image} from '@sentry/scraps/image/image';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
 
 import {CopyToClipboardButton} from 'sentry/components/copyToClipboardButton';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

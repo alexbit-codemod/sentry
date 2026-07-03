@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {IconMail} from 'sentry/icons';
+import {IconMail} from 'sentry/icons/iconMail';
 import {t} from 'sentry/locale';
 import {PluginIcon, type PluginIconProps} from 'sentry/plugins/components/pluginIcon';
 import {ActionType} from 'sentry/types/workflowEngine/actions';

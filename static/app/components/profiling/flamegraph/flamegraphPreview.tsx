@@ -3,7 +3,7 @@ import {useCallback, useEffect, useLayoutEffect, useMemo, useState} from 'react'
 import styled from '@emotion/styled';
 import {vec2, type mat3} from 'gl-matrix';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {FlamegraphTooltip} from 'sentry/components/profiling/flamegraph/flamegraphTooltip';
 import {useCanvasScroll} from 'sentry/components/profiling/flamegraph/interactions/useCanvasScroll';

@@ -1,7 +1,7 @@
 import {useEffect} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {deleteUptimeRule} from 'sentry/actionCreators/uptime';
 import * as Layout from 'sentry/components/layouts/thirds';

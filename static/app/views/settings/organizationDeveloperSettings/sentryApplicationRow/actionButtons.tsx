@@ -1,8 +1,11 @@
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {ConfirmDelete} from 'sentry/components/confirmDelete';
-import {IconDelete, IconStats, IconUpgrade} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconStats} from 'sentry/icons/iconStats';
+import {IconUpgrade} from 'sentry/icons/iconUpgrade';
 import {t} from 'sentry/locale';
 import type {SentryApp} from 'sentry/types/integrations';
 import type {Organization} from 'sentry/types/organization';

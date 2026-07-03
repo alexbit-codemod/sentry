@@ -5,7 +5,7 @@ import styled from '@emotion/styled';
 import modifyColor from 'color';
 import {useReducedMotion} from 'framer-motion';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {ParseResult, TokenResult} from './parser';
 import {Token} from './parser';

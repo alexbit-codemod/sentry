@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {FilteredAnnotatedTextValue} from './filteredAnnotatedTextValue';
 import {Redaction} from './redaction';

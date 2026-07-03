@@ -1,7 +1,7 @@
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
-import {IconLightning} from 'sentry/icons';
+import {IconLightning} from 'sentry/icons/iconLightning';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {AvatarProject} from 'sentry/types/project';

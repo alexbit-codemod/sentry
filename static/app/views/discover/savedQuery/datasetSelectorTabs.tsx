@@ -1,4 +1,4 @@
-import {TabList} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {t} from 'sentry/locale';

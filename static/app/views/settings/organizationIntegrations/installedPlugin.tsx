@@ -1,10 +1,11 @@
 import {Component, Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {
   addErrorMessage,
@@ -14,7 +15,8 @@ import {
 import type {Client} from 'sentry/api';
 import {Confirm} from 'sentry/components/confirm';
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
-import {IconDelete, IconSettings} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 import type {PluginNoProject, PluginProjectItem} from 'sentry/types/integrations';
 import type {Organization} from 'sentry/types/organization';

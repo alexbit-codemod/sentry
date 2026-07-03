@@ -1,6 +1,7 @@
 import {useMemo, useRef, useState} from 'react';
 
-import {getItemsWithKeys, type SelectOptionWithKey} from '@sentry/scraps/compactSelect';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
+import {getItemsWithKeys} from '@sentry/scraps/compactSelect/utils';
 
 import type {
   SuggestionItem,

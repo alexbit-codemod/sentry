@@ -2,8 +2,8 @@ import {useRef, useState} from 'react';
 import {useOption} from '@react-aria/listbox';
 import type {ComboBoxState} from '@react-stately/combobox';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
 
 import {AiPrivacyTooltip} from 'sentry/components/aiPrivacyTooltip';
 import {
@@ -11,7 +11,7 @@ import {
   AskSeerListItem,
 } from 'sentry/components/searchQueryBuilder/askSeer/components';
 import {useSearchQueryBuilder} from 'sentry/components/searchQueryBuilder/context';
-import {IconSeer} from 'sentry/icons';
+import {IconSeer} from 'sentry/icons/iconSeer';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useOrganization} from 'sentry/utils/useOrganization';

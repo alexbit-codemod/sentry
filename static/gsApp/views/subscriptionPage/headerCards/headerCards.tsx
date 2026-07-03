@@ -1,4 +1,4 @@
-import {Grid} from '@sentry/scraps/layout';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import type {Organization} from 'sentry/types/organization';

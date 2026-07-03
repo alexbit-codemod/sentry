@@ -1,6 +1,6 @@
 import {Fragment, useCallback, useState} from 'react';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {
   addErrorMessage,

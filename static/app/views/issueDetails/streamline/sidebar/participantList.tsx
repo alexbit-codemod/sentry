@@ -2,8 +2,10 @@ import {Fragment} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {AvatarList, TeamAvatar, UserAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
+import {AvatarList} from '@sentry/scraps/avatar/avatarList';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Button} from '@sentry/scraps/button/button';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {Overlay, PositionWrapper} from 'sentry/components/overlay';

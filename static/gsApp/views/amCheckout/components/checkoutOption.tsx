@@ -1,9 +1,10 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Separator} from '@sentry/scraps/separator';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Separator} from '@sentry/scraps/separator/separator';
 
 export function CheckoutOption({
   isSelected,

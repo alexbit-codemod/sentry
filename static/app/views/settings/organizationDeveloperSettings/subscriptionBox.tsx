@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Stack} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

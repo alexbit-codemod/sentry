@@ -2,7 +2,7 @@ import {useCallback, useRef, useState} from 'react';
 import {Item} from '@react-stately/collections';
 import type {Node} from '@react-types/shared';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {useSeerAcknowledgeMutation} from 'sentry/components/events/autofix/useSeerAcknowledgeMutation';
 import {ASK_SEER_CONSENT_ITEM_KEY} from 'sentry/components/searchQueryBuilder/askSeer/askSeerConsentOption';

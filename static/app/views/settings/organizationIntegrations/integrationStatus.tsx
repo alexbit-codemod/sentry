@@ -1,7 +1,7 @@
 import {useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {CircleIndicator} from 'sentry/components/circleIndicator';
 import type {IntegrationInstallationStatus} from 'sentry/types/integrations';

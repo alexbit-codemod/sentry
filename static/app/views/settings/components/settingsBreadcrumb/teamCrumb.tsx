@@ -1,4 +1,4 @@
-import {TeamAvatar} from '@sentry/scraps/avatar';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
 
 import {IdBadge} from 'sentry/components/idBadge';
 import {t} from 'sentry/locale';

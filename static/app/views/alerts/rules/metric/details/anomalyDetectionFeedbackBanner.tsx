@@ -1,7 +1,7 @@
 import {Fragment, useCallback} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
 import {useDismissable} from 'sentry/components/banner';
 import {feedbackClient} from 'sentry/components/featureFeedback/feedbackModal';

@@ -1,9 +1,9 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {InputGroup} from '@sentry/scraps/input';
-import {Grid} from '@sentry/scraps/layout';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {
   CrumbContainer,
@@ -28,7 +28,7 @@ import {
   KeyValueData,
   type KeyValueDataContentProps,
 } from 'sentry/components/keyValueData';
-import {IconSearch} from 'sentry/icons';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

@@ -1,6 +1,6 @@
 import {Component} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {uniqueId} from 'sentry/utils/guid';
 

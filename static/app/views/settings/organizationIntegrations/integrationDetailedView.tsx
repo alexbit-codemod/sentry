@@ -2,9 +2,10 @@ import {Fragment, useCallback, useMemo} from 'react';
 import {mutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {Alert} from '@sentry/scraps/alert';
-import {AutoSaveForm, FieldGroup} from '@sentry/scraps/form';
-import {Flex} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {updateOrganization} from 'sentry/actionCreators/organizations';

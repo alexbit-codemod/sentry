@@ -2,17 +2,20 @@ import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 import * as qs from 'query-string';
 
-import {Avatar} from '@sentry/scraps/avatar';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import type {SelectKey, SelectOption} from '@sentry/scraps/compactSelect';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Avatar} from '@sentry/scraps/avatar/avatar';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import type {SelectKey, SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {addLoadingMessage} from 'sentry/actionCreators/indicator';
 import {FeatureDisabled} from 'sentry/components/acl/featureDisabled';
 import {HookOrDefault} from 'sentry/components/hookOrDefault';
-import {IconAdd, IconLightning} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconLightning} from 'sentry/icons/iconLightning';
 import {t} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import type {GithubInstallationInstallButtonProps} from 'sentry/types/hooks';

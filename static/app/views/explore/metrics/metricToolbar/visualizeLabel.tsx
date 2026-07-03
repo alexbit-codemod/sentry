@@ -1,11 +1,11 @@
 import type {MouseEventHandler} from 'react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconShow} from 'sentry/icons';
 import {IconHide} from 'sentry/icons/iconHide';
+import {IconShow} from 'sentry/icons/iconShow';
 import type {Visualize} from 'sentry/views/explore/queryParams/visualize';
 import {getVisualizeLabel} from 'sentry/views/explore/toolbar/toolbarVisualize';
 

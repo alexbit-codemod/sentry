@@ -1,11 +1,11 @@
 import {useCallback, useEffect, useMemo, useState, type MouseEvent} from 'react';
 import styled from '@emotion/styled';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
 
 import {PerformanceDuration} from 'sentry/components/performanceDuration';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {trackAnalytics} from 'sentry/utils/analytics';

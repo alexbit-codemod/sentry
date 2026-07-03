@@ -1,11 +1,12 @@
 import styled from '@emotion/styled';
 import PartnerPlanEndingBackground from 'getsentry-images/partnership/plan-ending.svg';
 
-import {Tag} from '@sentry/scraps/badge';
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
-import {IconClock} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
 import {t, tn} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 

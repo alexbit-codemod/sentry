@@ -2,9 +2,9 @@ import {css, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 import omit from 'lodash/omit';
 
-import {Flex} from '@sentry/scraps/layout';
-import type {LinkProps} from '@sentry/scraps/link';
-import {Link} from '@sentry/scraps/link';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {Link} from '@sentry/scraps/link/link';
 
 type MenuItemProps = {
   /**

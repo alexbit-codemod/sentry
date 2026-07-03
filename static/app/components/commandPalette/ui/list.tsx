@@ -7,15 +7,16 @@ import {useTreeState} from '@react-stately/tree';
 
 import error from 'sentry-images/spot/computer-missing.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {ListBox} from '@sentry/scraps/compactSelect';
-import {Image} from '@sentry/scraps/image';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {InnerWrap} from '@sentry/scraps/menuListItem';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {ListBox} from '@sentry/scraps/compactSelect/listBox';
+import {Image} from '@sentry/scraps/image/image';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {InnerWrap} from '@sentry/scraps/menuListItem/menuListItem';
+import {Text} from '@sentry/scraps/text/text';
 
 import type {CommandPaletteActionWithKey} from 'sentry/components/commandPalette/types';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 
 type CommandPaletteSection = {

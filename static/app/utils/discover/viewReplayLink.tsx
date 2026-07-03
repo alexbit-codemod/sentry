@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Link, type LinkProps} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Link, type LinkProps} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import {useReplayExists} from 'sentry/utils/replayCount/useReplayExists';

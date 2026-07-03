@@ -2,8 +2,9 @@ import styled from '@emotion/styled';
 
 import Missing from 'sentry-images/missing.png';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 interface BuildErrorProps {
   message: string;

@@ -6,8 +6,8 @@ import {motion} from 'framer-motion';
 
 import OnboardingInstall from 'sentry-images/spot/onboarding-install.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 import {testableTransition} from 'sentry/utils/testableTransition';

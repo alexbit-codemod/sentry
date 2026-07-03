@@ -1,5 +1,8 @@
-import type {SelectOption, SelectSection} from '@sentry/scraps/compactSelect';
-import {Text} from '@sentry/scraps/text';
+import type {
+  SelectOption,
+  SelectSection,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Text} from '@sentry/scraps/text/text';
 
 import type {FilterKeySection} from 'sentry/components/searchQueryBuilder/types';
 import {t} from 'sentry/locale';

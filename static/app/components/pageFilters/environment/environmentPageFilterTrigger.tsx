@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Badge} from '@sentry/scraps/badge';
+import {Badge} from '@sentry/scraps/badge/badge';
 import {OverlayTrigger, type TriggerProps} from '@sentry/scraps/overlayTrigger';
 
 import {t} from 'sentry/locale';

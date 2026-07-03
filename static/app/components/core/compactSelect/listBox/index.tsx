@@ -6,14 +6,14 @@ import type {ListState} from '@react-stately/list';
 import type {CollectionChildren, Node} from '@react-types/shared';
 import {useVirtualizer} from '@tanstack/react-virtual';
 
+import type {SelectKey, SelectSection} from '@sentry/scraps/compactSelect/compactSelect';
 import {
   ListLabel,
   ListSeparator,
   ListWrap,
   SizeLimitMessage,
-} from '@sentry/scraps/compactSelect';
-import type {SelectKey, SelectSection} from '@sentry/scraps/compactSelect';
-import {Container} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/styles';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {t} from 'sentry/locale';
 import type {FormSize} from 'sentry/utils/theme';

@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import type {LinkProps} from '@sentry/scraps/link';
-import {Link} from '@sentry/scraps/link';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {AutoSelectText} from 'sentry/components/autoSelectText';
 

@@ -1,7 +1,7 @@
 import {useEffect} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {useFetchCrashReport} from 'sentry/components/feedback/feedbackItem/useFetchCrashReport';
 import {GroupHeaderRow} from 'sentry/components/groupHeaderRow';

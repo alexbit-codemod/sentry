@@ -2,7 +2,7 @@
 title: CompactSelect
 description: A versatile dropdown select component for non-form contexts, supporting sections, search, multi-select, custom triggers, and performance optimizations.
 category: controls
-source: '@sentry/scraps/compactSelect'
+source: '@sentry/scraps/compactSelect/compactSelect'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/compactSelect/index.tsx
@@ -14,12 +14,13 @@ resources:
 
 import {useState} from 'react';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/compactSelect');
+export const documentation =
+  import('!!type-loader!@sentry/scraps/compactSelect/compactSelect');
 
 `<CompactSelect>` is a general-purpose dropdown select component designed for use outside of forms. It's highly capable, supporting features like sections, search, multi-select, custom triggers, virtualization, and more.
 

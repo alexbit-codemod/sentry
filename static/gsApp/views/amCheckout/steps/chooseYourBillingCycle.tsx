@@ -1,6 +1,7 @@
 import {useMemo} from 'react';
 
-import {Flex, Grid} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {t} from 'sentry/locale';
 

@@ -1,8 +1,8 @@
 import {useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {Stack} from '@sentry/scraps/layout';
-import {TooltipContext} from '@sentry/scraps/tooltip';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {TooltipContext} from '@sentry/scraps/tooltip/tooltip';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {Placeholder} from 'sentry/components/placeholder';

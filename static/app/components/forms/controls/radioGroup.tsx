@@ -3,8 +3,8 @@ import type {PopperProps} from 'react-popper';
 import isPropValid from '@emotion/is-prop-valid';
 import styled from '@emotion/styled';
 
-import {Radio} from '@sentry/scraps/radio';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 interface ContainerProps extends React.HTMLAttributes<HTMLDivElement> {
   orientInline?: boolean;

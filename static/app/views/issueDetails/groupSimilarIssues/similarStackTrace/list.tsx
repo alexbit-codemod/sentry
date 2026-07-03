@@ -1,7 +1,7 @@
 import {Fragment, useState} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';
 import {Pagination} from 'sentry/components/pagination';

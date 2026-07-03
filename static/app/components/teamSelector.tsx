@@ -5,18 +5,23 @@ import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 import type {DistributedOmit} from 'type-fest';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import type {ControlProps, GeneralSelectValue, StylesConfig} from '@sentry/scraps/select';
-import {Select} from '@sentry/scraps/select';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {
+  ControlProps,
+  GeneralSelectValue,
+  StylesConfig,
+} from '@sentry/scraps/select/select';
+import {Select} from '@sentry/scraps/select/select';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openCreateTeamModal} from 'sentry/actionCreators/modal';
 import {addTeamToProject} from 'sentry/actionCreators/projects';
 import {createFilter} from 'sentry/components/forms/controls/reactSelectWrapper';
 import {IdBadge} from 'sentry/components/idBadge';
 import {DEFAULT_DEBOUNCE_DURATION} from 'sentry/constants';
-import {IconAdd, IconUser} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t} from 'sentry/locale';
 import type {Team} from 'sentry/types/organization';
 import type {Project} from 'sentry/types/project';

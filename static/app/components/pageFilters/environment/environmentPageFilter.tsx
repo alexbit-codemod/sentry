@@ -4,11 +4,12 @@ import isEqual from 'lodash/isEqual';
 import sortBy from 'lodash/sortBy';
 import xor from 'lodash/xor';
 
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import type {MultipleSelectProps} from '@sentry/scraps/compactSelect';
-import {InfoTip} from '@sentry/scraps/info';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import type {MultipleSelectProps} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {InfoTip} from '@sentry/scraps/info/infoTip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {updateEnvironments} from 'sentry/components/pageFilters/actions';
 import {ALL_ACCESS_PROJECTS} from 'sentry/components/pageFilters/constants';

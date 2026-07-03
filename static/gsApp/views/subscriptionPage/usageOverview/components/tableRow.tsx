@@ -2,12 +2,16 @@ import {Fragment, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {ProgressRing} from 'sentry/components/progressRing';
-import {IconClock, IconLock, IconPlay, IconWarning} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconLock} from 'sentry/icons/iconLock';
+import {IconPlay} from 'sentry/icons/iconPlay';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct, tn} from 'sentry/locale';
 import {DataCategory} from 'sentry/types/core';
 import {getDaysSinceDate} from 'sentry/utils/getDaysSinceDate';

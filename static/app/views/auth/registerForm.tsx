@@ -1,8 +1,8 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {RadioField as RadioBooleanField} from 'sentry/components/forms/fields/radioField';
 import {SecretField} from 'sentry/components/forms/fields/secretField';

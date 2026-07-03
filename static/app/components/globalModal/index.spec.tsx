@@ -6,8 +6,8 @@ import {
   waitForElementToBeRemoved,
 } from 'sentry-test/reactTestingLibrary';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {closeModal, openModal} from 'sentry/actionCreators/modal';
 

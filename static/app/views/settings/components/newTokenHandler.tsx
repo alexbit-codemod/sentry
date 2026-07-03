@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {TextCopyInput} from 'sentry/components/textCopyInput';

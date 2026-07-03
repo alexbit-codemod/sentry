@@ -3,13 +3,9 @@ import styled from '@emotion/styled';
 
 import {FieldMeta} from '@sentry/scraps/form/field/meta';
 import {useFieldContext} from '@sentry/scraps/form/formContext';
-import {
-  Container,
-  Flex,
-  Stack,
-  type FlexProps,
-  type StackProps,
-} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Stack, type StackProps} from '@sentry/scraps/layout/stack';
 
 interface LayoutProps {
   children: React.ReactNode;

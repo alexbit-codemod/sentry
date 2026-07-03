@@ -1,4 +1,4 @@
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {t} from 'sentry/locale';
 import {DrawerTab} from 'sentry/views/issueDetails/groupDistributions/types';

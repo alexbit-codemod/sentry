@@ -8,7 +8,7 @@ import type {KeyboardEvent, Node} from '@react-types/shared';
 import type {
   SelectOptionWithKey,
   SelectSectionWithKey,
-} from '@sentry/scraps/compactSelect';
+} from '@sentry/scraps/compactSelect/types';
 
 import {useArithmeticBuilder} from 'sentry/components/arithmeticBuilder/context';
 import type {Token, TokenFreeText} from 'sentry/components/arithmeticBuilder/token';

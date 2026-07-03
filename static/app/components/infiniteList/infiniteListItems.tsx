@@ -3,7 +3,7 @@ import styled from '@emotion/styled';
 import type {InfiniteData, UseInfiniteQueryResult} from '@tanstack/react-query';
 import {useVirtualizer, type VirtualItem} from '@tanstack/react-virtual';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import type {ApiResult} from 'sentry/api';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

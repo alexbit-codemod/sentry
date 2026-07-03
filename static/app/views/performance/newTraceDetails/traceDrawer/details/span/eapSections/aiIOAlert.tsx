@@ -2,11 +2,12 @@ import {Fragment} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {CodeBlock} from '@sentry/scraps/code';
-import {Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Heading, Prose} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Prose} from '@sentry/scraps/text/prose';
 
 import {t, tct} from 'sentry/locale';
 import type {EventTransaction} from 'sentry/types/event';

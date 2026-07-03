@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 
 import {CommitLink} from 'sentry/components/commitLink';
 import {TimeSince} from 'sentry/components/timeSince';

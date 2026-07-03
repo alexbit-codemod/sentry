@@ -1,5 +1,5 @@
-import {Text} from '@sentry/scraps/text';
-import type {TextProps} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
+import type {TextProps} from '@sentry/scraps/text/text';
 
 import {getDuration} from 'sentry/utils/duration/getDuration';
 import type {UptimeSummary} from 'sentry/views/alerts/rules/uptime/types';

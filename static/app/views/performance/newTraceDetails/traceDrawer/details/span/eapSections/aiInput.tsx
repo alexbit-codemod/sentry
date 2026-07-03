@@ -2,10 +2,10 @@ import {Fragment, useEffect, useEffectEvent, useLayoutEffect, useState} from 're
 import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {t, tct} from 'sentry/locale';
 import type {EventTransaction} from 'sentry/types/event';

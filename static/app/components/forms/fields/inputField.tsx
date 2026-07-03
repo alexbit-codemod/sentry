@@ -1,5 +1,5 @@
-import type {InputProps} from '@sentry/scraps/input';
-import {InputGroup} from '@sentry/scraps/input';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import type {FormFieldProps} from 'sentry/components/forms/formField';
 import {FormField} from 'sentry/components/forms/formField';

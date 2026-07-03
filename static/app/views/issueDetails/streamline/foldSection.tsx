@@ -9,9 +9,9 @@ import React, {
 import styled from '@emotion/styled';
 import {mergeRefs} from '@react-aria/utils';
 
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {Separator, type SeparatorProps} from '@sentry/scraps/separator';
-import {Text} from '@sentry/scraps/text';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {Separator, type SeparatorProps} from '@sentry/scraps/separator/separator';
+import {Text} from '@sentry/scraps/text/text';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {t} from 'sentry/locale';

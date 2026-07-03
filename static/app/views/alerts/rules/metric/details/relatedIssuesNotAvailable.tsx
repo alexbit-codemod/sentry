@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import type {LinkProps} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import type {LinkProps} from '@sentry/scraps/link/link';
 
 import Feature from 'sentry/components/acl/feature';
 import {Panel} from 'sentry/components/panels/panel';

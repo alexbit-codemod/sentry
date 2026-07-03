@@ -1,6 +1,6 @@
 import {useAutoSaveContext} from '@sentry/scraps/form/autoSaveContext';
-import {Flex} from '@sentry/scraps/layout';
-import {Switch, type SwitchProps} from '@sentry/scraps/switch';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Switch, type SwitchProps} from '@sentry/scraps/switch/switch';
 
 import {BaseField, type BaseFieldProps} from './baseField';
 

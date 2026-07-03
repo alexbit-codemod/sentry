@@ -1,13 +1,15 @@
 import styled from '@emotion/styled';
 import type {Location} from 'history';
 
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import {Flex, Grid, type GridProps} from '@sentry/scraps/layout';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {ProjectPageFilter} from 'sentry/components/pageFilters/project/projectPageFilter';
 import {SearchBar} from 'sentry/components/searchBar';
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 
 import {TeamFilter} from './list/rules/teamFilter';

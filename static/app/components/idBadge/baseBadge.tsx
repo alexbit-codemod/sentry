@@ -1,14 +1,12 @@
 import {memo} from 'react';
 import styled from '@emotion/styled';
 
-import {
-  ActorAvatar,
-  OrganizationAvatar,
-  ProjectAvatar,
-  TeamAvatar,
-  UserAvatar,
-} from '@sentry/scraps/avatar';
-import {Flex} from '@sentry/scraps/layout';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {Actor} from 'sentry/types/core';
 import type {Organization, Team} from 'sentry/types/organization';

@@ -2,9 +2,9 @@ import {createContext, useContext, useId} from 'react';
 
 import {useAutoSaveContext} from '@sentry/scraps/form/autoSaveContext';
 import {useFieldContext} from '@sentry/scraps/form/formContext';
-import {Flex} from '@sentry/scraps/layout';
-import {Radio} from '@sentry/scraps/radio';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Text} from '@sentry/scraps/text/text';
 
 import {useAutoSaveIndicator, useLabelId} from './baseField';
 import {GroupProvider} from './groupContext';

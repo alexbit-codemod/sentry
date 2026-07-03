@@ -1,8 +1,9 @@
 import {Fragment} from 'react';
 import {mutationOptions} from '@tanstack/react-query';
 
-import {Alert} from '@sentry/scraps/alert';
-import {AutoSaveForm, FieldGroup} from '@sentry/scraps/form';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
 
 import Feature from 'sentry/components/acl/feature';
 import {t} from 'sentry/locale';

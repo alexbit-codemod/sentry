@@ -10,7 +10,7 @@ import type {VisualMapComponentOption} from 'echarts';
 import type {Location, LocationDescriptor} from 'history';
 import memoize from 'lodash/memoize';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {HeatMapChart} from 'sentry/components/charts/heatMapChart';
 import {HeaderTitleLegend} from 'sentry/components/charts/styles';

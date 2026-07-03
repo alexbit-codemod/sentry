@@ -1,7 +1,7 @@
 import {Fragment, useMemo} from 'react';
 import {motion, type MotionProps} from 'framer-motion';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {useSyncedLocalStorageState} from 'sentry/utils/useSyncedLocalStorageState';
 import {

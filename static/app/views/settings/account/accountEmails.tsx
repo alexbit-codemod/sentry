@@ -3,11 +3,13 @@ import styled from '@emotion/styled';
 import {useMutation} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {AlertLink} from '@sentry/scraps/alert';
-import {Tag} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {defaultFormOptions, FormSearch, useScrapsForm} from '@sentry/scraps/form';
-import {Flex, Grid} from '@sentry/scraps/layout';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {RequestOptions} from 'sentry/api';
@@ -19,7 +21,8 @@ import {PanelBody} from 'sentry/components/panels/panelBody';
 import {PanelHeader} from 'sentry/components/panels/panelHeader';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
-import {IconDelete, IconStack} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconStack} from 'sentry/icons/iconStack';
 import {t, tct} from 'sentry/locale';
 import type {UserEmail} from 'sentry/types/user';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

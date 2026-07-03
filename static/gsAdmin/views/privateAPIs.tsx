@@ -1,7 +1,7 @@
 import {Fragment, useState} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Input} from '@sentry/scraps/input';
+import {Button} from '@sentry/scraps/button/button';
+import {Input} from '@sentry/scraps/input/input';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {useApi} from 'sentry/utils/useApi';

@@ -1,6 +1,6 @@
-import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button';
+import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button/linkButton';
 
-import {IconGithub} from 'sentry/icons';
+import {IconGithub} from 'sentry/icons/iconGithub';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {IntegrationView} from 'sentry/utils/analytics/integrations';
