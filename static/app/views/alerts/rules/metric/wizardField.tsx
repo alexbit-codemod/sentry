@@ -1,7 +1,7 @@
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Select} from '@sentry/scraps/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import type {FormFieldProps} from 'sentry/components/forms/formField';
 import {FormField} from 'sentry/components/forms/formField';

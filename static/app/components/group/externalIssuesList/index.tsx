@@ -1,9 +1,10 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {AlertLink} from '@sentry/scraps/alert';
-import {Button, LinkButton, type ButtonProps} from '@sentry/scraps/button';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {DropdownButton} from 'sentry/components/dropdownButton';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';

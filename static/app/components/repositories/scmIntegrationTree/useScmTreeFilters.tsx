@@ -1,6 +1,6 @@
 import {parseAsString, parseAsStringLiteral, useQueryState} from 'nuqs';
 
-import {type SelectOption} from '@sentry/scraps/compactSelect';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
 
 import type {RepoFilter} from 'sentry/components/repositories/scmIntegrationTree/types';
 import {t} from 'sentry/locale';

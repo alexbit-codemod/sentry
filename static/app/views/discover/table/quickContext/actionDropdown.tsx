@@ -1,11 +1,11 @@
 import styled from '@emotion/styled';
 import type {Location} from 'history';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import type {MenuItemProps} from 'sentry/components/dropdownMenu';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
-import {IconEllipsis} from 'sentry/icons';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {trackAnalytics} from 'sentry/utils/analytics';

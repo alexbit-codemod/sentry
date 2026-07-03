@@ -1,7 +1,8 @@
 import {Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button, LinkButton} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import Form from 'sentry/components/deprecatedforms/form';
 import FormState from 'sentry/components/forms/state';

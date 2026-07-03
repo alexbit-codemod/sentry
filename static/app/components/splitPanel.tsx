@@ -1,9 +1,9 @@
 import {createContext, useCallback, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
-import {IconGrabbable} from 'sentry/icons';
+import {IconGrabbable} from 'sentry/icons/iconGrabbable';
 import {useResizableDrawer} from 'sentry/utils/useResizableDrawer';
 
 type DividerProps = {

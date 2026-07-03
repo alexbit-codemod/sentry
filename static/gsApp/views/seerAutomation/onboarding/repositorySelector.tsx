@@ -1,17 +1,17 @@
 import {memo, useCallback, useDeferredValue, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {InputGroup} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Access} from 'sentry/components/acl/access';
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconSearch} from 'sentry/icons';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t, tct} from 'sentry/locale';
 import type {Repository} from 'sentry/types/integrations';
 import {useOrganization} from 'sentry/utils/useOrganization';

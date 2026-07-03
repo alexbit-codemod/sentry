@@ -1,11 +1,12 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Card} from 'sentry/components/card';
-import {IconAdd, IconGeneric} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconGeneric} from 'sentry/icons/iconGeneric';
 import {t} from 'sentry/locale';
 import {DashboardCreateLimitWrapper} from 'sentry/views/dashboards/createLimitWrapper';
 

@@ -1,4 +1,4 @@
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {t} from 'sentry/locale';

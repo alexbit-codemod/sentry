@@ -1,8 +1,8 @@
 import {Fragment, useState} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';
 import {GroupList} from 'sentry/components/issues/groupList';

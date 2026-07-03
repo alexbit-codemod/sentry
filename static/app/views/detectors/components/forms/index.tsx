@@ -1,4 +1,4 @@
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {LoadingError} from 'sentry/components/loadingError';

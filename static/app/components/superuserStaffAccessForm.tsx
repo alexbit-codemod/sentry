@@ -1,8 +1,8 @@
 import React, {Component, Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
 import {logout} from 'sentry/actionCreators/account';
 import type {Client} from 'sentry/api';

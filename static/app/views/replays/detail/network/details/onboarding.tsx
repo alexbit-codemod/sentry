@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {CodeBlock} from '@sentry/scraps/code';
-import {Container} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Container} from '@sentry/scraps/layout/container';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {TextCopyInput} from 'sentry/components/textCopyInput';
 import {t, tct} from 'sentry/locale';

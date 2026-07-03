@@ -1,10 +1,11 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Grid, Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';

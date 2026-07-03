@@ -1,10 +1,11 @@
 import {Fragment, useCallback, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {addLoadingMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import ErrorBoundary from 'sentry/components/errorBoundary';
@@ -16,7 +17,7 @@ import {SimpleTable} from 'sentry/components/tables/simpleTable';
 import {ActionCell} from 'sentry/components/workflowEngine/gridCell/actionCell';
 import {AutomationTitleCell} from 'sentry/components/workflowEngine/gridCell/automationTitleCell';
 import {Section} from 'sentry/components/workflowEngine/ui/section';
-import {IconAdd} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
 import {t, tct} from 'sentry/locale';
 import type {Detector} from 'sentry/types/workflowEngine/detectors';
 import {defined} from 'sentry/utils';

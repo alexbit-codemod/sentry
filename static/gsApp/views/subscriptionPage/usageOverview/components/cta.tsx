@@ -3,12 +3,17 @@ import {Fragment, useState} from 'react';
 import seerConfigMainImg from 'sentry-images/spot/seer-config-main.svg';
 import seerConfigSeerImg from 'sentry-images/spot/seer-config-seer.svg';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Image} from '@sentry/scraps/image';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Image} from '@sentry/scraps/image/image';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconLightning, IconLock, IconOpen, IconSeer, IconUpload} from 'sentry/icons';
+import {IconLightning} from 'sentry/icons/iconLightning';
+import {IconLock} from 'sentry/icons/iconLock';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconSeer} from 'sentry/icons/iconSeer';
+import {IconUpload} from 'sentry/icons/iconUpload';
 import {t, tct} from 'sentry/locale';
 import {DataCategory} from 'sentry/types/core';
 import type {Organization} from 'sentry/types/organization';

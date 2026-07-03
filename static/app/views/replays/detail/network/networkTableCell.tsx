@@ -1,6 +1,6 @@
 import type {ComponentProps, CSSProperties} from 'react';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {FileSize} from 'sentry/components/fileSize';
 import {

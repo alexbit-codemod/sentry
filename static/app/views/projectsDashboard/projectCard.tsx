@@ -2,9 +2,9 @@ import {Fragment, useEffect} from 'react';
 import styled from '@emotion/styled';
 import round from 'lodash/round';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Link} from '@sentry/scraps/link/link';
 
 import {loadStatsForProject} from 'sentry/actionCreators/projects';
 import {IdBadge} from 'sentry/components/idBadge';
@@ -20,7 +20,8 @@ import {
   Title,
   Trend,
 } from 'sentry/components/scoreCard';
-import {IconArrow, IconSettings} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 import {ProjectsStatsStore} from 'sentry/stores/projectsStatsStore';
 import {useLegacyStore} from 'sentry/stores/useLegacyStore';

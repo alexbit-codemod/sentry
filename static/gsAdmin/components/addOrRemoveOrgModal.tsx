@@ -1,6 +1,6 @@
 import {Fragment, useState} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {InputField as TextField} from 'sentry/components/forms/fields/inputField';

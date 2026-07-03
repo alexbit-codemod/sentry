@@ -95,3 +95,6 @@ agents.lock
 .agents/skills/warden/
 .agents/skills/warden-sweep/
 # end
+
+# debarrel eval artifacts
+.debarrel-eval/

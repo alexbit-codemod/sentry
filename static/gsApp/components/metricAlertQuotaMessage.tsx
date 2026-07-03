@@ -1,8 +1,8 @@
-import {Button} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {tct} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';
 import {makeAlertsPathname} from 'sentry/views/alerts/pathnames';

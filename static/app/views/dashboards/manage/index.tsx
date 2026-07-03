@@ -5,14 +5,15 @@ import type {Query} from 'history';
 import debounce from 'lodash/debounce';
 import pick from 'lodash/pick';
 
-import {Alert} from '@sentry/scraps/alert';
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex, Grid} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
-import {Switch} from '@sentry/scraps/switch';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {createDashboard} from 'sentry/actionCreators/dashboards';
 import {addLoadingMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
@@ -30,7 +31,9 @@ import {PageHeadingQuestionTooltip} from 'sentry/components/pageHeadingQuestionT
 import {Pagination} from 'sentry/components/pagination';
 import {SearchBar} from 'sentry/components/searchBar';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
-import {IconAdd, IconGrid, IconList} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconGrid} from 'sentry/icons/iconGrid';
+import {IconList} from 'sentry/icons/iconList';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {trackAnalytics} from 'sentry/utils/analytics';

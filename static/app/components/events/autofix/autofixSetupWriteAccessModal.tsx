@@ -1,14 +1,15 @@
 import {Fragment, useEffect, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {makeAutofixQueryKey} from 'sentry/components/events/autofix/useAutofix';
 import {useAutofixSetup} from 'sentry/components/events/autofix/useAutofixSetup';
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 import {t, tct} from 'sentry/locale';
 import {useQueryClient} from 'sentry/utils/queryClient';
 import {useOrganization} from 'sentry/utils/useOrganization';

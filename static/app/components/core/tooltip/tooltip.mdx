@@ -2,7 +2,7 @@
 title: Tooltip
 description: Tooltips provide contextual information about an element when users hover over it.
 category: overlays
-source: '@sentry/scraps/tooltip'
+source: '@sentry/scraps/tooltip/tooltip'
 resources:
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/tooltip/index.tsx
   a11y:
@@ -11,13 +11,13 @@ resources:
     WAI-ARIA Tooltip Practices: https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/
 ---
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/tooltip/index');
+export const documentation = import('!!type-loader!@sentry/scraps/tooltip/tooltip');
 
 ## Prefer Info Patterns
 

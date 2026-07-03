@@ -2,11 +2,11 @@ import type {ReactNode} from 'react';
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Container, type ContainerProps} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Container, type ContainerProps} from '@sentry/scraps/layout/container';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {KeyValueTable, KeyValueTableRow} from 'sentry/components/keyValueTable';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 
 export const Indent = styled('div')`

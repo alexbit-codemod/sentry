@@ -1,4 +1,4 @@
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {PageFiltersContainer} from 'sentry/components/pageFilters/container';
 import {t} from 'sentry/locale';

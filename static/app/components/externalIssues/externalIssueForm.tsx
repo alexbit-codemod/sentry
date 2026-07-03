@@ -3,7 +3,8 @@ import styled from '@emotion/styled';
 import type {Span} from '@sentry/core';
 import * as Sentry from '@sentry/react';
 
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {openModal, type ModalRenderProps} from 'sentry/actionCreators/modal';

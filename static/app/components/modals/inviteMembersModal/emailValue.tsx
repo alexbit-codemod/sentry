@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {
   MultiValueProps,
@@ -8,7 +8,7 @@ import type {
 } from 'sentry/components/forms/controls/reactSelectWrapper';
 import {components as selectComponents} from 'sentry/components/forms/controls/reactSelectWrapper';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 
 import type {InviteStatus} from './types';
 

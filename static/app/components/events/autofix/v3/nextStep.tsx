@@ -1,9 +1,10 @@
 import {useCallback, useMemo, useState, type ReactNode} from 'react';
 
-import {Button, ButtonBar} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import {

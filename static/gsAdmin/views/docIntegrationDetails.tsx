@@ -1,6 +1,6 @@
-import {DocIntegrationAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {ExternalLink} from '@sentry/scraps/link';
+import {DocIntegrationAvatar} from '@sentry/scraps/avatar/docIntegrationAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {
   addErrorMessage,

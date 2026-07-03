@@ -3,7 +3,7 @@ import {useCallback, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import type {Location} from 'history';
 
-import {Switch} from '@sentry/scraps/switch';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

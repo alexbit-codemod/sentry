@@ -1,10 +1,11 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {Card} from 'sentry/components/card';

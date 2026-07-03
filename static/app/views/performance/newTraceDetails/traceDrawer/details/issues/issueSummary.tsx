@@ -1,13 +1,13 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {EventTitleError} from 'sentry/components/eventTitleError';
 import {GroupTitle} from 'sentry/components/groupTitle';
 import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
-import {IconStar} from 'sentry/icons';
+import {IconStar} from 'sentry/icons/iconStar';
 import {tct} from 'sentry/locale';
 import type {Group} from 'sentry/types/group';
 import type {Organization} from 'sentry/types/organization';

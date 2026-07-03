@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {SentryAppAvatar} from '@sentry/scraps/avatar';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {SentryAppPublishRequestModal} from 'sentry/components/modals/sentryAppPublishRequestModal/sentryAppPublishRequestModal';

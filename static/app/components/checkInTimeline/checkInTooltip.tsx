@@ -2,10 +2,10 @@ import {Fragment} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import type {TooltipProps} from '@sentry/scraps/tooltip';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
+import type {TooltipProps} from '@sentry/scraps/tooltip/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {t} from 'sentry/locale';

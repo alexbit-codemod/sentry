@@ -1,5 +1,5 @@
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Flex} from '@sentry/scraps/layout';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {t} from 'sentry/locale';
 

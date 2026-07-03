@@ -1,11 +1,11 @@
 import {useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Heading} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {useStoryParams} from 'sentry/stories/view';
 import {fzf} from 'sentry/utils/search/fzf';
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';

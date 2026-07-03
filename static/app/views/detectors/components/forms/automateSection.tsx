@@ -1,16 +1,18 @@
 import {useCallback, useContext, useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
 import {FormContext} from 'sentry/components/forms/formContext';
 import {useDrawer} from 'sentry/components/globalDrawer';
 import {useFormField} from 'sentry/components/workflowEngine/form/useFormField';
 import {Container} from 'sentry/components/workflowEngine/ui/container';
 import {Section} from 'sentry/components/workflowEngine/ui/section';
-import {IconAdd, IconEdit} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t, tct} from 'sentry/locale';
 import {AutomationBuilderDrawerForm} from 'sentry/views/automations/components/automationBuilderDrawerForm';
 import {ConnectAutomationsDrawer} from 'sentry/views/detectors/components/connectAutomationsDrawer';

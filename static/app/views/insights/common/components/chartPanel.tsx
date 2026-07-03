@@ -1,11 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {openInsightChartModal} from 'sentry/actionCreators/modal';
 import {Panel} from 'sentry/components/panels/panel';
-import {IconExpand} from 'sentry/icons';
+import {IconExpand} from 'sentry/icons/iconExpand';
 import {t} from 'sentry/locale';
 import {Subtitle} from 'sentry/views/performance/landing/widgets/widgets/singleFieldAreaWidget';
 

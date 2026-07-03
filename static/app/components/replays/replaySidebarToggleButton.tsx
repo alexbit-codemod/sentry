@@ -1,6 +1,6 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 
 type Props = {

@@ -6,12 +6,15 @@ import styled from '@emotion/styled';
 import BadStackTraceExample from 'sentry-images/issue_details/bad-stack-trace-example.png';
 import GoodStackTraceExample from 'sentry-images/issue_details/good-stack-trace-example.png';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {TabList, TabPanels, Tabs} from '@sentry/scraps/tabs';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {openModal} from 'sentry/actionCreators/modal';
@@ -19,15 +22,13 @@ import {ContentSliderDiff} from 'sentry/components/contentSliderDiff';
 import {sourceMapSdkDocsMap} from 'sentry/components/events/interfaces/crashContent/exception/utils';
 import {FeedbackModal} from 'sentry/components/featureFeedback/feedbackModal';
 import {ProgressRing} from 'sentry/components/progressRing';
-import {
-  IconCheckmark,
-  IconCircle,
-  IconMegaphone,
-  IconOpen,
-  IconQuestion,
-  IconRefresh,
-  IconWarning,
-} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconCircle} from 'sentry/icons/iconCircle';
+import {IconMegaphone} from 'sentry/icons/iconMegaphone';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import type {Organization} from 'sentry/types/organization';

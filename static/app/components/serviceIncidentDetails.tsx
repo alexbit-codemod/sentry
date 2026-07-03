@@ -4,23 +4,24 @@ import color from 'color';
 import sortBy from 'lodash/sortBy';
 import startCase from 'lodash/startCase';
 
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Prose, Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Prose} from '@sentry/scraps/text/prose';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {List} from 'sentry/components/list';
 import {ListItem} from 'sentry/components/list/listItem';
 import {TimeSince} from 'sentry/components/timeSince';
-import {
-  IconCheckmark,
-  IconFatal,
-  IconFire,
-  IconInfo,
-  IconOpen,
-  IconWarning,
-} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconFatal} from 'sentry/icons/iconFatal';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconInfo} from 'sentry/icons/iconInfo';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct} from 'sentry/locale';
 import type {
   StatuspageIncident,
@@ -28,7 +29,7 @@ import type {
   StatusPageServiceStatus,
 } from 'sentry/types/system';
 import {sanitizedMarked} from 'sentry/utils/marked/marked';
-import type {Theme} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 import {unreachable} from 'sentry/utils/unreachable';
 
 interface Props {

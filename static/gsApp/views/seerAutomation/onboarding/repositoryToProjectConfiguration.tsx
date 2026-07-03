@@ -2,14 +2,14 @@ import {Fragment, memo, useCallback, useMemo} from 'react';
 import styled from '@emotion/styled';
 import partition from 'lodash/partition';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Flex} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Select} from '@sentry/scraps/select/select';
 
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import type {SelectValue} from 'sentry/types/core';
 import type {Repository} from 'sentry/types/integrations';

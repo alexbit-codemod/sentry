@@ -10,13 +10,10 @@ import {useState} from 'react';
 import {mutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {
-  AutoSaveForm,
-  defaultFormOptions,
-  FieldGroup,
-  useScrapsForm,
-} from '@sentry/scraps/form';
-import {Flex} from '@sentry/scraps/layout';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {t} from 'sentry/locale';
 

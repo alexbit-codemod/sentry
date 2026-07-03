@@ -2,7 +2,8 @@ import type React from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Input, InputGroup} from '@sentry/scraps/input';
+import {Input} from '@sentry/scraps/input/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import {FormFieldControlState} from 'sentry/components/forms/formField/controlState';
 import type {FormModel} from 'sentry/components/forms/model';

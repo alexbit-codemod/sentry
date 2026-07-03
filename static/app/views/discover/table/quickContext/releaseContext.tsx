@@ -1,13 +1,13 @@
 import {useEffect, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {AvatarList} from '@sentry/scraps/avatar';
+import {AvatarList} from '@sentry/scraps/avatar/avatarList';
 
 import {QuickContextCommitRow} from 'sentry/components/discover/quickContextCommitRow';
 import {DataSection} from 'sentry/components/events/styles';
 import {Panel} from 'sentry/components/panels/panel';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconNot} from 'sentry/icons';
+import {IconNot} from 'sentry/icons/iconNot';
 import {t, tct} from 'sentry/locale';
 import type {Actor} from 'sentry/types/core';
 import type {ReleaseWithHealth} from 'sentry/types/release';

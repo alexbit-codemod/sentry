@@ -3,15 +3,19 @@ import {useSearchParams} from 'react-router-dom';
 import styled from '@emotion/styled';
 import {parseAsBoolean, useQueryState} from 'nuqs';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {InputGroup} from '@sentry/scraps/input';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconClose, IconGrid, IconRefresh, IconSearch} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {IconGraphCircle} from 'sentry/icons/iconGraphCircle';
+import {IconGrid} from 'sentry/icons/iconGrid';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 import {parseApiError} from 'sentry/utils/parseApiError';
 import type {UseApiQueryResult} from 'sentry/utils/queryClient';

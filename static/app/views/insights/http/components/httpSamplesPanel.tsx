@@ -1,11 +1,11 @@
 import {Fragment, useEffect, useMemo, useState} from 'react';
 import keyBy from 'lodash/keyBy';
 
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {EventDrawerHeader} from 'sentry/components/events/eventDrawer';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';

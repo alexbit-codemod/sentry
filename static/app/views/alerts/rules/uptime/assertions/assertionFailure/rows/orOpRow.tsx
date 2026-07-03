@@ -1,5 +1,5 @@
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {OrOpTreeNode} from 'sentry/views/alerts/rules/uptime/assertions/assertionFailure/models/orOpTreeNode';
 import {getGroupOpLabel} from 'sentry/views/alerts/rules/uptime/assertions/utils';

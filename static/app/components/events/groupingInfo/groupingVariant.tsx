@@ -3,7 +3,8 @@ import styled from '@emotion/styled';
 import {KeyValueList} from 'sentry/components/events/interfaces/keyValueList';
 import type {RawSpanType} from 'sentry/components/events/interfaces/spans/types';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconCheckmark, IconClose} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t} from 'sentry/locale';
 import type {
   EntrySpans,

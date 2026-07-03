@@ -1,6 +1,6 @@
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {Section} from 'sentry/components/workflowEngine/ui/section';

@@ -1,7 +1,7 @@
 import {PureComponent} from 'react';
 import styled from '@emotion/styled';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {ActivityAvatar} from 'sentry/components/activity/item/avatar';
 import {Card} from 'sentry/components/card';

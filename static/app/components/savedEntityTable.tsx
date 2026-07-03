@@ -2,12 +2,13 @@ import type {ReactNode} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Button} from '@sentry/scraps/button/button';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {DropdownMenu, type MenuItemProps} from 'sentry/components/dropdownMenu';
+import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';
 import {LoadingError} from 'sentry/components/loadingError';
 import {Placeholder} from 'sentry/components/placeholder';
@@ -16,7 +17,8 @@ import {ProvidedFormattedQuery} from 'sentry/components/searchQueryBuilder/forma
 import {SimpleTable} from 'sentry/components/tables/simpleTable';
 import {getAbsoluteSummary} from 'sentry/components/timeRangeSelector/utils';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconEllipsis, IconStar} from 'sentry/icons';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconStar} from 'sentry/icons/iconStar';
 import {t} from 'sentry/locale';
 import type {DateString} from 'sentry/types/core';
 import type {AvatarUser} from 'sentry/types/user';

@@ -1,11 +1,12 @@
 import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {getLastEventId} from 'sentry/bootstrap/initializeSdk';
-import {IconFlag} from 'sentry/icons';
+import {IconFlag} from 'sentry/icons/iconFlag';
 import {SvgIcon} from 'sentry/icons/svgIcon';
 import {t} from 'sentry/locale';
 

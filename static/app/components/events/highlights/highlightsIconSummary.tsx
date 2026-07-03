@@ -2,9 +2,9 @@ import {Fragment} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {useFetchEventAttachments} from 'sentry/actionCreators/events';
 import {openModal} from 'sentry/actionCreators/modal';
@@ -23,7 +23,9 @@ import {Text} from 'sentry/components/replays/virtualizedGrid/bodyCell';
 import {ScrollCarousel} from 'sentry/components/scrollCarousel';
 import {Version} from 'sentry/components/version';
 import {VersionHoverCard} from 'sentry/components/versionHoverCard';
-import {IconAttachment, IconReleases, IconWindow} from 'sentry/icons';
+import {IconAttachment} from 'sentry/icons/iconAttachment';
+import {IconReleases} from 'sentry/icons/iconReleases';
+import {IconWindow} from 'sentry/icons/iconWindow';
 import {t} from 'sentry/locale';
 import type {Event, EventTag} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

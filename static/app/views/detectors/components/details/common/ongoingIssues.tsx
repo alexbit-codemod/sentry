@@ -1,4 +1,4 @@
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {GroupList} from 'sentry/components/issues/groupList';

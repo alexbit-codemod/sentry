@@ -1,6 +1,5 @@
 import {render, screen} from 'sentry-test/reactTestingLibrary';
 
-// eslint-disable-next-line boundaries/entry-point
 import {Avatar} from './avatar';
 
 describe('Avatar', () => {

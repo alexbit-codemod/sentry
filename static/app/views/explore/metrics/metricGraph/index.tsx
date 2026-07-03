@@ -1,13 +1,14 @@
 import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconClock, IconGraph} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconGraph} from 'sentry/icons/iconGraph';
 import {t, tct} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {parseFunction} from 'sentry/utils/discover/fields';

@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {Field} from 'sentry/components/forms/types';
 import {tct} from 'sentry/locale';

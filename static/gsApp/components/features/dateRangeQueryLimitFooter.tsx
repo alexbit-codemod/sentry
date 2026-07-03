@@ -1,7 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Button, LinkButton, type ButtonProps} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

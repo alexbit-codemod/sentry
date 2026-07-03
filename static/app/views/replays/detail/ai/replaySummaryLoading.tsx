@@ -1,8 +1,8 @@
 import {keyframes} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {useRotatingMessage} from 'sentry/views/replays/detail/ai/useRotatingMessage';

@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {QueryTokensProps} from 'sentry/components/searchQueryBuilder/askSeerCombobox/types';
 import {formatDateRange} from 'sentry/components/searchQueryBuilder/askSeerCombobox/utils';

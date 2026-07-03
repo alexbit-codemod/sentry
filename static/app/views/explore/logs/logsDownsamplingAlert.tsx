@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';

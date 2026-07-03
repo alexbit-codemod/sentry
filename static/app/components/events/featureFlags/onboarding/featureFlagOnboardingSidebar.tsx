@@ -5,10 +5,12 @@ import {parseAsString, useQueryState} from 'nuqs';
 
 import HighlightTopRightPattern from 'sentry-images/pattern/highlight-top-right.svg';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {FeatureFlagOnboardingLayout} from 'sentry/components/events/featureFlags/onboarding/featureFlagOnboardingLayout';

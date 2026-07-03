@@ -1,11 +1,11 @@
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';
 import {Body, Main} from 'sentry/components/layouts/thirds';
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';
-import {IconCommit} from 'sentry/icons';
+import {IconCommit} from 'sentry/icons/iconCommit';
 import {t} from 'sentry/locale';
 
 type Props = {

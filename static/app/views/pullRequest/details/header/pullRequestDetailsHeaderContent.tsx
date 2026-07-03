@@ -1,11 +1,17 @@
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {LinkButton} from '@sentry/scraps/button';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconBranch, IconCommit, IconFile, IconGithub} from 'sentry/icons';
+import {IconBranch} from 'sentry/icons/iconBranch';
+import {IconCommit} from 'sentry/icons/iconCommit';
+import {IconFile} from 'sentry/icons/iconFile';
+import {IconGithub} from 'sentry/icons/iconGithub';
 import {t, tn} from 'sentry/locale';
 import type {
   PullRequestDetailsSuccessResponse,

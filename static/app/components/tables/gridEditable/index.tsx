@@ -1,7 +1,7 @@
 import type {CSSProperties, ReactNode} from 'react';
 import {Fragment, useCallback, useEffect, useRef} from 'react';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
 
 import {GridEditableEmptyData} from 'sentry/components/tables/gridEditable/GridEditableEmptyData';
 import {GridEditableError} from 'sentry/components/tables/gridEditable/GridEditableError';

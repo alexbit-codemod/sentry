@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import type {LinkButtonProps} from '@sentry/scraps/button';
+import type {LinkButtonProps} from '@sentry/scraps/button/linkButton';
 
 import {NegativeSpaceContainer} from 'sentry/components/container/negativeSpaceContainer';
 import {REPLAY_LOADING_HEIGHT} from 'sentry/components/events/eventReplay/constants';

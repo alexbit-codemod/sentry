@@ -3,9 +3,9 @@ import {Fragment, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import _EventsRequest from 'sentry/components/charts/eventsRequest';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

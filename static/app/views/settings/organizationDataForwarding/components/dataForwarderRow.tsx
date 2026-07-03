@@ -1,9 +1,13 @@
-import {Tag} from '@sentry/scraps/badge';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconDelete, IconEdit} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t, tct, tn} from 'sentry/locale';
 import {PluginIcon} from 'sentry/plugins/components/pluginIcon';
 import {trackAnalytics} from 'sentry/utils/analytics';

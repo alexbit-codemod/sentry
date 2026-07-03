@@ -1,8 +1,8 @@
 import {Component, createRef, Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Input} from '@sentry/scraps/input';
-import {Text} from '@sentry/scraps/text';
+import {Input} from '@sentry/scraps/input/input';
+import {Text} from '@sentry/scraps/text/text';
 
 import {TextOverflow} from 'sentry/components/textOverflow';
 import {t} from 'sentry/locale';

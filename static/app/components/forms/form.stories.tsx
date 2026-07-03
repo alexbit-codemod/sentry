@@ -1,7 +1,8 @@
 import {useState} from 'react';
 
-import {Container, Grid} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Container} from '@sentry/scraps/layout/container';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {Form} from 'sentry/components/forms/form';
 import JsonForm from 'sentry/components/forms/jsonForm';

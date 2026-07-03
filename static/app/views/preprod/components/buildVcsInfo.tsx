@@ -1,7 +1,8 @@
-import {LinkButton} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   KeyValueData,

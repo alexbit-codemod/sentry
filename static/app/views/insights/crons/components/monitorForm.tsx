@@ -3,9 +3,10 @@ import {css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import {Observer} from 'mobx-react-lite';
 
-import {Alert, AlertLink} from '@sentry/scraps/alert';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {FieldWrapper} from 'sentry/components/forms/fieldGroup/fieldWrapper';
 import {NumberField} from 'sentry/components/forms/fields/numberField';

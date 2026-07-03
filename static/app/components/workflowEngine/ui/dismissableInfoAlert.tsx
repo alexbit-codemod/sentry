@@ -1,9 +1,9 @@
 import {useState} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 
 export function DismissableInfoAlert({children}: {children: React.ReactNode}) {
   const [dismissed, setDismissed] = useState(false);

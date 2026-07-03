@@ -1,9 +1,9 @@
 import {css} from '@emotion/react';
 import isEqual from 'lodash/isEqual';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import Form from 'sentry/components/deprecatedforms/form';
 import FormState from 'sentry/components/forms/state';

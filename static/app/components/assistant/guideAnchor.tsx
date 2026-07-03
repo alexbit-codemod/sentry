@@ -1,7 +1,8 @@
 import {useCallback, useEffect, useRef} from 'react';
 import * as Sentry from '@sentry/react';
 
-import {Container, Grid} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {
   closeGuide,

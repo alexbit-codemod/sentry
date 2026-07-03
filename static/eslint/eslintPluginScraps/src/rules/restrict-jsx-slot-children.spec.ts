@@ -13,7 +13,7 @@ const ruleTester = new RuleTester({
 // ── Shared fixtures ──────────────────────────────────────────────────────────
 
 const IMPORTS = `
-import {MenuComponents} from '@sentry/scraps/compactSelect';
+import { MenuComponents } from '@sentry/scraps/compactSelect/menuComponents';
 import {Flex, Stack, Grid, Container} from '@sentry/scraps/layout';
 `;
 
@@ -228,7 +228,7 @@ ruleTester.run('restrict-jsx-slot-children', restrictJsxSlotChildren, {
     {
       options: COMPACT_SELECT_OPTIONS,
       code: `
-import {MenuComponents as MC} from '@sentry/scraps/compactSelect';
+import { MenuComponents as MC } from '@sentry/scraps/compactSelect/menuComponents';
 import {Flex} from '@sentry/scraps/layout';
 <CompactSelect menuFooter={<MC.ApplyButton/>} />
 `,
@@ -237,7 +237,7 @@ import {Flex} from '@sentry/scraps/layout';
     {
       options: COMPACT_SELECT_OPTIONS,
       code: `
-import {MenuComponents} from '@sentry/scraps/compactSelect';
+import { MenuComponents } from '@sentry/scraps/compactSelect/menuComponents';
 import {Flex as FlexLayout} from '@sentry/scraps/layout';
 <CompactSelect menuFooter={<FlexLayout><MenuComponents.ApplyButton/></FlexLayout>} />
 `,
@@ -440,7 +440,7 @@ import {Flex} from '@sentry/scraps/layout';
     {
       options: COMPACT_SELECT_OPTIONS,
       code: `
-import {MenuComponents} from '@sentry/scraps/compactSelect';
+import { MenuComponents } from '@sentry/scraps/compactSelect/menuComponents';
 <CompactSelect menuFooter={<Flex><MenuComponents.ApplyButton/></Flex>} />
 `,
       filename: '/static/app/foo.tsx',

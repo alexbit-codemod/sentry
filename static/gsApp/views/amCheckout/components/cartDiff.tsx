@@ -4,11 +4,12 @@ import styled from '@emotion/styled';
 import color from 'color';
 import isEqual from 'lodash/isEqual';
 
-import {Button} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t, tct} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import {useLegacyStore} from 'sentry/stores/useLegacyStore';

@@ -1,7 +1,10 @@
 import {Fragment} from 'react';
 
-import {CompactSelect, type SelectOption} from '@sentry/scraps/compactSelect';
-import {Input} from '@sentry/scraps/input';
+import {
+  CompactSelect,
+  type SelectOption,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Input} from '@sentry/scraps/input/input';
 
 import type {RepoFilter} from 'sentry/components/repositories/scmIntegrationTree/types';
 import {REPO_FILTER_OPTIONS} from 'sentry/components/repositories/scmIntegrationTree/useScmTreeFilters';

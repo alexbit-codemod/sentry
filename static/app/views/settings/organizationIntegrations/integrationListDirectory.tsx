@@ -4,11 +4,12 @@ import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 import startCase from 'lodash/startCase';
 
-import {DocIntegrationAvatar, SentryAppAvatar} from '@sentry/scraps/avatar';
-import type {SelectOption} from '@sentry/scraps/compactSelect';
-import {Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
+import {DocIntegrationAvatar} from '@sentry/scraps/avatar/docIntegrationAvatar';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
 
 import {HookOrDefault} from 'sentry/components/hookOrDefault';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

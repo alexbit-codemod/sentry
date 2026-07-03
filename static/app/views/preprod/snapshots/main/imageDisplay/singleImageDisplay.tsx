@@ -1,4 +1,4 @@
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {useD3Zoom} from './useD3Zoom';
 import {

@@ -3,11 +3,11 @@ import {css} from '@emotion/react';
 import type {Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Flex} from '@sentry/scraps/layout';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Panel} from 'sentry/components/panels/panel';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {defined} from 'sentry/utils';
 
 interface TableProps extends HTMLAttributes<HTMLDivElement> {

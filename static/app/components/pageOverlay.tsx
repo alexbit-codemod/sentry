@@ -3,7 +3,7 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import {motion} from 'framer-motion';
 
-import {Prose} from '@sentry/scraps/text';
+import {Prose} from '@sentry/scraps/text/prose';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {testableTransition} from 'sentry/utils/testableTransition';

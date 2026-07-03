@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {BooleanField} from 'sentry/components/forms/fields/booleanField';
 import {NumberField} from 'sentry/components/forms/fields/numberField';

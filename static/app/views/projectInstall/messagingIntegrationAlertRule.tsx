@@ -1,7 +1,8 @@
 import {useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {Select, SelectOption} from '@sentry/scraps/select';
+import {SelectOption} from '@sentry/scraps/select/option';
+import {Select} from '@sentry/scraps/select/select';
 
 import {FormField} from 'sentry/components/forms/formField';
 import {t} from 'sentry/locale';

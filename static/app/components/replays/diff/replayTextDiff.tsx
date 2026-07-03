@@ -1,7 +1,8 @@
 import {useMemo} from 'react';
 import beautify from 'js-beautify';
 
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {ContentSliderDiff} from 'sentry/components/contentSliderDiff';
 import {CopyToClipboardButton} from 'sentry/components/copyToClipboardButton';

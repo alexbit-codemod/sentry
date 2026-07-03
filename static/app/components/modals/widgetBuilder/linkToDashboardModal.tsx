@@ -2,15 +2,16 @@ import {Fragment, useCallback, useEffect, useState, type ReactNode} from 'react'
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex, Grid, type GridProps} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {Select} from '@sentry/scraps/select/select';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {fetchDashboard, fetchDashboards} from 'sentry/actionCreators/dashboards';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {Spinner} from 'sentry/components/forms/spinner';
-import {IconInfo} from 'sentry/icons';
+import {IconInfo} from 'sentry/icons/iconInfo';
 import {t, tct} from 'sentry/locale';
 import type {SelectValue} from 'sentry/types/core';
 import {useApi} from 'sentry/utils/useApi';

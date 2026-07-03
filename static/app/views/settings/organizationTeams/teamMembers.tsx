@@ -2,13 +2,13 @@ import {Fragment, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 import {keepPreviousData} from '@tanstack/react-query';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
 import {
   CompactSelect,
-  MenuComponents,
   type SelectOption,
-} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
@@ -25,7 +25,7 @@ import {Pagination} from 'sentry/components/pagination';
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelHeader} from 'sentry/components/panels/panelHeader';
 import {TeamRoleColumnLabel} from 'sentry/components/teamRoleUtils';
-import {IconUser} from 'sentry/icons';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t} from 'sentry/locale';
 import type {Member, Organization, Team, TeamMember} from 'sentry/types/organization';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

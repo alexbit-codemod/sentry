@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {t, tn} from 'sentry/locale';
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';
 import {useOrganization} from 'sentry/utils/useOrganization';

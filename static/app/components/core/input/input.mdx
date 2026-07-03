@@ -2,7 +2,7 @@
 title: Input
 description: A basic text input component for forms and user input, with support for various sizes and states.
 category: forms
-source: '@sentry/scraps/input'
+source: '@sentry/scraps/input/input'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/input/input.tsx
@@ -16,12 +16,12 @@ resources:
 
 import {Fragment, useState} from 'react';
 
-import {Input} from '@sentry/scraps/input';
+import {Input} from '@sentry/scraps/input/input';
 import {Stack} from '@sentry/scraps/layout';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/input');
+export const documentation = import('!!type-loader!@sentry/scraps/input/input');
 
 `<Input>` is a fundamental form component for capturing text input from users. It provides a consistent, accessible interface for text entry with support for various sizes, states, and behaviors.
 

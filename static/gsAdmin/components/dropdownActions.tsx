@@ -1,9 +1,12 @@
 import styled from '@emotion/styled';
 
-import {CompactSelect, type SelectOption} from '@sentry/scraps/compactSelect';
+import {
+  CompactSelect,
+  type SelectOption,
+} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
-import {IconNot} from 'sentry/icons';
+import {IconNot} from 'sentry/icons/iconNot';
 
 import {openAdminConfirmModal} from 'admin/components/adminConfirmationModal';
 

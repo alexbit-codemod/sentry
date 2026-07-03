@@ -1,13 +1,17 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Badge} from '@sentry/scraps/badge';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Container} from '@sentry/scraps/layout/container';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {DropdownMenu, type MenuItemProps} from 'sentry/components/dropdownMenu';
-import {IconEllipsis, IconExpand, IconWarning} from 'sentry/icons';
+import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconExpand} from 'sentry/icons/iconExpand';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import type {StateProps} from 'sentry/views/dashboards/widgets/common/types';
 import {Widget} from 'sentry/views/dashboards/widgets/widget/widget';

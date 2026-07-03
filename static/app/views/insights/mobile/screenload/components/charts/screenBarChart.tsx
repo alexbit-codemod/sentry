@@ -1,12 +1,12 @@
 import {useTheme} from '@emotion/react';
 
-import {Button} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {openInsightChartModal} from 'sentry/actionCreators/modal';
 import {BarChart} from 'sentry/components/charts/barChart';
 import type {BaseChartProps} from 'sentry/components/charts/baseChart';
-import {IconExpand} from 'sentry/icons';
+import {IconExpand} from 'sentry/icons/iconExpand';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {

@@ -1,9 +1,13 @@
 import styled from '@emotion/styled';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {inlineCodeStyles} from '@sentry/scraps/code';
-import {Container, Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {inlineCodeStyles} from '@sentry/scraps/code/inlineCode';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import {useDrawer} from 'sentry/components/globalDrawer';
@@ -11,7 +15,7 @@ import * as Layout from 'sentry/components/layouts/thirds';
 import {LoadingError} from 'sentry/components/loadingError';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Redirect} from 'sentry/components/redirect';
-import {IconFocus} from 'sentry/icons';
+import {IconFocus} from 'sentry/icons/iconFocus';
 import {t, tn} from 'sentry/locale';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';
 import {MarkedText} from 'sentry/utils/marked/markedText';

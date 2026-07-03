@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {t} from 'sentry/locale';

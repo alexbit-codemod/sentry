@@ -1,14 +1,15 @@
 import {Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import {RequestSdkAccessButton} from 'sentry/components/gameConsole/RequestSdkAccessButton';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t} from 'sentry/locale';
 import {decodeScalar} from 'sentry/utils/queryString';
 import {hasTempestAccess} from 'sentry/utils/tempest/features';

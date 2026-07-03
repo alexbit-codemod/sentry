@@ -3,9 +3,9 @@ import styled from '@emotion/styled';
 import type {Location} from 'history';
 import {createParser, useQueryState} from 'nuqs';
 
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Grid} from '@sentry/scraps/layout/grid';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {DatePageFilter} from 'sentry/components/pageFilters/date/datePageFilter';
@@ -18,7 +18,7 @@ import {
   RELEASES_SORT_OPTIONS,
   ReleasesSortOption,
 } from 'sentry/constants/releases';
-import {IconClock} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
 import {t} from 'sentry/locale';
 import {DataCategory} from 'sentry/types/core';
 import type {User} from 'sentry/types/user';

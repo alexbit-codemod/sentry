@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 
-import {AlertLink} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {Form} from 'sentry/components/forms/form';
 import JsonForm from 'sentry/components/forms/jsonForm';
@@ -11,7 +11,7 @@ import {PanelAlert} from 'sentry/components/panels/panelAlert';
 import {PluginList} from 'sentry/components/pluginList';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
 import {fields} from 'sentry/data/forms/projectAlerts';
-import {IconMail} from 'sentry/icons';
+import {IconMail} from 'sentry/icons/iconMail';
 import {t} from 'sentry/locale';
 import type {Plugin} from 'sentry/types/integrations';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

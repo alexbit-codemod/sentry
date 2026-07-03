@@ -1,7 +1,7 @@
-import {Container} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Container} from '@sentry/scraps/layout/container';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import {
   isLeafOp,

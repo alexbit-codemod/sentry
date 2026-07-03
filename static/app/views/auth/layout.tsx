@@ -2,10 +2,10 @@ import {useEffect} from 'react';
 import {Outlet} from 'react-router-dom';
 import styled from '@emotion/styled';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {Panel} from 'sentry/components/panels/panel';
-import {IconSentry} from 'sentry/icons';
+import {IconSentry} from 'sentry/icons/iconSentry';
 import {AppBodyContent} from 'sentry/views/app/appBodyContent';
 
 const BODY_CLASSES = ['narrow'];

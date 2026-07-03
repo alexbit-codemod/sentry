@@ -1,6 +1,6 @@
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
-import {IconInfo} from 'sentry/icons';
+import {IconInfo} from 'sentry/icons/iconInfo';
 import {t} from 'sentry/locale';
 
 interface Props {

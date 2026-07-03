@@ -1,10 +1,12 @@
 import styled from '@emotion/styled';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Switch} from '@sentry/scraps/switch';
-import {Text} from '@sentry/scraps/text';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   addErrorMessage,

@@ -1,5 +1,5 @@
-import {Container} from '@sentry/scraps/layout';
-import {MenuListItem} from '@sentry/scraps/menuListItem';
+import {Container} from '@sentry/scraps/layout/container';
+import {MenuListItem} from '@sentry/scraps/menuListItem/menuListItem';
 
 import * as Storybook from 'sentry/stories';
 

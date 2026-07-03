@@ -2,15 +2,19 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {BarSeriesOption} from 'echarts';
 
-import {Button, ButtonBar} from '@sentry/scraps/button';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {BaseChart, type TooltipOption} from 'sentry/components/charts/baseChart';
 import {SearchBar as BaseSearchBar} from 'sentry/components/searchBar';
-import {IconSearch, IconTimer, IconWarning} from 'sentry/icons';
 import {IconChevron} from 'sentry/icons/iconChevron';
 import {IconMegaphone} from 'sentry/icons/iconMegaphone';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconTimer} from 'sentry/icons/iconTimer';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct} from 'sentry/locale';
 import type {ReactEchartsRef} from 'sentry/types/echarts';
 import type {RequestError} from 'sentry/utils/requestError/requestError';

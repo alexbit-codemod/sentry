@@ -2,8 +2,8 @@ import {createRef, Fragment, PureComponent} from 'react';
 import styled from '@emotion/styled';
 import isEqual from 'lodash/isEqual';
 
-import type {InputProps} from '@sentry/scraps/input';
-import {Input} from '@sentry/scraps/input';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {Input} from '@sentry/scraps/input/input';
 
 import {t} from 'sentry/locale';
 import type {Column} from 'sentry/utils/discover/fields';

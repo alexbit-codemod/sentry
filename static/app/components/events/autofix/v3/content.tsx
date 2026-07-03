@@ -1,6 +1,6 @@
 import {Fragment, useMemo} from 'react';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {
   getOrderedAutofixSections,

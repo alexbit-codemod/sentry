@@ -10,10 +10,15 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import {useVirtualizer} from '@tanstack/react-virtual';
 
-import {Button} from '@sentry/scraps/button';
-import type {SelectOption, SelectSection} from '@sentry/scraps/compactSelect';
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import type {
+  SelectOption,
+  SelectSection,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {openModal, openReprocessEventModal} from 'sentry/actionCreators/modal';
 import {

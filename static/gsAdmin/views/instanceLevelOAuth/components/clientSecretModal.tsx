@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 

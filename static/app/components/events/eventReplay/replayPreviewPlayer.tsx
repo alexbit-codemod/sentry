@@ -3,10 +3,12 @@ import {useEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 import type {Query} from 'history';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button, LinkButton, type LinkButtonProps} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {TooltipContext} from '@sentry/scraps/tooltip';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton, type LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {TooltipContext} from '@sentry/scraps/tooltip/tooltip';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {useReplayContext} from 'sentry/components/replays/replayContext';
@@ -18,7 +20,8 @@ import {ReplayPlayPauseButton} from 'sentry/components/replays/replayPlayPauseBu
 import {ReplaySidebarToggleButton} from 'sentry/components/replays/replaySidebarToggleButton';
 import {ReplaySessionColumn} from 'sentry/components/replays/table/replayTableColumns';
 import {TimeAndScrubberGrid} from 'sentry/components/replays/timeAndScrubberGrid';
-import {IconNext, IconPrevious} from 'sentry/icons';
+import {IconNext} from 'sentry/icons/iconNext';
+import {IconPrevious} from 'sentry/icons/iconPrevious';
 import {t} from 'sentry/locale';
 import {getRouteStringFromRoutes} from 'sentry/utils/getRouteStringFromRoutes';
 import {TabKey} from 'sentry/utils/replays/hooks/useActiveReplayTab';

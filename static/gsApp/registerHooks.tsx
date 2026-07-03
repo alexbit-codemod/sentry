@@ -1,7 +1,7 @@
 import {lazy} from 'react';
 
 import {LazyLoad} from 'sentry/components/lazyLoad';
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {HookStore} from 'sentry/stores/hookStore';
 import type {Hooks} from 'sentry/types/hooks';
 

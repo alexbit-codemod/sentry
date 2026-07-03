@@ -3,15 +3,16 @@ import {Fragment, useCallback, useContext, useEffect, useMemo, useState} from 'r
 import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 import {
   CompactSelect,
   type SelectKey,
   type SelectOption,
-} from '@sentry/scraps/compactSelect';
-import {Flex, Stack} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {FormContext} from 'sentry/components/forms/formContext';
 import {DEFAULT_DEBOUNCE_DURATION} from 'sentry/constants';

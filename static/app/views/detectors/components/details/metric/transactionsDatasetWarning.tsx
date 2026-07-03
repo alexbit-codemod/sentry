@@ -1,5 +1,5 @@
-import {Alert} from '@sentry/scraps/alert';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {tctCode} from 'sentry/locale';
 import type {MetricDetector} from 'sentry/types/workflowEngine/detectors';

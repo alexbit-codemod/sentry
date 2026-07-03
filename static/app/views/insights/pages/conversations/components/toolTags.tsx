@@ -1,9 +1,9 @@
 import {useEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {t} from 'sentry/locale';
 import type {useConversationViewDrawer} from 'sentry/views/insights/pages/conversations/components/conversationDrawer';

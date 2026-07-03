@@ -1,12 +1,12 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
-import {IconFire} from 'sentry/icons';
+import {IconFire} from 'sentry/icons/iconFire';
 import {t} from 'sentry/locale';
 import type {AITraceSpanNode} from 'sentry/views/insights/pages/agents/utils/types';
 import type {ToolCall} from 'sentry/views/insights/pages/conversations/utils/conversationMessages';

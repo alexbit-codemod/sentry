@@ -1,8 +1,8 @@
 import {motion} from 'framer-motion';
 
-import {CodeBlock} from '@sentry/scraps/code';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
 
-import {IconTerminal} from 'sentry/icons';
+import {IconTerminal} from 'sentry/icons/iconTerminal';
 import {t} from 'sentry/locale';
 import {testableTransition} from 'sentry/utils/testableTransition';
 import {ContinueButton} from 'sentry/views/relocation/components/continueButton';

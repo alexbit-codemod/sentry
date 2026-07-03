@@ -1,12 +1,12 @@
 import {Fragment, useEffect, useMemo, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {Client} from 'sentry/api';
 import {Hovercard} from 'sentry/components/hovercard';
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {useOnClickOutside} from 'sentry/utils/useOnClickOutside';

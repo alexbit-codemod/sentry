@@ -1,8 +1,8 @@
 import React, {Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {t, tct} from 'sentry/locale';

@@ -2,9 +2,9 @@ import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 import type {Location} from 'history';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Radio} from '@sentry/scraps/radio';
+import {Radio} from '@sentry/scraps/radio/radio';
 
 import {SectionHeading} from 'sentry/components/charts/styles';
 import * as Layout from 'sentry/components/layouts/thirds';

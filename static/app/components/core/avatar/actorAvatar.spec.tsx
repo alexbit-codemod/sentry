@@ -4,7 +4,7 @@ import {UserFixture} from 'sentry-fixture/user';
 
 import {render, screen} from 'sentry-test/reactTestingLibrary';
 
-import {ActorAvatar} from '@sentry/scraps/avatar';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
 
 import {MemberListStore} from 'sentry/stores/memberListStore';
 import {OrganizationStore} from 'sentry/stores/organizationStore';

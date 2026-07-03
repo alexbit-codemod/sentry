@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

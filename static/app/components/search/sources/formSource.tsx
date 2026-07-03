@@ -1,6 +1,6 @@
 import {useCallback, useEffect, useMemo, useState} from 'react';
 
-import {FORM_FIELD_REGISTRY} from '@sentry/scraps/form';
+import {FORM_FIELD_REGISTRY} from '@sentry/scraps/form/generatedFieldRegistry';
 
 import type {Field, JsonFormObject} from 'sentry/components/forms/types';
 import type {Fuse} from 'sentry/utils/fuzzySearch';

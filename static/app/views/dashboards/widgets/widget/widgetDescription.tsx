@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Stack} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconInfo} from 'sentry/icons';
+import {IconInfo} from 'sentry/icons/iconInfo';
 import {t} from 'sentry/locale';
 
 export interface WidgetDescriptionProps {

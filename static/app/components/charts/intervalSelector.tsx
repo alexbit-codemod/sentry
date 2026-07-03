@@ -1,6 +1,9 @@
 import {useState} from 'react';
 
-import {CompactSelect, type SelectOption} from '@sentry/scraps/compactSelect';
+import {
+  CompactSelect,
+  type SelectOption,
+} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {getInterval} from 'sentry/components/charts/utils';

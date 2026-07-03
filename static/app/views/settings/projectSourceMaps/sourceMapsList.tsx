@@ -2,10 +2,10 @@ import {Fragment, useCallback, useMemo, useState} from 'react';
 import {css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Access} from 'sentry/components/acl/access';
 import {Confirm} from 'sentry/components/confirm';
@@ -20,7 +20,8 @@ import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Pagination} from 'sentry/components/pagination';
 import {Panel} from 'sentry/components/panels/panel';
 import {SearchBar} from 'sentry/components/searchBar';
-import {IconDelete, IconUpload} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconUpload} from 'sentry/icons/iconUpload';
 import {t, tct} from 'sentry/locale';
 import type {KeyValueListData} from 'sentry/types/group';
 import type {Organization} from 'sentry/types/organization';

@@ -3,18 +3,16 @@ import styled from '@emotion/styled';
 import {mutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Tag} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {
-  AutoSaveForm,
-  defaultFormOptions,
-  FieldGroup,
-  FormSearch,
-  useScrapsForm,
-} from '@sentry/scraps/form';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {updateOrganization} from 'sentry/actionCreators/organizations';
@@ -23,7 +21,8 @@ import {FeatureDisabled} from 'sentry/components/acl/featureDisabled';
 import {AvatarChooser} from 'sentry/components/avatarChooser';
 import {HookOrDefault} from 'sentry/components/hookOrDefault';
 import {Hovercard} from 'sentry/components/hovercard';
-import {IconCodecov, IconLock} from 'sentry/icons';
+import {IconCodecov} from 'sentry/icons/iconCodecov';
+import {IconLock} from 'sentry/icons/iconLock';
 import {t, tct} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import type {MembershipSettingsProps} from 'sentry/types/hooks';

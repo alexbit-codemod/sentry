@@ -1,6 +1,6 @@
 import {useTheme} from '@emotion/react';
 
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 import {getDuration} from 'sentry/utils/duration/getDuration';

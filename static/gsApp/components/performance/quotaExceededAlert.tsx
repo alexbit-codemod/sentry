@@ -1,8 +1,8 @@
 import {useEffect} from 'react';
 import moment from 'moment-timezone';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Link} from '@sentry/scraps/link/link';
 
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {tct} from 'sentry/locale';

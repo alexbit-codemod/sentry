@@ -1,10 +1,10 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {TeamKeyTransaction as TeamKeyTransactionComponent} from 'sentry/components/performance/teamKeyTransaction';
 import * as TeamKeyTransactionManager from 'sentry/components/performance/teamKeyTransactionsManager';
-import {IconStar} from 'sentry/icons';
+import {IconStar} from 'sentry/icons/iconStar';
 import {t, tn} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {Project} from 'sentry/types/project';

@@ -2,7 +2,7 @@
 title: Select
 description: A dropdown select component for choosing one or multiple options from a list, with support for searching, clearing, and custom option rendering.
 category: forms
-source: '@sentry/scraps/select'
+source: '@sentry/scraps/select/select'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/select/index.tsx
@@ -14,12 +14,12 @@ resources:
     WAI-ARIA Listbox: https://www.w3.org/WAI/ARIA/apg/patterns/listbox/
 ---
 
-import {Select} from '@sentry/scraps/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import {IconGraphBar} from 'sentry/icons/iconGraphBar';
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/select');
+export const documentation = import('!!type-loader!@sentry/scraps/select/select');
 
 `<Select>` is a dropdown component for choosing one or multiple items from a list of options. It supports searching, clearing selections, custom option rendering with icons, and both single and multi-select modes.
 

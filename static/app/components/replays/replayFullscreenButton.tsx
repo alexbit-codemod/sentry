@@ -1,10 +1,11 @@
 import {useCallback} from 'react';
 import screenfull from 'screenfull';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {useReplayContext} from 'sentry/components/replays/replayContext';
-import {IconContract, IconExpand} from 'sentry/icons';
+import {IconContract} from 'sentry/icons/iconContract';
+import {IconExpand} from 'sentry/icons/iconExpand';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useOrganization} from 'sentry/utils/useOrganization';

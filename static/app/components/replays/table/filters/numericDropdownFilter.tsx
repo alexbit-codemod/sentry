@@ -3,7 +3,7 @@ import {
   ActionMenuTrigger,
   generateAction,
 } from 'sentry/components/replays/table/filters/utils';
-import {IconEllipsis} from 'sentry/icons';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
 import {t} from 'sentry/locale';
 import {useLocation} from 'sentry/utils/useLocation';
 import {useNavigate} from 'sentry/utils/useNavigate';

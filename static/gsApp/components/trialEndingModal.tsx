@@ -2,11 +2,12 @@ import {Fragment} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
-import {IconBusiness, IconWarning} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct, tn} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 

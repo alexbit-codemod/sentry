@@ -1,10 +1,14 @@
 import {Fragment} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {DropdownMenu, type MenuItemProps} from 'sentry/components/dropdownMenu';
-import {IconCopy, IconDelete, IconDownload, IconEdit} from 'sentry/icons';
+import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconDownload} from 'sentry/icons/iconDownload';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import * as Storybook from 'sentry/stories';
 
 export const documentation = import('!!type-loader!sentry/components/dropdownMenu');

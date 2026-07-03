@@ -1,27 +1,26 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {InputGroup} from '@sentry/scraps/input';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Radio} from '@sentry/scraps/radio';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Pagination} from 'sentry/components/pagination';
 import {TimeSince} from 'sentry/components/timeSince';
-import {
-  IconCalendar,
-  IconCode,
-  IconCommit,
-  IconDownload,
-  IconMobile,
-  IconSearch,
-  IconTag,
-} from 'sentry/icons';
 import {IconBranch} from 'sentry/icons/iconBranch';
+import {IconCalendar} from 'sentry/icons/iconCalendar';
+import {IconCode} from 'sentry/icons/iconCode';
+import {IconCommit} from 'sentry/icons/iconCommit';
+import {IconDownload} from 'sentry/icons/iconDownload';
+import {IconMobile} from 'sentry/icons/iconMobile';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconTag} from 'sentry/icons/iconTag';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

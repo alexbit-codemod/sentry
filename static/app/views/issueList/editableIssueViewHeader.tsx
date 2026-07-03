@@ -2,11 +2,12 @@ import {useEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 import {mergeRefs} from '@react-aria/utils';
 
-import {Button} from '@sentry/scraps/button';
-import {Input, useAutosizeInput} from '@sentry/scraps/input';
+import {Button} from '@sentry/scraps/button/button';
+import {Input} from '@sentry/scraps/input/input';
+import {useAutosizeInput} from '@sentry/scraps/input/useAutosizeInput';
 
 import * as Layout from 'sentry/components/layouts/thirds';
-import {IconEdit} from 'sentry/icons';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useOrganization} from 'sentry/utils/useOrganization';

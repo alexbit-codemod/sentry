@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import upperFirst from 'lodash/upperFirst';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {Field} from 'sentry/components/forms/types';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';

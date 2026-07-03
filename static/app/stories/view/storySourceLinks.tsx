@@ -1,10 +1,10 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {DateTime} from 'sentry/components/dateTime';
-import {IconEdit} from 'sentry/icons';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t} from 'sentry/locale';
 import {useQuery} from 'sentry/utils/queryClient';
 

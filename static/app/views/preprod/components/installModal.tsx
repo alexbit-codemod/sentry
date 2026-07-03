@@ -1,8 +1,10 @@
 import {css} from '@emotion/react';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {IconClose} from 'sentry/icons/iconClose';

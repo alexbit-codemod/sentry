@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Button} from '@sentry/scraps/button';
-import {Heading} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {openModal, type ModalRenderProps} from 'sentry/actionCreators/modal';
 import {InputField} from 'sentry/components/forms/fields/inputField';

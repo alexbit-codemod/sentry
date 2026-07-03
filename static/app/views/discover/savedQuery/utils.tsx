@@ -1,6 +1,6 @@
 import type {Location} from 'history';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {
   deleteHomepageQuery,

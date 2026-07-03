@@ -2,11 +2,13 @@ import type React from 'react';
 import {Fragment, useCallback, useLayoutEffect, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {InputGroup} from '@sentry/scraps/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {SearchBarTrailingButton} from 'sentry/components/searchBar';
-import {IconChevron, IconClose, IconSearch} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {trackAnalytics} from 'sentry/utils/analytics';

@@ -1,7 +1,7 @@
 import {useCallback} from 'react';
 
-import {Flex} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import type {TimeWindow} from 'sentry/components/checkInTimeline/types';
 import {t} from 'sentry/locale';

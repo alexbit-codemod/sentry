@@ -1,14 +1,14 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Radio} from '@sentry/scraps/radio';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';
 import {RadioLineItem} from 'sentry/components/forms/controls/radioGroup';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t, tct} from 'sentry/locale';
 import {getConfigurePerformanceDocsLink} from 'sentry/utils/docs';
 import {useProjects} from 'sentry/utils/useProjects';

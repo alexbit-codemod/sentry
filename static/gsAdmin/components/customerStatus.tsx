@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {Subscription} from 'getsentry/types';
 import {formatCurrency} from 'getsentry/utils/formatCurrency';

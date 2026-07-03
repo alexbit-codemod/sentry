@@ -1,4 +1,4 @@
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import * as Layout from 'sentry/components/layouts/thirds';

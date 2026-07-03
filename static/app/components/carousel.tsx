@@ -1,9 +1,9 @@
 import {useCallback, useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import {useRefChildrenVisibility} from 'sentry/utils/useRefChildrenVisibility';
 

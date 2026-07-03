@@ -1,11 +1,15 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {DocIntegrationAvatar, SentryAppAvatar} from '@sentry/scraps/avatar';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {DocIntegrationAvatar} from '@sentry/scraps/avatar/docIntegrationAvatar';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {IdBadge} from 'sentry/components/idBadge';
-import {IconInput, IconLink, IconSettings} from 'sentry/icons';
+import {IconInput} from 'sentry/icons/iconInput';
+import {IconLink} from 'sentry/icons/iconLink';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {PluginIcon} from 'sentry/plugins/components/pluginIcon';
 import {highlightFuseMatches} from 'sentry/utils/highlightFuseMatches';
 import {useParams} from 'sentry/utils/useParams';

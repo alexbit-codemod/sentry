@@ -1,14 +1,15 @@
 import styled from '@emotion/styled';
 import {z} from 'zod';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
 import {
-  AutoSaveForm,
   defaultFormOptions,
   setFieldErrors,
   useScrapsForm,
-} from '@sentry/scraps/form';
-import {Flex, Stack} from '@sentry/scraps/layout';
+} from '@sentry/scraps/form/scrapsForm';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';

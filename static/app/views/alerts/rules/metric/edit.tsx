@@ -1,7 +1,7 @@
 import {useCallback, useEffect} from 'react';
 import {useTheme} from '@emotion/react';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {LoadingError} from 'sentry/components/loadingError';

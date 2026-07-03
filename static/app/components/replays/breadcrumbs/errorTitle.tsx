@@ -1,7 +1,7 @@
 import {Fragment, useCallback, type MouseEvent} from 'react';
 import capitalize from 'lodash/capitalize';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {useReplayGroupContext} from 'sentry/components/replays/replayGroupContext';
 import {getShortEventId} from 'sentry/utils/events';

@@ -2,8 +2,9 @@ import type {ReactElement} from 'react';
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Badge, FeatureBadge} from '@sentry/scraps/badge';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {HookOrDefault} from 'sentry/components/hookOrDefault';
 import {t} from 'sentry/locale';

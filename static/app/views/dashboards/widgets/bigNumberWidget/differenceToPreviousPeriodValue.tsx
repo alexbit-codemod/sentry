@@ -7,7 +7,7 @@ import {
   getPolarityRating,
   type Polarity,
 } from 'sentry/components/percentChange';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {
   DEEMPHASIS_VARIANT,
   LOADING_PLACEHOLDER,

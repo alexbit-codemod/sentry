@@ -1,4 +1,4 @@
-import {setFieldErrors} from '@sentry/scraps/form';
+import {setFieldErrors} from '@sentry/scraps/form/scrapsForm';
 
 import {RequestError} from 'sentry/utils/requestError/requestError';
 

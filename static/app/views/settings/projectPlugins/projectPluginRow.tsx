@@ -2,9 +2,10 @@ import {PureComponent} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Switch} from '@sentry/scraps/switch';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {Access} from 'sentry/components/acl/access';
 import {t} from 'sentry/locale';

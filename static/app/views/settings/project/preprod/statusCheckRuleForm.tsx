@@ -1,11 +1,12 @@
 import {useCallback, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {NumberInput} from '@sentry/scraps/input';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {NumberInput} from '@sentry/scraps/input/numberInput';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
 import {openConfirmModal} from 'sentry/components/confirm';
 import {PreprodSearchBar} from 'sentry/components/preprod/preprodSearchBar';

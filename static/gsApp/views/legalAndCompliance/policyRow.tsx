@@ -4,8 +4,10 @@ import {css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex, Grid, type FlexProps} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {t, tct} from 'sentry/locale';

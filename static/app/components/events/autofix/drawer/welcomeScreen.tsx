@@ -1,4 +1,5 @@
-import {Container, Stack} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {GroupSummary} from 'sentry/components/group/groupSummary';
 import {HookOrDefault} from 'sentry/components/hookOrDefault';

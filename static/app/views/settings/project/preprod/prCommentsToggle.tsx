@@ -1,6 +1,7 @@
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   addErrorMessage,

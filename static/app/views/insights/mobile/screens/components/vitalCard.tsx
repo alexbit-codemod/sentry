@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
 
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
 import {

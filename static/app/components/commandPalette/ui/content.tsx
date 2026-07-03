@@ -2,8 +2,8 @@ import {Fragment, useCallback, useLayoutEffect, useMemo, useRef} from 'react';
 import styled from '@emotion/styled';
 import {Item, Section} from '@react-stately/collections';
 
-import {Flex} from '@sentry/scraps/layout';
-import type {MenuListItemProps} from '@sentry/scraps/menuListItem';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {MenuListItemProps} from '@sentry/scraps/menuListItem/menuListItem';
 
 import {closeModal} from 'sentry/actionCreators/modal';
 import type {CommandPaletteActionWithKey} from 'sentry/components/commandPalette/types';

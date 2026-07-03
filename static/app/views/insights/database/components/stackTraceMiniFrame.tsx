@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {ExternalLink} from '@sentry/scraps/link';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {useStacktraceLink} from 'sentry/components/events/interfaces/frame/useStacktraceLink';
 import {t, tct} from 'sentry/locale';

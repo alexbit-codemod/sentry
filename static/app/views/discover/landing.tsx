@@ -1,11 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Link} from '@sentry/scraps/link/link';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Switch} from '@sentry/scraps/switch';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import Feature from 'sentry/components/acl/feature';
 import {Breadcrumbs} from 'sentry/components/breadcrumbs';

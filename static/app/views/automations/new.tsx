@@ -4,8 +4,8 @@ import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 import {Observer} from 'mobx-react-lite';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Breadcrumbs} from 'sentry/components/breadcrumbs';
 import {FormModel} from 'sentry/components/forms/model';

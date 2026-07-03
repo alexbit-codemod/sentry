@@ -1,8 +1,10 @@
 import styled from '@emotion/styled';
 
-import {Badge} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import {TabList, TabPanels, Tabs} from '@sentry/scraps/tabs';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {Placeholder} from 'sentry/components/placeholder';

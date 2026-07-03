@@ -2,9 +2,11 @@ import {useCallback, useLayoutEffect, useMemo, useRef, useState} from 'react';
 import {useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconCircleFill, IconClose, IconPin} from 'sentry/icons';
+import {IconCircleFill} from 'sentry/icons/iconCircleFill';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconPin} from 'sentry/icons/iconPin';
 import {t} from 'sentry/locale';
 import type EventView from 'sentry/utils/discover/eventView';
 import {

@@ -1,5 +1,5 @@
-import {Button} from '@sentry/scraps/button';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openAddTempestCredentialsModal} from 'sentry/actionCreators/modal';
 import {IconAdd} from 'sentry/icons/iconAdd';

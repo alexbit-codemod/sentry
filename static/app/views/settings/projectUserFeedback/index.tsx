@@ -3,11 +3,14 @@ import * as Sentry from '@sentry/react';
 import {mutationOptions} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {AutoSaveForm, FieldGroup, FormSearch} from '@sentry/scraps/form';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Access} from 'sentry/components/acl/access';
 import {AiPrivacyNotice} from 'sentry/components/aiPrivacyTooltip';

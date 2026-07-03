@@ -1,7 +1,8 @@
 import styled from '@emotion/styled';
 
-import type {FlexProps} from '@sentry/scraps/layout';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import type {FlexProps} from '@sentry/scraps/layout/flex';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 export function ContextContainer(props: FlexProps) {
   return <Stack {...props} />;

@@ -11,7 +11,8 @@ import groupBy from 'lodash/groupBy';
 import mapValues from 'lodash/mapValues';
 import sum from 'lodash/sum';
 
-import {Container, Flex} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {BaseChart} from 'sentry/components/charts/baseChart';
 import {ChartLegend} from 'sentry/components/charts/chartLegend';

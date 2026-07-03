@@ -2,8 +2,8 @@ import {useCallback, useMemo, useRef} from 'react';
 import {css, useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {hasEveryAccess} from 'sentry/components/acl/access';
@@ -24,7 +24,7 @@ import {
   HIGHLIGHT_DOCS_LINK,
 } from 'sentry/components/events/highlights/util';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconEdit} from 'sentry/icons';
+import {IconEdit} from 'sentry/icons/iconEdit';
 import {t, tct} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Project} from 'sentry/types/project';

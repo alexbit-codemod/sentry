@@ -1,6 +1,6 @@
 import {useEffect} from 'react';
 
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {NoProjectMessage} from 'sentry/components/noProjectMessage';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';

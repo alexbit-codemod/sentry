@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Breadcrumbs} from 'sentry/components/breadcrumbs';
 import {DrawerHeader} from 'sentry/components/globalDrawer/components';

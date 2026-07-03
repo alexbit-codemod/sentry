@@ -1,6 +1,6 @@
 import {render, screen} from 'sentry-test/reactTestingLibrary';
 
-import {AlertBadge} from '@sentry/scraps/badge';
+import {AlertBadge} from '@sentry/scraps/badge/alertBadge';
 
 import {IncidentStatus} from 'sentry/views/alerts/types';
 

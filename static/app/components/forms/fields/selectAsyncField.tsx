@@ -1,12 +1,9 @@
 import {useState} from 'react';
 
+import type {Result, SelectAsyncControlProps} from '@sentry/scraps/select/async';
+import {SelectAsync} from '@sentry/scraps/select/async';
 // projects can be passed as a direct prop as well
-import type {
-  GeneralSelectValue,
-  Result,
-  SelectAsyncControlProps,
-} from '@sentry/scraps/select';
-import {SelectAsync} from '@sentry/scraps/select';
+import type {GeneralSelectValue} from '@sentry/scraps/select/select';
 
 import {FormField} from 'sentry/components/forms/formField';
 

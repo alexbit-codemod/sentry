@@ -1,7 +1,7 @@
 import {useSearchParams} from 'react-router-dom';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {
   CrumbContainer,

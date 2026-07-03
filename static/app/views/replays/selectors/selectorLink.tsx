@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Container} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Container} from '@sentry/scraps/layout/container';
+import {Link} from '@sentry/scraps/link/link';
 
 import {TextOverflow} from 'sentry/components/textOverflow';
 import {t} from 'sentry/locale';

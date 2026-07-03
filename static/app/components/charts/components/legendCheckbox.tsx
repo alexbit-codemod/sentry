@@ -4,7 +4,7 @@ import styled from '@emotion/styled';
 // eslint-disable-next-line no-restricted-imports -- need luminosity() to detect low-contrast colors
 import Color from 'color';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 interface LegendCheckboxProps {
   checked: boolean;

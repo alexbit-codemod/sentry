@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
 
 import {IdBadge} from 'sentry/components/idBadge';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

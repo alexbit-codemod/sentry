@@ -2,18 +2,17 @@ import {useState} from 'react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {
-  DocIntegrationAvatar,
-  OrganizationAvatar,
-  SentryAppAvatar,
-} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {DocIntegrationAvatar} from '@sentry/scraps/avatar/docIntegrationAvatar';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconSync} from 'sentry/icons';
+import {IconSync} from 'sentry/icons/iconSync';
 import type {DocIntegration} from 'sentry/types/integrations';
 
 import {CustomerContact} from 'admin/components/customerContact';

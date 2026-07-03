@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ExternalLink} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openNavigateToExternalLinkModal} from 'sentry/actionCreators/modal';
 import {FunctionName} from 'sentry/components/events/interfaces/frame/functionName';
@@ -16,7 +16,8 @@ import {AnnotatedText} from 'sentry/components/events/meta/annotatedText';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
 import {Truncate} from 'sentry/components/truncate';
 import {SLOW_TOOLTIP_DELAY} from 'sentry/constants';
-import {IconOpen, IconQuestion} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
 import {t} from 'sentry/locale';
 import type {Frame} from 'sentry/types/event';
 import type {Meta} from 'sentry/types/group';

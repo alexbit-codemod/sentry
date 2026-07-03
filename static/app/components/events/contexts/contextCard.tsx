@@ -1,7 +1,7 @@
 import {useTheme} from '@emotion/react';
 import startCase from 'lodash/startCase';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import type {ContextValue} from 'sentry/components/events/contexts';

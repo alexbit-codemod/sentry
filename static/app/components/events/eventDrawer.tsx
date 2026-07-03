@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {InputGroup} from '@sentry/scraps/input';
-import {Flex, type FlexProps} from '@sentry/scraps/layout';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
 
 import {Breadcrumbs as NavigationBreadcrumbs} from 'sentry/components/breadcrumbs';
 import {DrawerBody, DrawerHeader} from 'sentry/components/globalDrawer/components';

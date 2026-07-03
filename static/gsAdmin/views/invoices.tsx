@@ -1,10 +1,10 @@
-import {LinkButton} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Link} from '@sentry/scraps/link/link';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelBody} from 'sentry/components/panels/panelBody';
 import {PanelHeader} from 'sentry/components/panels/panelHeader';
-import {IconDownload} from 'sentry/icons';
+import {IconDownload} from 'sentry/icons/iconDownload';
 
 import {PageHeader} from 'admin/components/pageHeader';
 import ResultGrid, {type State as ResultGridState} from 'admin/components/resultGrid';

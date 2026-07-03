@@ -1,8 +1,8 @@
 import type {ReactNode} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {t} from 'sentry/locale';
 import {StyledEmptyStateWarning as EmptyState} from 'sentry/views/replays/detail/emptyState';
 

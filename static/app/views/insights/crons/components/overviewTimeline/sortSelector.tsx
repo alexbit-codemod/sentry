@@ -1,8 +1,11 @@
-import {CompositeSelect, type CompositeSelectProps} from '@sentry/scraps/compactSelect';
-import type {SelectOption} from '@sentry/scraps/compactSelect';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {
+  CompositeSelect,
+  type CompositeSelectProps,
+} from '@sentry/scraps/compactSelect/composite';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
-import {IconSort} from 'sentry/icons';
+import {IconSort} from 'sentry/icons/iconSort';
 import {t} from 'sentry/locale';
 import {useLocation} from 'sentry/utils/useLocation';
 import {useNavigate} from 'sentry/utils/useNavigate';

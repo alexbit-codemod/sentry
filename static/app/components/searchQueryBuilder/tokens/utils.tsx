@@ -6,7 +6,7 @@ import type {Key, Node} from '@react-types/shared';
 import type {
   SelectOptionOrSectionWithKey,
   SelectSectionWithKey,
-} from '@sentry/scraps/compactSelect';
+} from '@sentry/scraps/compactSelect/types';
 
 import {areWildcardOperatorsAllowed} from 'sentry/components/searchQueryBuilder/tokens/filter/utils';
 import {

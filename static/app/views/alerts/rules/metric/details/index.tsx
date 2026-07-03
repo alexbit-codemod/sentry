@@ -4,7 +4,7 @@ import isEqual from 'lodash/isEqual';
 import pick from 'lodash/pick';
 import moment from 'moment-timezone';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {fetchOrgMembers} from 'sentry/actionCreators/members';
 import type {Client} from 'sentry/api';

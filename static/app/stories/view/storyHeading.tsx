@@ -2,12 +2,12 @@ import type {ReactElement, ReactNode} from 'react';
 import {Fragment, isValidElement} from 'react';
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
-import type {HeadingProps} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import type {HeadingProps} from '@sentry/scraps/text/heading';
 
-import {IconLink} from 'sentry/icons';
+import {IconLink} from 'sentry/icons/iconLink';
 import {useStory} from 'sentry/stories/view/useStory';
 import {slugify} from 'sentry/utils/slugify';
 import {useCopyToClipboard} from 'sentry/utils/useCopyToClipboard';

@@ -2,9 +2,10 @@ import {Fragment, useCallback, useMemo, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 import {PlatformIcon} from 'platformicons';
 
-import {OrganizationAvatar, ProjectAvatar} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {Button} from '@sentry/scraps/button/button';
+import {Link} from '@sentry/scraps/link/link';
 
 import {DateTime} from 'sentry/components/dateTime';
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';

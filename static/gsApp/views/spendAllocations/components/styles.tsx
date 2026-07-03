@@ -1,6 +1,8 @@
 import {useTheme} from '@emotion/react';
 
-import {Container, Flex, Grid, type FlexProps} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 export function Card({
   children,

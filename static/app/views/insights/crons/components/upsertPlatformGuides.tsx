@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {CodeBlock} from '@sentry/scraps/code';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {t, tct} from 'sentry/locale';
 

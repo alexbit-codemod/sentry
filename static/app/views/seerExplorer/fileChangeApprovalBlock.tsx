@@ -2,7 +2,7 @@ import {useMemo} from 'react';
 import styled from '@emotion/styled';
 import {AnimatePresence, motion} from 'framer-motion';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {FilePatch} from 'sentry/components/events/autofix/types';
 import {FileDiffViewer} from 'sentry/views/seerExplorer/fileDiffViewer';

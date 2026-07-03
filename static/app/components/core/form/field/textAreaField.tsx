@@ -1,5 +1,5 @@
 import {InputGroup} from '@sentry/scraps/input/inputGroup';
-import {type TextAreaProps} from '@sentry/scraps/textarea';
+import type {TextAreaProps} from '@sentry/scraps/textarea/textarea';
 
 import {BaseField, type BaseFieldProps} from './baseField';
 

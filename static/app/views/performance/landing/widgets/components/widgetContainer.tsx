@@ -5,8 +5,9 @@ import omit from 'lodash/omit';
 import pick from 'lodash/pick';
 import * as qs from 'query-string';
 
-import type {SelectOption} from '@sentry/scraps/compactSelect';
-import {CompactSelect, CompositeSelect} from '@sentry/scraps/compactSelect';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompositeSelect} from '@sentry/scraps/compactSelect/composite';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {IconEllipsis} from 'sentry/icons/iconEllipsis';

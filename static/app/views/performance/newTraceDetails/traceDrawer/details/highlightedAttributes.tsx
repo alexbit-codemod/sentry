@@ -2,9 +2,9 @@ import styled from '@emotion/styled';
 import type {CaptureContext} from '@sentry/core';
 import * as Sentry from '@sentry/react';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Count} from 'sentry/components/count';
 import {StructuredData} from 'sentry/components/structuredEventData';

@@ -1,11 +1,15 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {OrganizationAvatar, SentryAppAvatar, UserAvatar} from '@sentry/scraps/avatar';
-import type {AvatarProps} from '@sentry/scraps/avatar';
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import type {AvatarProps} from '@sentry/scraps/avatar/avatar';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {SentryAppAvatar} from '@sentry/scraps/avatar/sentryAppAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {RadioOption} from 'sentry/components/forms/controls/radioGroup';
@@ -14,7 +18,7 @@ import {Hovercard} from 'sentry/components/hovercard';
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelFooter} from 'sentry/components/panels/panelFooter';
 import {PanelHeader} from 'sentry/components/panels/panelHeader';
-import {IconUpload} from 'sentry/icons';
+import {IconUpload} from 'sentry/icons/iconUpload';
 import {t, tct} from 'sentry/locale';
 import type {Avatar} from 'sentry/types/core';
 import type {

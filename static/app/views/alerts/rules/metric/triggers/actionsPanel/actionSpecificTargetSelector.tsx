@@ -1,4 +1,4 @@
-import {Input} from '@sentry/scraps/input';
+import {Input} from '@sentry/scraps/input/input';
 
 import {t} from 'sentry/locale';
 import type {Action} from 'sentry/views/alerts/rules/metric/types';

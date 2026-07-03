@@ -2,7 +2,8 @@ import {useMemo} from 'react';
 
 import {ItemType, type SearchGroup} from 'sentry/components/searchBar/types';
 import {escapeTagValue} from 'sentry/components/searchBar/utils';
-import {IconStar, IconUser} from 'sentry/icons';
+import {IconStar} from 'sentry/icons/iconStar';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t} from 'sentry/locale';
 import {MemberListStore} from 'sentry/stores/memberListStore';
 import {TeamStore} from 'sentry/stores/teamStore';

@@ -1,6 +1,6 @@
 import {Component, Fragment} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {SelectField} from 'sentry/components/forms/fields/selectField';
 

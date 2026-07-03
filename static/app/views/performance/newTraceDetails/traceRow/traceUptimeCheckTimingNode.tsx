@@ -1,6 +1,6 @@
 import React from 'react';
 
-import {IconTimer} from 'sentry/icons';
+import {IconTimer} from 'sentry/icons/iconTimer';
 import {ellipsize} from 'sentry/utils/string/ellipsize';
 import {TraceIcons} from 'sentry/views/performance/newTraceDetails/traceIcons';
 import type {UptimeCheckTimingNode} from 'sentry/views/performance/newTraceDetails/traceModels/traceTreeNode/uptimeCheckTimingNode';

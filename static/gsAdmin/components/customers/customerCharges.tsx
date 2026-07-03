@@ -1,5 +1,5 @@
-import {Tag} from '@sentry/scraps/badge';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {DateTime} from 'sentry/components/dateTime';
 

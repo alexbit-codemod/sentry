@@ -4,7 +4,7 @@
 
 import {useMemo} from 'react';
 
-import {Select} from '@sentry/scraps/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {t} from 'sentry/locale';

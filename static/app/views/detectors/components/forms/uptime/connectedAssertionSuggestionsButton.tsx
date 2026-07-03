@@ -1,6 +1,6 @@
 import {useContext, useRef} from 'react';
 
-import type {ButtonProps} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
 
 import {FormContext} from 'sentry/components/forms/formContext';
 import {defined} from 'sentry/utils';

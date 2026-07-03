@@ -1,7 +1,7 @@
 import {useEffect} from 'react';
 import * as Sentry from '@sentry/react';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {LoadingError} from 'sentry/components/loadingError';

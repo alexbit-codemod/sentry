@@ -1,6 +1,6 @@
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {TabList} from '@sentry/scraps/tabs';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {TabList} from '@sentry/scraps/tabs/tabList';
 
 import {navigateTo} from 'sentry/actionCreators/navigation';
 import {CreateAlertButton} from 'sentry/components/createAlertButton';
@@ -8,7 +8,7 @@ import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import * as Layout from 'sentry/components/layouts/thirds';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {PageHeadingQuestionTooltip} from 'sentry/components/pageHeadingQuestionTooltip';
-import {IconSettings} from 'sentry/icons';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 import {ProjectsStore} from 'sentry/stores/projectsStore';
 import {useLocation} from 'sentry/utils/useLocation';

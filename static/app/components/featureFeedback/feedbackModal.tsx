@@ -11,11 +11,11 @@ import {
 } from '@sentry/react';
 import cloneDeep from 'lodash/cloneDeep';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';

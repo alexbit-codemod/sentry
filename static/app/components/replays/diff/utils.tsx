@@ -1,7 +1,7 @@
 import type {ReactNode} from 'react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
 import {ReplayTooltipTime} from 'sentry/components/replays/replayTooltipTime';

@@ -1,23 +1,23 @@
 import {useEffect, useState, type ChangeEvent} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {InputGroup} from '@sentry/scraps/input';
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {TextArea} from '@sentry/scraps/textarea';
+import {Button} from '@sentry/scraps/button/button';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {Confirm} from 'sentry/components/confirm';
 import type {BranchOverride, RepoSettings} from 'sentry/components/events/autofix/types';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {
-  IconAdd,
-  IconClose,
-  IconCommit,
-  IconDelete,
-  IconChevron as IconExpandToggle,
-  IconTag,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconChevron as IconExpandToggle} from 'sentry/icons/iconChevron';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconCommit} from 'sentry/icons/iconCommit';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconTag} from 'sentry/icons/iconTag';
 import {t, tct} from 'sentry/locale';
 import type {Repository} from 'sentry/types/integrations';
 

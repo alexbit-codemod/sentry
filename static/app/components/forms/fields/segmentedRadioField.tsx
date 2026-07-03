@@ -1,9 +1,9 @@
 import isPropValid from '@emotion/is-prop-valid';
 import styled from '@emotion/styled';
 
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Radio} from '@sentry/scraps/radio';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Radio} from '@sentry/scraps/radio/radio';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {RadioGroupProps} from 'sentry/components/forms/controls/radioGroup';
 import type {InputFieldProps, OnEvent} from 'sentry/components/forms/fields/inputField';

@@ -1,7 +1,7 @@
 import {Component} from 'react';
 import debounce from 'lodash/debounce';
 
-import type {GeneralSelectValue} from '@sentry/scraps/select';
+import type {GeneralSelectValue} from '@sentry/scraps/select/select';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import type {Client} from 'sentry/api';

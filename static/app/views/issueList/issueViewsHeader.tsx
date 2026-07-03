@@ -1,14 +1,17 @@
 import type {ReactNode} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {DisableInDemoMode} from 'sentry/components/acl/demoModeDisabled';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import * as Layout from 'sentry/components/layouts/thirds';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';
-import {IconEllipsis, IconPause, IconPlay, IconStar} from 'sentry/icons';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconPause} from 'sentry/icons/iconPause';
+import {IconPlay} from 'sentry/icons/iconPlay';
+import {IconStar} from 'sentry/icons/iconStar';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {setApiQueryData, useQueryClient} from 'sentry/utils/queryClient';

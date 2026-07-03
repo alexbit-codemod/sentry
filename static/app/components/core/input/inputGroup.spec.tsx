@@ -1,7 +1,7 @@
 import {render, screen, userEvent} from 'sentry-test/reactTestingLibrary';
 
-import {Button} from '@sentry/scraps/button';
-import {InputGroup} from '@sentry/scraps/input';
+import {Button} from '@sentry/scraps/button/button';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 describe('InputGroup', () => {
   it('renders input', () => {

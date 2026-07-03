@@ -4,10 +4,10 @@ import styled from '@emotion/styled';
 import type {Location} from 'history';
 import cloneDeep from 'lodash/cloneDeep';
 
-import {Button} from '@sentry/scraps/button';
-import {Input} from '@sentry/scraps/input';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
+import {Button} from '@sentry/scraps/button/button';
+import {Input} from '@sentry/scraps/input/input';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {Select} from '@sentry/scraps/select/select';
 
 import {
   fetchDashboard,

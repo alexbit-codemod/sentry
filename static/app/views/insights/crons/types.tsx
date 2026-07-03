@@ -1,4 +1,4 @@
-import type {TextProps} from '@sentry/scraps/text';
+import type {TextProps} from '@sentry/scraps/text/text';
 
 import type {Actor, ObjectStatus} from 'sentry/types/core';
 import type {Project} from 'sentry/types/project';

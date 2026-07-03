@@ -1,9 +1,9 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {CommandLine} from 'sentry/components/commandLine';
 import {EmptyMessage} from 'sentry/components/emptyMessage';
 import {Panel} from 'sentry/components/panels/panel';
-import {IconRefresh} from 'sentry/icons';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
 import {t, tct} from 'sentry/locale';
 
 type Props = {

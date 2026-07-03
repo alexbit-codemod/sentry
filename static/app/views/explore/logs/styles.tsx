@@ -2,8 +2,8 @@ import type {Theme} from '@emotion/react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex, type FlexProps} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
 
 import {HighlightComponent} from 'sentry/components/highlight';
 import {PageFilterBar} from 'sentry/components/pageFilters/pageFilterBar';

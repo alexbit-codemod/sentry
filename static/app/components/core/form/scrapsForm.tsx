@@ -7,7 +7,7 @@ import {
   type DeepKeys,
 } from '@tanstack/react-form';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 import {BaseField} from '@sentry/scraps/form/field/baseField';
 import {FieldMeta} from '@sentry/scraps/form/field/meta';
 import {FieldLayout} from '@sentry/scraps/form/layout';

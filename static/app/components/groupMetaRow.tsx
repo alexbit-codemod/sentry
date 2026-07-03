@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {
   getAutofixRunExists,
@@ -17,7 +17,7 @@ import {IssueSuperGroup} from 'sentry/components/group/issueSuperGroup';
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconChat} from 'sentry/icons';
+import {IconChat} from 'sentry/icons/iconChat';
 import {tct} from 'sentry/locale';
 import type {Group} from 'sentry/types/group';
 import {defined} from 'sentry/utils';

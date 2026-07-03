@@ -1,6 +1,6 @@
 import kebabCase from 'lodash/kebabCase';
 
-import {Heading} from '@sentry/scraps/text';
+import {Heading} from '@sentry/scraps/text/heading';
 
 type Props = {
   title: string;

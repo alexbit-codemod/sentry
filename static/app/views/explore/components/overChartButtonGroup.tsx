@@ -1,4 +1,4 @@
-import {Flex, type FlexProps} from '@sentry/scraps/layout';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
 
 export function OverChartButtonGroup(props: FlexProps<'div'>) {
   return (

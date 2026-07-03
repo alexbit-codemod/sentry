@@ -2,13 +2,15 @@ import {useMemo, useRef, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import type {ECharts, TreemapSeriesOption} from 'echarts';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {useRenderToString} from '@sentry/scraps/renderToString';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {BaseChart, type TooltipOption} from 'sentry/components/charts/baseChart';
-import {IconContract} from 'sentry/icons';
+import {IconContract} from 'sentry/icons/iconContract';
 import {t} from 'sentry/locale';
 import {getAppSizeDiffCategoryInfo} from 'sentry/views/preprod/components/visualizations/appSizeTreemapTheme';
 import {TreemapControlButtons} from 'sentry/views/preprod/components/visualizations/treemapControlButtons';

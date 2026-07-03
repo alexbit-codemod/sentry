@@ -3,11 +3,12 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {FocusableElement} from '@react-types/shared';
 
-import {Container, Flex, type FlexProps} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
 import type {
   ContainerProps,
   ContainerPropsWithRenderFunction,
-} from '@sentry/scraps/layout';
+} from '@sentry/scraps/layout/container';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
 
 type BaseGridCellProps = FlexProps & DOMAttributes<FocusableElement>;
 

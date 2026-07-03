@@ -1,16 +1,17 @@
 import {useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {
   CompactSelect,
-  MenuComponents,
   type SelectOption,
-} from '@sentry/scraps/compactSelect';
-import {Input} from '@sentry/scraps/input';
-import {Container, Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Input} from '@sentry/scraps/input/input';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import {getOperatorInfo} from 'sentry/components/searchQueryBuilder/tokens/filter/filterOperator';

@@ -2,21 +2,20 @@ import {useEffect, useMemo, useRef, useState} from 'react';
 import styled from '@emotion/styled';
 import {parseAsStringEnum, useQueryState} from 'nuqs';
 
-import {Button} from '@sentry/scraps/button';
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {InputGroup} from '@sentry/scraps/input';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
-import {
-  IconAdd,
-  IconCheckmark,
-  IconChevron,
-  IconCopy,
-  IconEdit,
-  IconSearch,
-  IconSubtract,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconEdit} from 'sentry/icons/iconEdit';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import {t} from 'sentry/locale';
 import {DiffStatus, type SidebarItem} from 'sentry/views/preprod/types/snapshotTypes';
 

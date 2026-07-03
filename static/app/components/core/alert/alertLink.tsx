@@ -2,10 +2,10 @@ import type React from 'react';
 import {css, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Alert, type AlertProps} from '@sentry/scraps/alert';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Alert, type AlertProps} from '@sentry/scraps/alert/alert';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 
 interface BaseAlertLinkProps extends Pick<
   AlertProps,

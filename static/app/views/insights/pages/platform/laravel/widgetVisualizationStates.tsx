@@ -1,6 +1,6 @@
 import type React from 'react';
 
-import {Container} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {Widget} from 'sentry/views/dashboards/widgets/widget/widget';
 import {WidgetEmptyStateWarning} from 'sentry/views/performance/landing/widgets/components/selectableList';

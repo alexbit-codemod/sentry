@@ -2,8 +2,10 @@ import {useEffect, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import moment from 'moment-timezone';
 
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {tct} from 'sentry/locale';
 import {DataCategory} from 'sentry/types/core';

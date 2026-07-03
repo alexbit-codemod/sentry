@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
-import {IconSettings} from 'sentry/icons';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 
 export function FeatureFlagSettingsButton({orgSlug}: {orgSlug: string}) {

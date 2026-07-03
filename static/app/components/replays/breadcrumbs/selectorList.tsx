@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import type {ClickFrame} from 'sentry/utils/replays/types';

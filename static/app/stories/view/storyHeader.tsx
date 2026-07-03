@@ -1,11 +1,12 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Heading} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
 
-import {IconGithub, IconLink} from 'sentry/icons';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconLink} from 'sentry/icons/iconLink';
 import * as Storybook from 'sentry/stories';
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';
 import {useOrganization} from 'sentry/utils/useOrganization';

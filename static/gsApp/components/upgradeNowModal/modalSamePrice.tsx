@@ -4,8 +4,8 @@ import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 import HeroImg from 'getsentry-images/features/replay-modal-hero.jpg';
 
-import {Button} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';

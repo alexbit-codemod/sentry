@@ -1,4 +1,4 @@
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {ReplayBadge} from 'sentry/components/replays/replayBadge';
 import * as Storybook from 'sentry/stories';

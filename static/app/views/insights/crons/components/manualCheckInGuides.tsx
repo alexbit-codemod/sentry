@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 import merge from 'lodash/merge';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {ExternalLink} from '@sentry/scraps/link';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {t, tct} from 'sentry/locale';
 

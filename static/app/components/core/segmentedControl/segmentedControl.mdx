@@ -2,7 +2,7 @@
 title: SegmentedControl
 description: A group of buttons that function as a single control for selecting one or multiple options, commonly used for view switchers and filter toggles.
 category: controls
-source: '@sentry/scraps/segmentedControl'
+source: '@sentry/scraps/segmentedControl/segmentedControl'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/segmentedControl/index.tsx
@@ -13,12 +13,13 @@ resources:
 
 import {Fragment, useState} from 'react';
 
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {IconStats} from 'sentry/icons';
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/segmentedControl');
+export const documentation =
+  import('!!type-loader!@sentry/scraps/segmentedControl/segmentedControl');
 
 `<SegmentedControl>` is a group of buttons that work together as a single control for selecting one option from a set. It provides a compact, visual way to switch between different views, modes, or filter options.
 

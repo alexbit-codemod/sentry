@@ -1,8 +1,8 @@
 import {useState} from 'react';
 import moment from 'moment-timezone';
 
-import {OrganizationAvatar} from '@sentry/scraps/avatar';
-import {Link} from '@sentry/scraps/link';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {Link} from '@sentry/scraps/link/link';
 
 import {
   addErrorMessage,

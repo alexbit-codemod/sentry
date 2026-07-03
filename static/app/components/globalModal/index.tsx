@@ -6,8 +6,8 @@ import type {FocusTrap} from 'focus-trap';
 import {createFocusTrap} from 'focus-trap';
 import {AnimatePresence, motion} from 'framer-motion';
 
-import {Surface} from '@sentry/scraps/layout';
-import {TooltipContext} from '@sentry/scraps/tooltip';
+import {Surface} from '@sentry/scraps/layout/surface';
+import {TooltipContext} from '@sentry/scraps/tooltip/tooltip';
 import {useScrollLock} from '@sentry/scraps/useScrollLock';
 
 import {useGlobalModal} from 'sentry/components/globalModal/useGlobalModal';

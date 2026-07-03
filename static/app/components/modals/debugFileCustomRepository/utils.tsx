@@ -1,6 +1,6 @@
 import * as Sentry from '@sentry/react';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import type {Field} from 'sentry/components/forms/types';
 import {

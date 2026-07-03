@@ -1,23 +1,28 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {ActorAvatar, TeamAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {CompactSelect, type SelectOptionOrSection} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {
+  CompactSelect,
+  type SelectOptionOrSection,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Access} from 'sentry/components/acl/access';
 import {openConfirmModal} from 'sentry/components/confirm';
-import type {MenuItemProps} from 'sentry/components/dropdownMenu';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {IdBadge} from 'sentry/components/idBadge';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconEllipsis, IconUser} from 'sentry/icons';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconUser} from 'sentry/icons/iconUser';
 import {SvgIcon} from 'sentry/icons/svgIcon';
 import {t, tct} from 'sentry/locale';
 import type {Actor} from 'sentry/types/core';

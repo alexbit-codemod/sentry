@@ -3,16 +3,16 @@ import {useSeparator} from '@react-aria/separator';
 import type {ListState} from '@react-stately/list';
 import type {Node} from '@react-types/shared';
 
+import type {SelectKey, SelectSection} from '@sentry/scraps/compactSelect/compactSelect';
+import {SelectFilterContext} from '@sentry/scraps/compactSelect/list';
 import {
   SectionGroup,
   SectionHeader,
   SectionSeparator,
   SectionTitle,
-  SectionToggle,
   SectionWrap,
-  SelectFilterContext,
-} from '@sentry/scraps/compactSelect';
-import type {SelectKey, SelectSection} from '@sentry/scraps/compactSelect';
+} from '@sentry/scraps/compactSelect/styles';
+import {SectionToggle} from '@sentry/scraps/compactSelect/utils';
 
 import {GridListOption, type GridListOptionProps} from './option';
 

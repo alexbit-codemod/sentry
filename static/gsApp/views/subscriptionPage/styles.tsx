@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Grid, type GridProps} from '@sentry/scraps/layout';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 
 import {PanelBody} from 'sentry/components/panels/panelBody';
 

@@ -3,8 +3,9 @@ import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 import {PlatformIcon} from 'platformicons';
 
-import {Button} from '@sentry/scraps/button';
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {Button} from '@sentry/scraps/button/button';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
 import {LoadingMask} from 'sentry/components/loadingMask';
@@ -17,7 +18,8 @@ import {
   filterAliases,
 } from 'sentry/data/platformPickerCategories';
 import {otherPlatform, allPlatforms as platforms} from 'sentry/data/platforms';
-import {IconClose, IconProject} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconProject} from 'sentry/icons/iconProject';
 import {t, tct} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import {useLegacyStore} from 'sentry/stores/useLegacyStore';

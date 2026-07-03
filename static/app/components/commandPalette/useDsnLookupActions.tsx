@@ -7,7 +7,9 @@ import {
   getDsnNavTargets,
 } from 'sentry/components/search/sources/dsnLookupUtils';
 import type {DsnLookupResponse} from 'sentry/components/search/sources/dsnLookupUtils';
-import {IconIssues, IconList, IconSettings} from 'sentry/icons';
+import {IconIssues} from 'sentry/icons/iconIssues';
+import {IconList} from 'sentry/icons/iconList';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';
 import {useApiQuery} from 'sentry/utils/queryClient';
 import {useOrganization} from 'sentry/utils/useOrganization';

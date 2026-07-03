@@ -1,8 +1,8 @@
 import {render, screen, userEvent} from 'sentry-test/reactTestingLibrary';
 
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 
-import {IconFire} from 'sentry/icons';
+import {IconFire} from 'sentry/icons/iconFire';
 
 describe('Tag', () => {
   it('basic', () => {

@@ -1,6 +1,6 @@
 import {useMemo, type ReactNode} from 'react';
 
-import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
 
 import type {DatePageFilterProps} from 'sentry/components/pageFilters/date/datePageFilter';
 import {t} from 'sentry/locale';

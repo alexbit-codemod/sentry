@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 import type {DistributedOmit} from 'type-fest';
 
-import {Text, type TextProps} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Text, type TextProps} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 type InfoTextProps<T extends 'span' | 'p' | 'label' | 'div'> = DistributedOmit<
   TextProps<T>,

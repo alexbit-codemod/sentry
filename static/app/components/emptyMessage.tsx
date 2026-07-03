@@ -1,8 +1,9 @@
 import {useTheme} from '@emotion/react';
 import {mergeProps} from '@react-aria/utils';
 
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {IconDefaultsProvider} from 'sentry/icons/useIconDefaults';
 

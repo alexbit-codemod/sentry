@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {updateDashboardFavorite} from 'sentry/actionCreators/dashboards';
 import {ActivityAvatar} from 'sentry/components/activity/item/avatar';

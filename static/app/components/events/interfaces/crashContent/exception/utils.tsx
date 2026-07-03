@@ -2,10 +2,10 @@ import type {ReactElement} from 'react';
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {openNavigateToExternalLinkModal} from 'sentry/actionCreators/modal';
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {isUrl} from 'sentry/utils/string/isUrl';
 
 interface RenderLinksInTextProps {

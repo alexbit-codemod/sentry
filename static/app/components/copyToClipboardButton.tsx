@@ -1,6 +1,6 @@
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 
-import {IconCopy} from 'sentry/icons';
+import {IconCopy} from 'sentry/icons/iconCopy';
 import {useCopyToClipboard} from 'sentry/utils/useCopyToClipboard';
 
 interface CopyToClipboardButtonProps extends Omit<

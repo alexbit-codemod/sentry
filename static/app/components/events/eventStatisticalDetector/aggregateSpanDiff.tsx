@@ -1,6 +1,6 @@
 import {useMemo, useState} from 'react';
 
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {MutableSearch} from 'sentry/components/searchSyntax/mutableSearch';
 import {t} from 'sentry/locale';

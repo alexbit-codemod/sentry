@@ -5,8 +5,8 @@ import debounce from 'lodash/debounce';
 import isEqual from 'lodash/isEqual';
 import omit from 'lodash/omit';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {useDrawer} from 'sentry/components/globalDrawer';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

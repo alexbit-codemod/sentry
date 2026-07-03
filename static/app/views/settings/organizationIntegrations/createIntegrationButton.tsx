@@ -1,4 +1,4 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {openCreateNewIntegrationModal} from 'sentry/actionCreators/modal';
 import {Access} from 'sentry/components/acl/access';

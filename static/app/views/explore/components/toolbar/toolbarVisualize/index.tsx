@@ -3,12 +3,12 @@ import {useSortable} from '@dnd-kit/sortable';
 import {CSS} from '@dnd-kit/utilities';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import type {SelectKey, SelectOption} from '@sentry/scraps/compactSelect';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import type {SelectKey, SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconAdd} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
 import {IconDelete} from 'sentry/icons/iconDelete';
 import {IconGrabbable} from 'sentry/icons/iconGrabbable';
 import {t} from 'sentry/locale';

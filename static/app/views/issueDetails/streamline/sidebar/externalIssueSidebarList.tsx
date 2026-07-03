@@ -1,5 +1,5 @@
-import {Flex} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {ExternalIssueList} from 'sentry/components/group/externalIssuesList';
 import {t} from 'sentry/locale';

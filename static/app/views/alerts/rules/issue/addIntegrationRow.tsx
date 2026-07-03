@@ -1,8 +1,8 @@
 import {useContext} from 'react';
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Access} from 'sentry/components/acl/access';
 import {PluginIcon} from 'sentry/plugins/components/pluginIcon';

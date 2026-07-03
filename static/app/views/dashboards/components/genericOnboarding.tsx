@@ -1,9 +1,10 @@
 import emptyStateImg from 'sentry-images/spot/performance-waiting-for-span.svg';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Image} from '@sentry/scraps/image';
-import {Flex} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Image} from '@sentry/scraps/image/image';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Panel} from 'sentry/components/panels/panel';
 import {t} from 'sentry/locale';

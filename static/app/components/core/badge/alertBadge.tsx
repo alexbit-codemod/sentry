@@ -1,9 +1,13 @@
 import {useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {IconCheckmark, IconFire, IconIssues, IconPause, IconWarning} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconFire} from 'sentry/icons/iconFire';
+import {IconIssues} from 'sentry/icons/iconIssues';
+import {IconPause} from 'sentry/icons/iconPause';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import type {SVGIconProps} from 'sentry/icons/svgIcon';
 import {t} from 'sentry/locale';
 import {IncidentStatus} from 'sentry/views/alerts/types';

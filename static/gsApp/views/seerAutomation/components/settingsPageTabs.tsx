@@ -1,5 +1,6 @@
-import {Container} from '@sentry/scraps/layout';
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {Container} from '@sentry/scraps/layout/container';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {t} from 'sentry/locale';
 import {showNewSeer} from 'sentry/utils/seer/showNewSeer';

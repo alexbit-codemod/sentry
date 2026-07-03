@@ -1,23 +1,21 @@
 import styled from '@emotion/styled';
 import {AnimatePresence, motion} from 'framer-motion';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {
-  IconAdd,
-  IconClose,
-  IconContract,
-  IconCopy,
-  IconExpand,
-  IconLink,
-  IconMegaphone,
-  IconSeer,
-  IconTimer,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconClose} from 'sentry/icons/iconClose';
+import {IconContract} from 'sentry/icons/iconContract';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconExpand} from 'sentry/icons/iconExpand';
+import {IconLink} from 'sentry/icons/iconLink';
+import {IconMegaphone} from 'sentry/icons/iconMegaphone';
+import {IconSeer} from 'sentry/icons/iconSeer';
+import {IconTimer} from 'sentry/icons/iconTimer';
 import {t} from 'sentry/locale';
 import {toggleSeerExplorerPanel} from 'sentry/views/seerExplorer/utils';
 

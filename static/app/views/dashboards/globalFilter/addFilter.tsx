@@ -1,19 +1,20 @@
 import {useMemo, useState} from 'react';
 import pick from 'lodash/pick';
 
-import {Tag as TagBadge} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
+import {Tag as TagBadge} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
 import {
   CompactSelect,
-  MenuComponents,
   type SelectOption,
-} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {ValueType} from 'sentry/components/searchQueryBuilder/tokens/filterKeyListBox/keyDescription';
 import {getInitialFilterText} from 'sentry/components/searchQueryBuilder/tokens/utils';
-import {IconAdd, IconArrow} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import type {Tag} from 'sentry/types/group';
 import {

@@ -1,10 +1,11 @@
 import {useEffect, useRef} from 'react';
 import {useTheme} from '@emotion/react';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {AvatarButton} from '@sentry/scraps/avatarButton';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {AvatarButton} from '@sentry/scraps/avatarButton/avatarButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Text} from '@sentry/scraps/text/text';
 
 import {logout} from 'sentry/actionCreators/account';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';

@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {TimeSince} from 'sentry/components/timeSince';

@@ -1,9 +1,9 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {ExternalLink} from '@sentry/scraps/link';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {EventDataSection} from 'sentry/components/events/eventDataSection';
@@ -15,7 +15,7 @@ import {
   type StructedEventDataConfig,
 } from 'sentry/components/structuredEventData';
 import {Truncate} from 'sentry/components/truncate';
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 import {EntryType, type EntryRequest, type EventTransaction} from 'sentry/types/event';
 import type {Meta} from 'sentry/types/group';

@@ -1,7 +1,7 @@
 import moment from 'moment-timezone';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Link} from '@sentry/scraps/link/link';
 
 import {PageHeader} from 'admin/components/pageHeader';
 import {RelocationBadge} from 'admin/components/relocationBadge';

@@ -3,15 +3,18 @@ import styled from '@emotion/styled';
 
 import starImage from 'sentry-images/spot/banner-star.svg';
 
-import {Button, ButtonBar} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {TextArea} from '@sentry/scraps/textarea';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
 import {AutofixStoppingPoint} from 'sentry/components/events/autofix/types';
-import {IconArrow, IconChevron, IconSeer} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconSeer} from 'sentry/icons/iconSeer';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {useLocalStorageState} from 'sentry/utils/useLocalStorageState';

@@ -1,7 +1,8 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {TabList, Tabs} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {openModal, type ModalRenderProps} from 'sentry/actionCreators/modal';
 import {SentryAppExternalIssueForm} from 'sentry/components/group/sentryAppExternalIssueForm';

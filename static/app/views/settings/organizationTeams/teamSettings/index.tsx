@@ -1,14 +1,11 @@
 import {z} from 'zod';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {
-  defaultFormOptions,
-  FieldGroup,
-  FormSearch,
-  useScrapsForm,
-} from '@sentry/scraps/form';
-import {Flex} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {removeTeam, updateTeamSuccess} from 'sentry/actionCreators/teams';
@@ -18,7 +15,7 @@ import {FieldGroup as LegacyFieldGroup} from 'sentry/components/forms/fieldGroup
 import {Panel} from 'sentry/components/panels/panel';
 import {PanelHeader} from 'sentry/components/panels/panelHeader';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
-import {IconDelete} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t, tct} from 'sentry/locale';
 import type {Team} from 'sentry/types/organization';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

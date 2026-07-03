@@ -2,15 +2,18 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 import {PlatformIcon} from 'platformicons';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {Placeholder} from 'sentry/components/placeholder';
 import {Version} from 'sentry/components/version';
-import {IconClock, IconFile, IconJson, IconMobile} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconFile} from 'sentry/icons/iconFile';
+import {IconJson} from 'sentry/icons/iconJson';
+import {IconMobile} from 'sentry/icons/iconMobile';
 import {t} from 'sentry/locale';
 import {getFormat, getFormattedDate, getUtcToSystem} from 'sentry/utils/dates';
 import type {UseApiQueryResult} from 'sentry/utils/queryClient';

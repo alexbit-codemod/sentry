@@ -1,6 +1,6 @@
 import {useRef, type ReactNode} from 'react';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 
 import {type UseFeedbackOptions} from 'sentry/components/feedbackButton/useFeedbackSDKIntegration';
 import {IconMegaphone} from 'sentry/icons/iconMegaphone';

@@ -1,9 +1,11 @@
 import moment from 'moment-timezone';
 
-import {Tag, type TagProps} from '@sentry/scraps/badge';
+import {Tag, type TagProps} from '@sentry/scraps/badge/tag';
 
 import {getOnboardingTasks} from 'sentry/components/onboardingWizard/taskConfig';
-import {IconCheckmark, IconClock, IconNot} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconNot} from 'sentry/icons/iconNot';
 
 import ResultGrid from 'admin/components/resultGrid';
 

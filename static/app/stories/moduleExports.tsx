@@ -1,6 +1,6 @@
-import {CodeBlock} from '@sentry/scraps/code';
-import {Stack} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 

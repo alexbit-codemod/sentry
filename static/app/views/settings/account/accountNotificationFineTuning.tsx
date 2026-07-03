@@ -2,8 +2,9 @@ import {Fragment} from 'react';
 import {parseAsString, useQueryState} from 'nuqs';
 import {z} from 'zod';
 
-import {AutoSaveForm} from '@sentry/scraps/form';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
 import {EmptyStateWarning} from 'sentry/components/emptyStateWarning';

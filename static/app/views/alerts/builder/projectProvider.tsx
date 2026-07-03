@@ -1,7 +1,7 @@
 import {useEffect, useState} from 'react';
 import {Outlet, useOutletContext} from 'react-router-dom';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {fetchOrgMembers} from 'sentry/actionCreators/members';
 import {navigateTo} from 'sentry/actionCreators/navigation';

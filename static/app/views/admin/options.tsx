@@ -1,6 +1,6 @@
 import keyBy from 'lodash/keyBy';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {BooleanField} from 'sentry/components/forms/fields/booleanField';
 import {EmailField} from 'sentry/components/forms/fields/emailField';

@@ -9,8 +9,8 @@ import {
 } from 'react';
 import {Observer} from 'mobx-react-lite';
 
-import type {AlertProps} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
+import type {AlertProps} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
 
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';
 import type {FieldGroupProps} from 'sentry/components/forms/fieldGroup/types';

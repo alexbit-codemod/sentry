@@ -1,7 +1,8 @@
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {InputGroup, type InputProps} from '@sentry/scraps/input';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
 
 export function PercentInput({ref, ...props}: InputProps) {
   return (

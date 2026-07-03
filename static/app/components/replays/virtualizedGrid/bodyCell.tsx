@@ -1,7 +1,7 @@
 import {css, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Container, type ContainerProps} from '@sentry/scraps/layout';
+import {Container, type ContainerProps} from '@sentry/scraps/layout/container';
 
 const cellBackground = (p: CellProps & {theme: Theme}) => {
   if (p.isSelected) {

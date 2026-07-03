@@ -1,6 +1,7 @@
 import {Observer} from 'mobx-react-lite';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {FormContext} from 'sentry/components/forms/formContext';
 import {EditLayout} from 'sentry/components/workflowEngine/layout/edit';

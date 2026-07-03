@@ -1,5 +1,5 @@
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Flex} from '@sentry/scraps/layout';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {FieldDescription} from 'sentry/components/forms/fieldGroup/fieldDescription';
 import {FieldHelp} from 'sentry/components/forms/fieldGroup/fieldHelp';

@@ -1,10 +1,11 @@
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconClock, IconLightning} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconLightning} from 'sentry/icons/iconLightning';
 import {t, tn} from 'sentry/locale';
 import {getDaysSinceDate} from 'sentry/utils/getDaysSinceDate';
 

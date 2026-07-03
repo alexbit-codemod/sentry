@@ -1,7 +1,7 @@
 import {ClassNames, css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Input} from '@sentry/scraps/input';
+import {Input} from '@sentry/scraps/input/input';
 
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
 import {HelpSearch} from 'sentry/components/helpSearch';

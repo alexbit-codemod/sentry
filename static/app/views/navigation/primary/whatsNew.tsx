@@ -1,13 +1,14 @@
 import {Fragment, useEffect, useMemo} from 'react';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Image} from '@sentry/scraps/image';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Image} from '@sentry/scraps/image/image';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconBroadcast} from 'sentry/icons';
+import {IconBroadcast} from 'sentry/icons/iconBroadcast';
 import {t} from 'sentry/locale';
 import type {Broadcast} from 'sentry/types/system';
 import {trackAnalytics} from 'sentry/utils/analytics';

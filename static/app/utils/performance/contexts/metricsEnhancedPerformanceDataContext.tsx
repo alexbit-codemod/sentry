@@ -1,7 +1,7 @@
 import type {ReactNode} from 'react';
 import {useCallback, useState} from 'react';
 
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 
 import {useOrganization} from 'sentry/utils/useOrganization';
 import type {Widget} from 'sentry/views/dashboards/types';

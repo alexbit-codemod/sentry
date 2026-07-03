@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 
 import {t, tn} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';

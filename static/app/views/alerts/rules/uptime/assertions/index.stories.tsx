@@ -1,7 +1,7 @@
 import {Fragment, useState} from 'react';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {Stack} from '@sentry/scraps/layout';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import * as Storybook from 'sentry/stories';
 import {

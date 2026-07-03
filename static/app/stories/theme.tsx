@@ -1,8 +1,8 @@
 import {useCallback} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconMoon} from 'sentry/icons';
+import {IconMoon} from 'sentry/icons/iconMoon';
 import {t} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import {useLegacyStore} from 'sentry/stores/useLegacyStore';

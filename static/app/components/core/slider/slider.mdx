@@ -2,7 +2,7 @@
 title: Slider
 description: A range slider component for selecting numeric values by dragging a handle along a track.
 category: forms
-source: '@sentry/scraps/slider'
+source: '@sentry/scraps/slider/slider'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/slider/index.tsx
@@ -15,11 +15,11 @@ resources:
 import {Fragment, useState} from 'react';
 
 import {Stack} from '@sentry/scraps/layout';
-import {Slider} from '@sentry/scraps/slider';
+import {Slider} from '@sentry/scraps/slider/slider';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/slider');
+export const documentation = import('!!type-loader!@sentry/scraps/slider/slider');
 
 `<Slider>` is a range slider component that allows users to select a numeric value by dragging a handle along a track. It provides visual and interactive feedback, making it ideal for adjusting continuous values.
 

@@ -2,17 +2,19 @@ import {Fragment, useCallback, useEffect} from 'react';
 import styled from '@emotion/styled';
 import merge from 'lodash/merge';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Input, NumberInput} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Input} from '@sentry/scraps/input/input';
+import {NumberInput} from '@sentry/scraps/input/numberInput';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {TicketRuleModal} from 'sentry/components/externalIssues/ticketRuleModal';
 import {releaseHealth} from 'sentry/data/platformCategories';
-import {IconDelete, IconSettings} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t, tct} from 'sentry/locale';
 import type {
   IssueAlertConfiguration,

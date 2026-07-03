@@ -1,8 +1,8 @@
 import {useCallback, useMemo} from 'react';
 import {AnimatePresence} from 'framer-motion';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {CodingAgentIntegration} from 'sentry/components/events/autofix/useAutofix';
 import {
@@ -21,7 +21,8 @@ import {
 import {ExplorerStatusCard} from 'sentry/components/events/autofix/v2/autofixStatusCard';
 import {ExplorerNextSteps} from 'sentry/components/events/autofix/v2/nextSteps';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconRefresh, IconSeer} from 'sentry/icons';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconSeer} from 'sentry/icons/iconSeer';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

@@ -1,9 +1,11 @@
 import {z} from 'zod';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import {AutoSaveForm, FieldGroup, FormSearch} from '@sentry/scraps/form';
-import {Text} from '@sentry/scraps/text';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {Text} from '@sentry/scraps/text/text';
 
 import {addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {hasEveryAccess} from 'sentry/components/acl/access';

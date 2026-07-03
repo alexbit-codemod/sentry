@@ -1,6 +1,6 @@
 import React from 'react';
 
-import {IconSentry} from 'sentry/icons';
+import {IconSentry} from 'sentry/icons/iconSentry';
 import {ellipsize} from 'sentry/utils/string/ellipsize';
 import {TraceIcons} from 'sentry/views/performance/newTraceDetails/traceIcons';
 import type {UptimeCheckNode} from 'sentry/views/performance/newTraceDetails/traceModels/traceTreeNode/uptimeCheckNode';

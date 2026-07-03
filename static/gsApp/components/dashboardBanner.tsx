@@ -2,7 +2,7 @@ import styled from '@emotion/styled';
 import DashLeft from 'getsentry-images/dashboards-banner-left.svg';
 import DashRight from 'getsentry-images/dashboards-banner-right.svg';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {Banner} from 'sentry/components/banner';
 import {t} from 'sentry/locale';

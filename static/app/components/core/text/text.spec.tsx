@@ -7,7 +7,7 @@ import {
   Text,
   type TextProps,
   type TextPropsWithRenderFunction,
-} from '@sentry/scraps/text';
+} from '@sentry/scraps/text/text';
 
 describe('Text', () => {
   it('Defaults to span', () => {

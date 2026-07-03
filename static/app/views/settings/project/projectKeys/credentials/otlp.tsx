@@ -1,8 +1,8 @@
 import {Fragment, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {CodeBlock} from '@sentry/scraps/code';
-import {ExternalLink} from '@sentry/scraps/link';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';
 import {TextCopyInput} from 'sentry/components/textCopyInput';

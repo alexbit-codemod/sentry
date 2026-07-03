@@ -1,4 +1,4 @@
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {components} from 'sentry/components/forms/controls/reactSelectWrapper';
 import {IdBadge} from 'sentry/components/idBadge';

@@ -2,17 +2,17 @@ import {useCallback} from 'react';
 import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {LinkButton} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {openInviteMembersModal} from 'sentry/actionCreators/modal';
 import {CommitLink} from 'sentry/components/commitLink';
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import {TextOverflow} from 'sentry/components/textOverflow';
 import {TimeSince} from 'sentry/components/timeSince';
-import {IconQuestion} from 'sentry/icons';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
 import {t, tct} from 'sentry/locale';
 import type {Commit} from 'sentry/types/integrations';
 import {useUser} from 'sentry/utils/useUser';

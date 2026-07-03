@@ -5,7 +5,7 @@ import {Search} from 'sentry/components/search';
 import {SearchResult} from 'sentry/components/search/searchResult';
 import {SearchResultWrapper} from 'sentry/components/search/searchResultWrapper';
 import {HelpSource} from 'sentry/components/search/sources/helpSource';
-import {IconWindow} from 'sentry/icons';
+import {IconWindow} from 'sentry/icons/iconWindow';
 import {t, tn} from 'sentry/locale';
 
 type ItemRenderer = React.ComponentProps<typeof Search>['renderItem'];

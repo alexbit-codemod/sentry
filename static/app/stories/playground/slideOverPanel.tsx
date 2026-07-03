@@ -1,10 +1,11 @@
 import {Fragment, useCallback, useState, type ComponentProps} from 'react';
 import {AnimatePresence} from 'framer-motion';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {SlideOverPanel} from '@sentry/scraps/slideOverPanel';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {SlideOverPanel} from '@sentry/scraps/slideOverPanel/slideOverPanel';
 
 import {Placeholder} from 'sentry/components/placeholder';
 

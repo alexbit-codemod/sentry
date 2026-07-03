@@ -3,7 +3,7 @@ import styled from '@emotion/styled';
 import groupBy from 'lodash/groupBy';
 import partition from 'lodash/partition';
 
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 import {t, tct} from 'sentry/locale';
 import type {Hooks} from 'sentry/types/hooks';
 import type {IntegrationProvider} from 'sentry/types/integrations';

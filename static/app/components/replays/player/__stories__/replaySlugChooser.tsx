@@ -1,9 +1,9 @@
 import {Fragment, useState, type ReactNode} from 'react';
 import {ClassNames} from '@emotion/react';
 
-import {InputGroup} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Hovercard} from 'sentry/components/hovercard';
 import {ReplayList} from 'sentry/components/replays/list/__stories__/replayList';

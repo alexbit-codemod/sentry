@@ -1,7 +1,7 @@
 import {lazy, useEffect, useMemo, useRef} from 'react';
 import {useQuery} from '@tanstack/react-query';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {isStacktraceNewestFirst} from 'sentry/components/events/interfaces/utils';
 import {LazyLoad} from 'sentry/components/lazyLoad';

@@ -1,13 +1,17 @@
-import {Button, LinkButton, type ButtonProps} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
 
 import {deleteMonitor, updateMonitor} from 'sentry/actionCreators/monitors';
 import {hasEveryAccess} from 'sentry/components/acl/access';
 import {Confirm} from 'sentry/components/confirm';
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
-import {IconDelete, IconEdit, IconSubscribed, IconUnsubscribed} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconEdit} from 'sentry/icons/iconEdit';
+import {IconSubscribed} from 'sentry/icons/iconSubscribed';
+import {IconUnsubscribed} from 'sentry/icons/iconUnsubscribed';
 import {t, tct} from 'sentry/locale';
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';
 import {useApi} from 'sentry/utils/useApi';

@@ -1,4 +1,5 @@
-import {Button, LinkButton} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {t} from 'sentry/locale';

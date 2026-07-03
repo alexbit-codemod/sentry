@@ -1,6 +1,6 @@
 import {render, screen} from 'sentry-test/reactTestingLibrary';
 
-import {StatusIndicator} from '@sentry/scraps/statusIndicator';
+import {StatusIndicator} from '@sentry/scraps/statusIndicator/statusIndicator';
 
 describe('StatusIndicator', () => {
   it('is hidden from the accessibility tree when no aria-label is provided', () => {

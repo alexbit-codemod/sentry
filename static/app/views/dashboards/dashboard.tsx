@@ -10,14 +10,14 @@ import * as Sentry from '@sentry/react';
 import cloneDeep from 'lodash/cloneDeep';
 import debounce from 'lodash/debounce';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {validateWidget} from 'sentry/actionCreators/dashboards';
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {fetchOrgMembers} from 'sentry/actionCreators/members';
 import {loadOrganizationTags} from 'sentry/actionCreators/tags';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
-import {IconResize} from 'sentry/icons';
+import {IconResize} from 'sentry/icons/iconResize';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {trackAnalytics} from 'sentry/utils/analytics';

@@ -1,4 +1,4 @@
-import {TextArea} from '@sentry/scraps/textarea';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';

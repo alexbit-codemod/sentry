@@ -1,7 +1,7 @@
 import {expectTypeOf} from 'expect-type';
 import {z} from 'zod';
 
-import {AutoSaveForm} from '@sentry/scraps/form';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
 
 const testSchema = z.object({
   testField: z.string(),

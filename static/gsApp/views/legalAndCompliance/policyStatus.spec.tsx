@@ -1,7 +1,7 @@
 import {PoliciesFixture} from 'getsentry-test/fixtures/policies';
 import {render, screen, userEvent} from 'sentry-test/reactTestingLibrary';
 
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 
 import {PolicyStatus, StatusIconWithTooltip} from './policyStatus';
 

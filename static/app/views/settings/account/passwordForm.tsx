@@ -1,9 +1,10 @@
 import {useMutation} from '@tanstack/react-query';
 import {z} from 'zod';
 
-import {Alert} from '@sentry/scraps/alert';
-import {defaultFormOptions, FormSearch, useScrapsForm} from '@sentry/scraps/form';
-import {Flex} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import {t} from 'sentry/locale';

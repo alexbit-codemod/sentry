@@ -3,13 +3,18 @@ import {isAppleDevice} from '@react-aria/utils';
 import sortBy from 'lodash/sortBy';
 import xor from 'lodash/xor';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import type {MultipleSelectProps, SelectOption} from '@sentry/scraps/compactSelect';
-import {InfoTip} from '@sentry/scraps/info';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {Separator} from '@sentry/scraps/separator';
-import {Text} from '@sentry/scraps/text';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import type {
+  MultipleSelectProps,
+  SelectOption,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {InfoTip} from '@sentry/scraps/info/infoTip';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Separator} from '@sentry/scraps/separator/separator';
+import {Text} from '@sentry/scraps/text/text';
 
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import {updateProjects} from 'sentry/components/pageFilters/actions';
@@ -18,13 +23,11 @@ import {ProjectPageFilterTrigger} from 'sentry/components/pageFilters/project/pr
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {useStagedCompactSelect} from 'sentry/components/pageFilters/useStagedCompactSelect';
 import {BookmarkStar} from 'sentry/components/projects/bookmarkStar';
-import {
-  IconAdd,
-  IconAllProjects,
-  IconMyProjects,
-  IconOpen,
-  IconSettings,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconAllProjects} from 'sentry/icons/iconAllProjects';
+import {IconMyProjects} from 'sentry/icons/iconMyProjects';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t, tct} from 'sentry/locale';
 import type {Project} from 'sentry/types/project';
 import {trackAnalytics} from 'sentry/utils/analytics';

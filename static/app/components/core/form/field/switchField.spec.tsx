@@ -9,7 +9,8 @@ import {
   waitFor,
 } from 'sentry-test/reactTestingLibrary';
 
-import {AutoSaveForm, defaultFormOptions, useScrapsForm} from '@sentry/scraps/form';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {defaultFormOptions, useScrapsForm} from '@sentry/scraps/form/scrapsForm';
 
 interface TestFormProps {
   label: string;

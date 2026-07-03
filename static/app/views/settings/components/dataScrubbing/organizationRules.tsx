@@ -2,11 +2,11 @@ import {useCallback, useReducer, useState} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {PanelAlert} from 'sentry/components/panels/panelAlert';
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {useQuery} from 'sentry/utils/queryClient';

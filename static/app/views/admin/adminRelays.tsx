@@ -1,11 +1,11 @@
 import {useCallback, useState} from 'react';
 import moment from 'moment-timezone';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {Confirm} from 'sentry/components/confirm';
 import {ResultGrid} from 'sentry/components/resultGrid';
-import {IconDelete} from 'sentry/icons';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t} from 'sentry/locale';
 import {useApi} from 'sentry/utils/useApi';
 

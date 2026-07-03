@@ -5,10 +5,12 @@ import type {Theme} from '@emotion/react';
 import {css, useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {TabList, TabPanels, Tabs} from '@sentry/scraps/tabs';
+import {Button} from '@sentry/scraps/button/button';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
-import {IconMarkdown} from 'sentry/icons';
+import {IconMarkdown} from 'sentry/icons/iconMarkdown';
 import {t} from 'sentry/locale';
 import {textStyles} from 'sentry/styles/text';
 import type {NoteType} from 'sentry/types/alerts';

@@ -3,10 +3,11 @@ import {css, useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {DistributedOmit} from 'type-fest';
 
-import {Button, type ButtonProps} from '@sentry/scraps/button';
-import type {InputProps} from '@sentry/scraps/input';
-import {InputGroup} from '@sentry/scraps/input';
-import {Grid, Stack} from '@sentry/scraps/layout';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {addErrorMessage, addSuccessMessage} from 'sentry/actionCreators/indicator';
 import type {ModalRenderProps} from 'sentry/actionCreators/modal';
@@ -22,7 +23,10 @@ import {
   getHighlightContextData,
   getHighlightTagData,
 } from 'sentry/components/events/highlights/util';
-import {IconAdd, IconInfo, IconSearch, IconSubtract} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconInfo} from 'sentry/icons/iconInfo';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import {t, tct} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Project} from 'sentry/types/project';

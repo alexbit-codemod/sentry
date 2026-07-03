@@ -2,8 +2,8 @@ import {useState} from 'react';
 import styled from '@emotion/styled';
 import {motion} from 'framer-motion';
 
-import {Input} from '@sentry/scraps/input';
-import {Select} from '@sentry/scraps/select';
+import {Input} from '@sentry/scraps/input/input';
+import {Select} from '@sentry/scraps/select/select';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {t} from 'sentry/locale';

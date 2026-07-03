@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import type {SelectOption} from '@sentry/scraps/compactSelect';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
 
 import {parseFunction, prettifyParsedFunction} from 'sentry/utils/discover/fields';
 import {classifyTagKey, prettifyTagKey} from 'sentry/utils/fields';

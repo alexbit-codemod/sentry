@@ -1,7 +1,7 @@
 import {Fragment} from 'react';
 
-import {Text} from '@sentry/scraps/text';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t} from 'sentry/locale';
 import type {HeaderCheckOpTreeNode} from 'sentry/views/alerts/rules/uptime/assertions/assertionFailure/models/headerCheckOpTreeNode';

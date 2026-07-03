@@ -1,6 +1,6 @@
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import type {Organization} from 'sentry/types/organization';
 
 import UpsellProvider from 'getsentry/components/upsellProvider';

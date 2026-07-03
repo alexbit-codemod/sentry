@@ -1,7 +1,7 @@
 import {Fragment, useCallback, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
 
 import {
   addErrorMessage,

@@ -1,8 +1,11 @@
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import type {SelectOption, SelectOptionOrSection} from '@sentry/scraps/compactSelect';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import type {
+  SelectOption,
+  SelectOptionOrSection,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {SearchBar} from 'sentry/components/searchBar';

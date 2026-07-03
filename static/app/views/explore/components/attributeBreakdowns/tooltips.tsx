@@ -1,9 +1,11 @@
 import {useCallback} from 'react';
 import type {TooltipComponentFormatterCallbackParams} from 'echarts';
 
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {useRenderToString} from '@sentry/scraps/renderToString';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {
   CHART_BASELINE_SERIES_NAME,

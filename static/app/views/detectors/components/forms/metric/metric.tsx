@@ -3,12 +3,14 @@ import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import toNumber from 'lodash/toNumber';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {Flex, Stack} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Heading, Text} from '@sentry/scraps/text';
-import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
+import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip/tooltip';
 
 import type {RadioOption} from 'sentry/components/forms/controls/radioGroup';
 import {NumberField} from 'sentry/components/forms/fields/numberField';

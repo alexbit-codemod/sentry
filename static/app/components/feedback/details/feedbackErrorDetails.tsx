@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import {FluidHeight} from 'sentry/views/replays/detail/layout/fluidHeight';
 

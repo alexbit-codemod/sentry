@@ -1,8 +1,8 @@
-import {Badge} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {useOrganizationSeerSetup} from 'sentry/components/events/autofix/useOrganizationSeerSetup';
 import {useMailboxCounts} from 'sentry/components/feedback/list/useMailboxCounts';

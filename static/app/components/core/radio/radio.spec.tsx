@@ -1,6 +1,6 @@
 import {render, screen, userEvent} from 'sentry-test/reactTestingLibrary';
 
-import {Radio} from '@sentry/scraps/radio';
+import {Radio} from '@sentry/scraps/radio/radio';
 
 describe('radio', () => {
   it('disabled', () => {

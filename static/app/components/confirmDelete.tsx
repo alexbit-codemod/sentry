@@ -1,8 +1,8 @@
 import {Fragment, useId} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {InlineCode} from '@sentry/scraps/code';
-import {Input} from '@sentry/scraps/input';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {InlineCode} from '@sentry/scraps/code/inlineCode';
+import {Input} from '@sentry/scraps/input/input';
 
 import {Confirm} from 'sentry/components/confirm';
 import {FieldGroup} from 'sentry/components/forms/fieldGroup';

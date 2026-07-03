@@ -1,4 +1,4 @@
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {ResultGrid} from 'sentry/components/resultGrid';
 import {t} from 'sentry/locale';

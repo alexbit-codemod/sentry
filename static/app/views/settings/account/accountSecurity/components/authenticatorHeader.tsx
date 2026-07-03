@@ -1,4 +1,4 @@
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {CircleIndicator} from 'sentry/components/circleIndicator';
 import {t} from 'sentry/locale';

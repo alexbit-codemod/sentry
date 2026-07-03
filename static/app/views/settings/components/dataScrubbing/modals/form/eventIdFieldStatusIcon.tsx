@@ -1,5 +1,5 @@
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconCheckmark} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
 import {EventIdStatus} from 'sentry/views/settings/components/dataScrubbing/types';
 
 type Props = {

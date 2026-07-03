@@ -1,8 +1,8 @@
 import {Fragment} from 'react';
 import styled from '@emotion/styled';
 
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {Heading} from '@sentry/scraps/text';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {Heading} from '@sentry/scraps/text/heading';
 
 export function DebugNotificationsPreview({
   title,

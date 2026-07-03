@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconPlay} from 'sentry/icons';
+import {IconPlay} from 'sentry/icons/iconPlay';
 import {t, tn} from 'sentry/locale';
 import type {Group} from 'sentry/types/group';
 import {useReplayCountForIssues} from 'sentry/utils/replayCount/useReplayCountForIssues';

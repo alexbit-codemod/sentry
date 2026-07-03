@@ -1,14 +1,15 @@
 import styled from '@emotion/styled';
 
-import {Disclosure} from '@sentry/scraps/disclosure';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Disclosure} from '@sentry/scraps/disclosure/disclosure';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {AiPrivacyTooltip} from 'sentry/components/aiPrivacyTooltip';
 import {useOrganizationSeerSetup} from 'sentry/components/events/autofix/useOrganizationSeerSetup';
 import {FeedbackCategories} from 'sentry/components/feedback/summaryCategories/feedbackCategories';
 import {FeedbackSummary} from 'sentry/components/feedback/summaryCategories/feedbackSummary';
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
-import {IconThumb} from 'sentry/icons';
+import {IconThumb} from 'sentry/icons/iconThumb';
 import {t} from 'sentry/locale';
 import {useSyncedLocalStorageState} from 'sentry/utils/useSyncedLocalStorageState';
 

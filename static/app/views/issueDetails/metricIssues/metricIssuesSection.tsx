@@ -1,4 +1,4 @@
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {t} from 'sentry/locale';
 import type {Group} from 'sentry/types/group';

@@ -2,15 +2,15 @@ import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 import type {LocationDescriptor} from 'history';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Flex} from '@sentry/scraps/layout';
-import type {LinkProps} from '@sentry/scraps/link';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {SectionHeading} from 'sentry/components/charts/styles';
 import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
-import {IconLink} from 'sentry/icons';
+import {IconLink} from 'sentry/icons/iconLink';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import type {Project} from 'sentry/types/project';

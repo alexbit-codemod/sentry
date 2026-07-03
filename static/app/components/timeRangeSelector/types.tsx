@@ -1,4 +1,4 @@
-import {type SelectOption} from '@sentry/scraps/compactSelect';
+import type {SelectOption} from '@sentry/scraps/compactSelect/compactSelect';
 
 export interface TimeRangeItem extends SelectOption<string> {
   /**

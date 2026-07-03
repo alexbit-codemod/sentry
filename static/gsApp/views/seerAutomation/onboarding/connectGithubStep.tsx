@@ -3,7 +3,7 @@ import styled from '@emotion/styled';
 
 import connectGithubImg from 'sentry-images/spot/seer-config-connect-1.svg';
 
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {PanelBody} from 'sentry/components/panels/panelBody';
 import {t} from 'sentry/locale';

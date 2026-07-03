@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
-import {IconSearch} from 'sentry/icons';
+import {IconSearch} from 'sentry/icons/iconSearch';
 
 type Props = {
   children?: React.ReactNode;

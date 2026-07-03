@@ -3,8 +3,8 @@ import styled from '@emotion/styled';
 import type {LineSeriesOption, TooltipComponentFormatterCallbackParams} from 'echarts';
 import moment from 'moment-timezone';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
-import {Container} from '@sentry/scraps/layout';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {Container} from '@sentry/scraps/layout/container';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {LineChart} from 'sentry/components/charts/lineChart';

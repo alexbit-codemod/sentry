@@ -8,19 +8,25 @@ import {useListState, type ListState} from '@react-stately/list';
 import type {Node} from '@react-types/shared';
 import {useVirtualizer} from '@tanstack/react-virtual';
 
-import {Tag} from '@sentry/scraps/badge';
-import {LeadWrap, ListWrap} from '@sentry/scraps/compactSelect';
-import {InputGroup} from '@sentry/scraps/input';
-import {Container, Flex, Stack} from '@sentry/scraps/layout';
-import {MenuListItem, type MenuListItemProps} from '@sentry/scraps/menuListItem';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {LeadWrap, ListWrap} from '@sentry/scraps/compactSelect/styles';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {
+  MenuListItem,
+  type MenuListItemProps,
+} from '@sentry/scraps/menuListItem/menuListItem';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {DateTime} from 'sentry/components/dateTime';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Overlay, PositionWrapper} from 'sentry/components/overlay';
 import {DEFAULT_DEBOUNCE_DURATION} from 'sentry/constants';
-import {IconCheckmark, IconSearch} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconSearch} from 'sentry/icons/iconSearch';
 import {t} from 'sentry/locale';
 import {prettifyTagKey} from 'sentry/utils/fields';
 import {useDebouncedValue} from 'sentry/utils/useDebouncedValue';

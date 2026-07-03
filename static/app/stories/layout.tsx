@@ -1,6 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Flex, Stack, type FlexProps, type StackProps} from '@sentry/scraps/layout';
+import {Flex, type FlexProps} from '@sentry/scraps/layout/flex';
+import {Stack, type StackProps} from '@sentry/scraps/layout/stack';
 
 import {NegativeSpaceContainer} from 'sentry/components/container/negativeSpaceContainer';
 

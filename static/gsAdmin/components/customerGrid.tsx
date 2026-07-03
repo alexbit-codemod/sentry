@@ -1,9 +1,9 @@
 import moment from 'moment-timezone';
 
-import {OrganizationAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {Link} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Link} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {CustomerContact} from 'admin/components/customerContact';
 import {CustomerName} from 'admin/components/customerName';

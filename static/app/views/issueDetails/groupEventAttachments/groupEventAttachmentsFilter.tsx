@@ -1,5 +1,5 @@
-import {Flex} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import {t} from 'sentry/locale';
 import {useLocation} from 'sentry/utils/useLocation';

@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Select} from '@sentry/scraps/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import {StyledForm} from 'sentry/components/deprecatedforms/form';
 import {SelectField} from 'sentry/components/deprecatedforms/selectField';

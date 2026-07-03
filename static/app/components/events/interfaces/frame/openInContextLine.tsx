@@ -1,8 +1,8 @@
 import {keyframes} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {ExternalLink} from '@sentry/scraps/link';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {SentryAppComponentIcon} from 'sentry/components/sentryAppComponentIcon';
 import type {

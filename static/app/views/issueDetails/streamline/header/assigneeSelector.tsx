@@ -1,7 +1,7 @@
 import {useEffect} from 'react';
 import {useTheme} from '@emotion/react';
 
-import {MenuComponents} from '@sentry/scraps/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
 
 import {fetchOrgMembers} from 'sentry/actionCreators/members';
 import {openIssueOwnershipRuleModal} from 'sentry/actionCreators/modal';
@@ -9,7 +9,7 @@ import {
   AssigneeSelector,
   useHandleAssigneeChange,
 } from 'sentry/components/group/assigneeSelector';
-import {IconSettings} from 'sentry/icons';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import {t} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

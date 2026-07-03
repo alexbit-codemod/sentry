@@ -2,8 +2,8 @@ import {useCallback, useEffect, useMemo, useState} from 'react';
 import styled from '@emotion/styled';
 import debounce from 'lodash/debounce';
 
-import {UserAvatar} from '@sentry/scraps/avatar';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {
   addErrorMessage,

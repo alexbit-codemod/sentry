@@ -9,12 +9,13 @@ import debounce from 'lodash/debounce';
 import omit from 'lodash/omit';
 import set from 'lodash/set';
 
-import {Alert, AlertLink} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {Input} from '@sentry/scraps/input';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {AlertLink} from '@sentry/scraps/alert/alertLink';
+import {Button} from '@sentry/scraps/button/button';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {Input} from '@sentry/scraps/input/input';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
 
 import {
   addErrorMessage,
@@ -42,7 +43,8 @@ import {PanelBody} from 'sentry/components/panels/panelBody';
 import {SentryDocumentTitle} from 'sentry/components/sentryDocumentTitle';
 import {TeamSelector} from 'sentry/components/teamSelector';
 import {ALL_ENVIRONMENTS_KEY} from 'sentry/constants';
-import {IconChevron, IconNot} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
+import {IconNot} from 'sentry/icons/iconNot';
 import {t, tct, tn} from 'sentry/locale';
 import type {
   IssueAlertConfiguration,

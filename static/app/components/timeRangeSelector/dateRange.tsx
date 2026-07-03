@@ -5,7 +5,7 @@ import {withTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
 
 import {DateRangePicker} from 'sentry/components/calendar';
 import {MAX_PICKABLE_DAYS} from 'sentry/constants';

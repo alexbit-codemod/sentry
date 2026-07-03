@@ -1,11 +1,14 @@
 import styled from '@emotion/styled';
 import type {ZoomTransform} from 'd3-zoom';
 
-import {Button, ButtonBar} from '@sentry/scraps/button';
-import {Image} from '@sentry/scraps/image';
-import {Container} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
+import {Image} from '@sentry/scraps/image/image';
+import {Container} from '@sentry/scraps/layout/container';
 
-import {IconAdd, IconRefresh, IconSubtract} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 
 interface ZoomControlsProps {
   onReset: () => void;

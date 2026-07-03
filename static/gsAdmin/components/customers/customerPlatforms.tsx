@@ -1,7 +1,7 @@
 import {PlatformIcon} from 'platformicons';
 
-import {Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import ResultGrid from 'admin/components/resultGrid';
 

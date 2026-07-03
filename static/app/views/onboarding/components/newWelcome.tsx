@@ -1,22 +1,24 @@
 import {useEffect} from 'react';
 import {motion, type MotionProps} from 'framer-motion';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex, Grid, Stack} from '@sentry/scraps/layout';
-import {Heading, Text} from '@sentry/scraps/text';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Text} from '@sentry/scraps/text/text';
 
-import {
-  IconBot,
-  IconBusiness,
-  IconGraph,
-  IconProfiling,
-  IconSeer,
-  IconSpan,
-  IconTerminal,
-  IconTimer,
-  IconWarning,
-} from 'sentry/icons';
+import {IconBot} from 'sentry/icons/iconBot';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
+import {IconGraph} from 'sentry/icons/iconGraph';
+import {IconProfiling} from 'sentry/icons/iconProfiling';
+import {IconSeer} from 'sentry/icons/iconSeer';
+import {IconSpan} from 'sentry/icons/iconSpan';
+import {IconTerminal} from 'sentry/icons/iconTerminal';
+import {IconTimer} from 'sentry/icons/iconTimer';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import {testableTransition} from 'sentry/utils/testableTransition';
 import {GenericFooter} from 'sentry/views/onboarding/components/genericFooter';

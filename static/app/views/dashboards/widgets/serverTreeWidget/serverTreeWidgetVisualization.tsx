@@ -1,4 +1,4 @@
-import {Container} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {BaseServerTree} from 'sentry/views/insights/pages/platform/nextjs/serverTree';
 

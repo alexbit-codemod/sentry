@@ -1,6 +1,6 @@
 import {useEffect, useRef, useState} from 'react';
 
-import type {LinkProps} from '@sentry/scraps/link';
+import type {LinkProps} from '@sentry/scraps/link/link';
 
 import {normalizeUrl} from 'sentry/utils/url/normalizeUrl';
 import {useLocation} from 'sentry/utils/useLocation';

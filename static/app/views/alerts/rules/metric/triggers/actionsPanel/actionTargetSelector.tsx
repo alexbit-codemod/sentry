@@ -1,5 +1,5 @@
-import {Input} from '@sentry/scraps/input';
-import {Select} from '@sentry/scraps/select';
+import {Input} from '@sentry/scraps/input/input';
+import {Select} from '@sentry/scraps/select/select';
 
 import SelectMembers from 'sentry/components/selectMembers';
 import {TeamSelector} from 'sentry/components/teamSelector';

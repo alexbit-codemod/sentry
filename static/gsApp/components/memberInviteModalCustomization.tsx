@@ -1,9 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconBusiness, IconCheckmark, IconWarning} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {OrganizationContext} from 'sentry/views/organizationContext';

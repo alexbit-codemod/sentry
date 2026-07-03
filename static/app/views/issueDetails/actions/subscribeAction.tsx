@@ -1,6 +1,6 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
-import {IconSubscribed} from 'sentry/icons';
+import {IconSubscribed} from 'sentry/icons/iconSubscribed';
 import {t} from 'sentry/locale';
 import type {Group} from 'sentry/types/group';
 import {getSubscriptionReason} from 'sentry/views/issueDetails/utils';

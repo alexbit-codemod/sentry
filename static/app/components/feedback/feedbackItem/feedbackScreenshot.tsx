@@ -1,13 +1,13 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {ImageVisualization} from 'sentry/components/events/eventTagsAndScreenshot/screenshot/imageVisualization';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import {Panel} from 'sentry/components/panels/panel';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconImage} from 'sentry/icons';
+import {IconImage} from 'sentry/icons/iconImage';
 import {t} from 'sentry/locale';
 import type {EventAttachment} from 'sentry/types/group';
 import type {Organization} from 'sentry/types/organization';

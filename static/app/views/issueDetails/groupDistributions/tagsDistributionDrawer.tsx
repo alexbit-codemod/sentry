@@ -1,15 +1,15 @@
 import {Fragment, useState} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {
   EventDrawerBody,
   EventNavigator,
   EventStickyControls,
 } from 'sentry/components/events/eventDrawer';
-import {IconSort} from 'sentry/icons';
+import {IconSort} from 'sentry/icons/iconSort';
 import type {Group} from 'sentry/types/group';
 import type {Organization} from 'sentry/types/organization';
 import type {Project} from 'sentry/types/project';

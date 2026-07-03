@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Text} from '@sentry/scraps/text';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Text} from '@sentry/scraps/text/text';
 
 import type {PageFilters} from 'sentry/types/core';
 import {getUtcDateString} from 'sentry/utils/dates';

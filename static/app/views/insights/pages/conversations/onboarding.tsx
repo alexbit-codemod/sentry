@@ -5,10 +5,12 @@ import {PlatformIcon} from 'platformicons';
 
 import replayOnboardingImg from 'sentry-images/spot/replay-inline-onboarding-v2.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex, Grid} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Heading} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {GuidedSteps} from 'sentry/components/guidedSteps/guidedSteps';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';

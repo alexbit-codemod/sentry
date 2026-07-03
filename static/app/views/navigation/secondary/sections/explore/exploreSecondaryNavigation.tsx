@@ -1,6 +1,6 @@
 import {Fragment, useEffect, useMemo, useRef} from 'react';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
 
 import Feature from 'sentry/components/acl/feature';
 import {limitedMetricsSupportPrefixes} from 'sentry/data/platformCategories';

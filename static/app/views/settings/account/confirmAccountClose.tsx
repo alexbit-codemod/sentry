@@ -1,4 +1,4 @@
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {Confirm} from 'sentry/components/confirm';
 import {t} from 'sentry/locale';

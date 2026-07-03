@@ -1,7 +1,7 @@
 import type {ComponentProps, CSSProperties} from 'react';
 
-import {ExternalLink} from '@sentry/scraps/link';
-import type {Tooltip} from '@sentry/scraps/tooltip';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import type {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {HeaderCell} from 'sentry/components/replays/virtualizedGrid/headerCell';
 import {t, tct} from 'sentry/locale';

@@ -1,6 +1,6 @@
 import {useCallback} from 'react';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {t} from 'sentry/locale';
 

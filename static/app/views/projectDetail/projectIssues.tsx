@@ -5,9 +5,10 @@ import pick from 'lodash/pick';
 import {parseAsStringLiteral, useQueryState} from 'nuqs';
 import * as qs from 'query-string';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex, Grid, type GridProps} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import type {Client} from 'sentry/api';
 import {DiscoverButton} from 'sentry/components/discoverButton';

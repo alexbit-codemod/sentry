@@ -1,7 +1,7 @@
 import {useLayoutEffect, useMemo} from 'react';
 
-import {Container} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
+import {Container} from '@sentry/scraps/layout/container';
+import {Link} from '@sentry/scraps/link/link';
 
 import {NotFound} from 'sentry/components/errors/notFound';
 import {BorderlessEventEntries} from 'sentry/components/events/eventEntries';

@@ -1,10 +1,11 @@
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {EmptyMessage} from 'sentry/components/emptyMessage';
 import {Panel} from 'sentry/components/panels/panel';
-import {IconArrow, IconBusiness} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 

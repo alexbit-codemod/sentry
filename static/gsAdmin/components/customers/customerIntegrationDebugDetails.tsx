@@ -2,11 +2,11 @@ import {useState} from 'react';
 import styled from '@emotion/styled';
 import moment from 'moment-timezone';
 
-import {Button} from '@sentry/scraps/button';
-import {Container} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Heading} from '@sentry/scraps/text/heading';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 
 import ResultGrid from 'admin/components/resultGrid';
 

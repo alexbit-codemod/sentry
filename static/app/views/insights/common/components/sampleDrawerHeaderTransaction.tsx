@@ -2,7 +2,7 @@ import {Link} from 'react-router-dom';
 import styled from '@emotion/styled';
 import * as qs from 'query-string';
 
-import {ProjectAvatar} from '@sentry/scraps/avatar';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
 
 import type {Project} from 'sentry/types/project';
 import {useOrganization} from 'sentry/utils/useOrganization';

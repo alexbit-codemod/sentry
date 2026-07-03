@@ -1,8 +1,8 @@
 import moment from 'moment-timezone';
 
-import {Tag, type TagProps} from '@sentry/scraps/badge';
+import {Tag, type TagProps} from '@sentry/scraps/badge/tag';
 
-import {IconBusiness} from 'sentry/icons';
+import {IconBusiness} from 'sentry/icons/iconBusiness';
 import {IconClock} from 'sentry/icons/iconClock';
 import {IconFlag} from 'sentry/icons/iconFlag';
 import {t} from 'sentry/locale';

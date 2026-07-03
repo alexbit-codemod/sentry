@@ -2,7 +2,7 @@ import {useState} from 'react';
 
 import {render, screen, userEvent, within} from 'sentry-test/reactTestingLibrary';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {GuidedSteps} from 'sentry/components/guidedSteps/guidedSteps';
 

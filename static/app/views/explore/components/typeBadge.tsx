@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react';
 
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';

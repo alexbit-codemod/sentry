@@ -1,10 +1,14 @@
 import styled from '@emotion/styled';
 import {z} from 'zod';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {AutoSaveForm, FieldGroup, FormSearch} from '@sentry/scraps/form';
-import {Link} from '@sentry/scraps/link';
-import {TabList, TabPanels, Tabs} from '@sentry/scraps/tabs';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {AutoSaveForm} from '@sentry/scraps/form/autoSaveForm';
+import {FormSearch} from '@sentry/scraps/form/FormSearch';
+import {FieldGroup} from '@sentry/scraps/form/layout/fieldGroup';
+import {Link} from '@sentry/scraps/link/link';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import {hasEveryAccess} from 'sentry/components/acl/access';
 import {HookOrDefault} from 'sentry/components/hookOrDefault';

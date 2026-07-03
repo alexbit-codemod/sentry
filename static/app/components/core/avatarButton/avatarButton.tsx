@@ -2,9 +2,11 @@ import {useTheme, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 import color from 'color';
 
-import type {BaseAvatarProps} from '@sentry/scraps/avatar';
-import {ImageAvatar, LetterAvatar, useAvatar} from '@sentry/scraps/avatar';
-import {Button, type ButtonProps} from '@sentry/scraps/button';
+import type {BaseAvatarProps} from '@sentry/scraps/avatar/avatar';
+import {ImageAvatar} from '@sentry/scraps/avatar/imageAvatar/imageAvatar';
+import {LetterAvatar} from '@sentry/scraps/avatar/letterAvatar/letterAvatar';
+import {useAvatar} from '@sentry/scraps/avatar/useAvatar';
+import {Button, type ButtonProps} from '@sentry/scraps/button/button';
 import {useSizeContext} from '@sentry/scraps/sizeContext';
 
 import {useQuery} from 'sentry/utils/queryClient';

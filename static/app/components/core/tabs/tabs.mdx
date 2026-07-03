@@ -2,7 +2,7 @@
 title: Tabs
 description: A compound component for organizing content into tabbed interfaces with keyboard navigation and accessibility built-in.
 category: navigation
-source: '@sentry/scraps/tabs'
+source: '@sentry/scraps/tabs/tabs'
 resources:
   figma: https://www.figma.com/design/eTJz6aPgudMY9E6mzyZU0B/ChonkUI--App-Components--WIP-?node-id=384-2119&t=DdXZ7WIgTdURJlRv-4
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/tabs/tabs.tsx
@@ -14,11 +14,13 @@ resources:
 
 import {Fragment, useState} from 'react';
 
-import {TabList, TabPanels, Tabs} from '@sentry/scraps/tabs';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {TabPanels} from '@sentry/scraps/tabs/tabPanels';
+import {Tabs} from '@sentry/scraps/tabs/tabs';
 
 import * as Storybook from 'sentry/stories';
 
-export const documentation = import('!!type-loader!@sentry/scraps/tabs');
+export const documentation = import('!!type-loader!@sentry/scraps/tabs/tabs');
 
 `<Tabs>` is a compound component for creating tabbed interfaces. Built on React Aria, it provides full keyboard navigation, accessibility features, and automatic overflow handling out of the box.
 

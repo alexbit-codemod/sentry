@@ -9,10 +9,11 @@ import iconIe from 'sentry-logos/logo-ie.svg';
 import iconOpera from 'sentry-logos/logo-opera.svg';
 import iconSafari from 'sentry-logos/logo-safari.svg';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {ExternalLink, Link} from '@sentry/scraps/link';
-import {Switch} from '@sentry/scraps/switch';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {Access} from 'sentry/components/acl/access';
 import Feature from 'sentry/components/acl/feature';

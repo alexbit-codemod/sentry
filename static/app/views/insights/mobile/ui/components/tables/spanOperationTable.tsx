@@ -1,6 +1,6 @@
 import * as qs from 'query-string';
 
-import {Link} from '@sentry/scraps/link';
+import {Link} from '@sentry/scraps/link/link';
 
 import {getInterval} from 'sentry/components/charts/utils';
 import {Duration} from 'sentry/components/duration';

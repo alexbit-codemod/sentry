@@ -1,4 +1,4 @@
-import {Tag} from '@sentry/scraps/badge';
+import {Tag} from '@sentry/scraps/badge/tag';
 
 import {
   scoreToStatus,

@@ -1,6 +1,6 @@
 import styled from '@emotion/styled';
 
-import {Grid, type GridProps} from '@sentry/scraps/layout';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
 
 export interface ButtonBarProps extends Omit<GridProps, 'gap'> {
   children: NonNullable<React.ReactNode>;

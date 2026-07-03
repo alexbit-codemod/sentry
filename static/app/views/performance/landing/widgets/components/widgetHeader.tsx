@@ -1,7 +1,8 @@
 import styled from '@emotion/styled';
 
-import {FeatureBadge} from '@sentry/scraps/badge';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {FeatureBadge} from '@sentry/scraps/badge/featureBadge';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {HeaderTitleLegend} from 'sentry/components/charts/styles';
 import {QuestionTooltip} from 'sentry/components/questionTooltip';

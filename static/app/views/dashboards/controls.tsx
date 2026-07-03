@@ -1,18 +1,23 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {updateDashboardFavorite} from 'sentry/actionCreators/dashboards';
 import Feature from 'sentry/components/acl/feature';
 import {FeatureDisabled} from 'sentry/components/acl/featureDisabled';
 import {Confirm, openConfirmModal} from 'sentry/components/confirm';
-import {DropdownMenu, type MenuItemProps} from 'sentry/components/dropdownMenu';
+import {DropdownMenu} from 'sentry/components/dropdownMenu';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
 import {Hovercard} from 'sentry/components/hovercard';
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
-import {IconAdd, IconCopy, IconDownload, IconEdit, IconStar} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconDownload} from 'sentry/icons/iconDownload';
+import {IconEdit} from 'sentry/icons/iconEdit';
+import {IconStar} from 'sentry/icons/iconStar';
 import {t, tct} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 import {defined} from 'sentry/utils';

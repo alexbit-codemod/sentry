@@ -9,15 +9,16 @@ import {
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import type {InputProps} from '@sentry/scraps/input';
+import type {InputProps} from '@sentry/scraps/input/input';
 
-import type {FormSize, StrictCSSObject, Theme} from 'sentry/utils/theme';
+import type {FormSize} from 'sentry/utils/theme';
+import type {StrictCSSObject, SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 // There is a cycle here if we import textarea from scraps.
 // eslint-disable-next-line no-relative-import-paths/no-relative-import-paths
-import type {TextAreaProps} from '../textarea';
+import type {TextAreaProps} from '../textarea/textarea';
 // eslint-disable-next-line  no-relative-import-paths/no-relative-import-paths
-import {TextArea as CoreTextArea} from '../textarea';
+import {TextArea as CoreTextArea} from '../textarea/textarea';
 
 import {Input as CoreInput} from './input';
 

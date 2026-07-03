@@ -2,8 +2,8 @@ import type {ReactNode} from 'react';
 import type {ListState} from '@react-stately/list';
 import type {Node} from '@react-types/shared';
 
-import {Grid} from '@sentry/scraps/layout';
-import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Tooltip, type TooltipProps} from '@sentry/scraps/tooltip/tooltip';
 
 import type {ParseResultToken} from 'sentry/components/searchSyntax/parser';
 import {t} from 'sentry/locale';

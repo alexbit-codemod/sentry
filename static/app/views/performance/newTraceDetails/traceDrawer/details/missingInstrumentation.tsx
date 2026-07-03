@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {t, tct} from 'sentry/locale';
 import {useProjects} from 'sentry/utils/useProjects';

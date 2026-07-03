@@ -1,14 +1,16 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Link} from '@sentry/scraps/link/link';
 
 import {SecretField} from 'sentry/components/forms/fields/secretField';
 import {TextField} from 'sentry/components/forms/fields/textField';
 import {Form} from 'sentry/components/forms/form';
-import {IconGithub, IconGoogle, IconVsts} from 'sentry/icons';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconGoogle} from 'sentry/icons/iconGoogle';
+import {IconVsts} from 'sentry/icons/iconVsts';
 import {t} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';
 import type {AuthConfig} from 'sentry/types/auth';

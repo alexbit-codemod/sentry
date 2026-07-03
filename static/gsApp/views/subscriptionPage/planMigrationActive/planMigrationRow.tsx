@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
 import {DATA_CATEGORY_INFO} from 'sentry/constants';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {tct} from 'sentry/locale';
 import type {DataCategory} from 'sentry/types/core';
 import {DataCategoryExact} from 'sentry/types/core';

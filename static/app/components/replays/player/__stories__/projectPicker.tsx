@@ -1,6 +1,6 @@
 import {useMemo} from 'react';
 
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {useProjects} from 'sentry/utils/useProjects';

@@ -7,7 +7,7 @@ import {
   Container,
   type ContainerProps,
   type ContainerPropsWithRenderFunction,
-} from '@sentry/scraps/layout';
+} from '@sentry/scraps/layout/container';
 
 describe('Container', () => {
   it('renders children', () => {

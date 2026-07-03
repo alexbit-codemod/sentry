@@ -1,9 +1,12 @@
 import {Fragment} from 'react';
 
-import {Button, ButtonBar} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
+import {Button} from '@sentry/scraps/button/button';
+import {ButtonBar} from '@sentry/scraps/button/buttonBar';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
 
-import {IconAdd, IconCopy, IconSubtract} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconCopy} from 'sentry/icons/iconCopy';
+import {IconSubtract} from 'sentry/icons/iconSubtract';
 import * as Storybook from 'sentry/stories';
 import {SectionKey} from 'sentry/views/issueDetails/streamline/context';
 import {FoldSection} from 'sentry/views/issueDetails/streamline/foldSection';

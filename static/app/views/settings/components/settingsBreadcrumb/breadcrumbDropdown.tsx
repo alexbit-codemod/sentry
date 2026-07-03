@@ -3,15 +3,15 @@ import {useHover} from '@react-aria/interactions';
 import {mergeProps} from '@react-aria/utils';
 import {type OverlayTriggerState} from '@react-stately/overlays';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {
   CompactSelect,
-  ControlContext,
   type SingleSelectProps,
-} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {ControlContext} from '@sentry/scraps/compactSelect/control';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger, type TriggerProps} from '@sentry/scraps/overlayTrigger';
-import {Text} from '@sentry/scraps/text';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Divider} from './divider';
 import type {RouteWithName} from './types';

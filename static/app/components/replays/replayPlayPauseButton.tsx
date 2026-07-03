@@ -1,9 +1,11 @@
-import type {ButtonProps} from '@sentry/scraps/button';
-import {Button} from '@sentry/scraps/button';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {ReplayPlayPauseButton as NewReplayPlayPauseButton} from 'sentry/components/replays/player/replayPlayPauseButton';
 import {useReplayContext} from 'sentry/components/replays/replayContext';
-import {IconPause, IconPlay, IconRefresh} from 'sentry/icons';
+import {IconPause} from 'sentry/icons/iconPause';
+import {IconPlay} from 'sentry/icons/iconPlay';
+import {IconRefresh} from 'sentry/icons/iconRefresh';
 import {t} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';
 

@@ -2,7 +2,7 @@
 title: Prose
 description: Prose provides consistent spacing and typography for rich text content including headings, paragraphs, lists, and other prose elements.
 category: typography
-source: '@sentry/scraps/text'
+source: '@sentry/scraps/text/text'
 status: in-progress
 resources:
   js: https://github.com/getsentry/sentry/blob/master/static/app/components/core/text/prose.tsx
@@ -12,7 +12,9 @@ resources:
     WCAG 2.4.6: https://www.w3.org/TR/WCAG22/#headings-and-labels
 ---
 
-import {Heading, Prose, Text} from '@sentry/scraps/text';
+import {Heading} from '@sentry/scraps/text/heading';
+import {Prose} from '@sentry/scraps/text/prose';
+import {Text} from '@sentry/scraps/text/text';
 
 import * as Storybook from 'sentry/stories';
 

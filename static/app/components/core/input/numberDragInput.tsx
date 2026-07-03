@@ -1,11 +1,12 @@
 import {useCallback, useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {InputGroup, type InputProps} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {InputGroup} from '@sentry/scraps/input/inputGroup';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {tct} from 'sentry/locale';
 import {clamp} from 'sentry/utils/profiling/colors/utils';
 

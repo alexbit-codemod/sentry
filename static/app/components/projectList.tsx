@@ -2,8 +2,8 @@ import type {ReactNode} from 'react';
 import {css, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Stack} from '@sentry/scraps/layout';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Stack} from '@sentry/scraps/layout/stack';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import ProjectBadge from 'sentry/components/idBadge/projectBadge';
 import type {Project} from 'sentry/types/project';

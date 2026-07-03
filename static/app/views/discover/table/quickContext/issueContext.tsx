@@ -1,12 +1,15 @@
 import {useEffect} from 'react';
 import styled from '@emotion/styled';
 
-import {ActorAvatar} from '@sentry/scraps/avatar';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {ActorAvatar} from '@sentry/scraps/avatar/actorAvatar';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Count} from 'sentry/components/count';
 import {IconWrapper} from 'sentry/components/sidebarSection';
-import {IconCheckmark, IconMute, IconNot, IconUser} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconMute} from 'sentry/icons/iconMute';
+import {IconNot} from 'sentry/icons/iconNot';
+import {IconUser} from 'sentry/icons/iconUser';
 import {t} from 'sentry/locale';
 import {MemberListStore} from 'sentry/stores/memberListStore';
 import {TeamStore} from 'sentry/stores/teamStore';

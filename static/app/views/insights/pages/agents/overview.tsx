@@ -1,6 +1,7 @@
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {Flex, Stack} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import Feature from 'sentry/components/acl/feature';
 import {useDismissable} from 'sentry/components/banner';
@@ -11,7 +12,7 @@ import {DatePageFilter} from 'sentry/components/pageFilters/date/datePageFilter'
 import {PageFilterBar} from 'sentry/components/pageFilters/pageFilterBar';
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {SearchQueryBuilderProvider} from 'sentry/components/searchQueryBuilder/context';
-import {IconClose} from 'sentry/icons';
+import {IconClose} from 'sentry/icons/iconClose';
 import {DataCategory} from 'sentry/types/core';
 import {useDatePageFilterProps} from 'sentry/utils/useDatePageFilterProps';
 import {useIsSentryEmployee} from 'sentry/utils/useIsSentryEmployee';

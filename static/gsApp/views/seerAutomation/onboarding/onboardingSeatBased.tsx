@@ -1,7 +1,7 @@
 import {useCallback, useEffect, useRef} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Stack} from '@sentry/scraps/layout';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {FeedbackButton} from 'sentry/components/feedbackButton/feedbackButton';
 import {GuidedSteps} from 'sentry/components/guidedSteps/guidedSteps';

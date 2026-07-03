@@ -1,5 +1,5 @@
-import {AlertBadge} from '@sentry/scraps/badge';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {AlertBadge} from '@sentry/scraps/badge/alertBadge';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {t, tct} from 'sentry/locale';
 import {getAggregateEnvStatus} from 'sentry/views/alerts/rules/crons/utils';

@@ -1,9 +1,11 @@
 import {Fragment} from 'react';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {IconList, IconSubscribed, IconTimer} from 'sentry/icons';
+import {IconList} from 'sentry/icons/iconList';
+import {IconSubscribed} from 'sentry/icons/iconSubscribed';
+import {IconTimer} from 'sentry/icons/iconTimer';
 import {t} from 'sentry/locale';
 import type {Organization} from 'sentry/types/organization';
 

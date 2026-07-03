@@ -1,13 +1,16 @@
 import {useCallback} from 'react';
 import styled from '@emotion/styled';
 
-import {Button, LinkButton} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
-import {Link} from '@sentry/scraps/link';
-import {Heading} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Link} from '@sentry/scraps/link/link';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {DebugNotificationsSearch} from 'sentry/debug/notifications/components/debugNotificationsSearch';
-import {IconGithub, IconLink, IconMoon} from 'sentry/icons';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconLink} from 'sentry/icons/iconLink';
+import {IconMoon} from 'sentry/icons/iconMoon';
 import {ConfigStore} from 'sentry/stores/configStore';
 import {useLegacyStore} from 'sentry/stores/useLegacyStore';
 import {useLocation} from 'sentry/utils/useLocation';

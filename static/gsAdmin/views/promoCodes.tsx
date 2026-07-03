@@ -1,8 +1,8 @@
 import moment from 'moment-timezone';
 
-import {Tag} from '@sentry/scraps/badge';
-import {Button} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Button} from '@sentry/scraps/button/button';
+import {Link} from '@sentry/scraps/link/link';
 
 import {openModal} from 'sentry/actionCreators/modal';
 

@@ -3,15 +3,19 @@ import * as React from 'react';
 import styled from '@emotion/styled';
 import {mergeProps} from '@react-aria/utils';
 
-import {Button} from '@sentry/scraps/button';
-import type {SelectOption, SingleSelectProps} from '@sentry/scraps/compactSelect';
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import type {
+  SelectOption,
+  SingleSelectProps,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {OverlayTrigger, type TriggerProps} from '@sentry/scraps/overlayTrigger';
 
 import {HookOrDefault} from 'sentry/components/hookOrDefault';
 import {DEFAULT_RELATIVE_PERIODS, DEFAULT_STATS_PERIOD} from 'sentry/constants';
-import {IconArrow} from 'sentry/icons';
+import {IconArrow} from 'sentry/icons/iconArrow';
 import {t} from 'sentry/locale';
 import type {DateString} from 'sentry/types/core';
 import {trackAnalytics} from 'sentry/utils/analytics';

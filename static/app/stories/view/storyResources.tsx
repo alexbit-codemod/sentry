@@ -1,9 +1,9 @@
 import {useTheme} from '@emotion/react';
 
-import {Badge} from '@sentry/scraps/badge';
-import {LinkButton} from '@sentry/scraps/button';
+import {Badge} from '@sentry/scraps/badge/badge';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
-import {IconGithub} from 'sentry/icons';
+import {IconGithub} from 'sentry/icons/iconGithub';
 import * as Stories from 'sentry/stories';
 import {isMDXStory} from 'sentry/stories/view/useStoriesLoader';
 import {useStory} from 'sentry/stories/view/useStory';

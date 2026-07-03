@@ -1,13 +1,13 @@
 import {useEffect, useEffectEvent} from 'react';
 import {Outlet, useOutletContext} from 'react-router-dom';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {navigateTo} from 'sentry/actionCreators/navigation';
 import {AnalyticsArea} from 'sentry/components/analyticsArea';
 import {EmptyMessage} from 'sentry/components/emptyMessage';
-import {IconProject} from 'sentry/icons';
+import {IconProject} from 'sentry/icons/iconProject';
 import {t} from 'sentry/locale';
 import type {Project} from 'sentry/types/project';
 import {useRouteAnalyticsParams} from 'sentry/utils/routeAnalytics/useRouteAnalyticsParams';

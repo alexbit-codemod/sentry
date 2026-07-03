@@ -1,7 +1,7 @@
 import React from 'react';
 
-import type {AlertProps} from '@sentry/scraps/alert';
-import {Alert} from '@sentry/scraps/alert';
+import type {AlertProps} from '@sentry/scraps/alert/alert';
+import {Alert} from '@sentry/scraps/alert/alert';
 
 import * as Layout from 'sentry/components/layouts/thirds';
 import {SearchBar} from 'sentry/components/searchBar';

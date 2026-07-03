@@ -2,8 +2,8 @@ import {useCallback, useMemo, useRef, useState} from 'react';
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import ErrorBoundary from 'sentry/components/errorBoundary';
 import {
@@ -24,7 +24,10 @@ import {
   BreadcrumbSort,
 } from 'sentry/components/events/interfaces/breadcrumbs';
 import {useDrawer} from 'sentry/components/globalDrawer';
-import {IconClock, IconEllipsis, IconSearch, IconTimer} from 'sentry/icons';
+import {IconClock} from 'sentry/icons/iconClock';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconTimer} from 'sentry/icons/iconTimer';
 import {t, tct} from 'sentry/locale';
 import type {Event} from 'sentry/types/event';
 import type {Group} from 'sentry/types/group';

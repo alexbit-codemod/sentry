@@ -1,7 +1,7 @@
 import {useTheme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Container, type ContainerProps} from '@sentry/scraps/layout';
+import {Container, type ContainerProps} from '@sentry/scraps/layout/container';
 
 import {useHasPageFrameFeature} from 'sentry/views/navigation/useHasPageFrameFeature';
 

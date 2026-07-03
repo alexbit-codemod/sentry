@@ -12,8 +12,9 @@ import {useTextField} from '@react-aria/textfield';
 import {mergeRefs} from '@react-aria/utils';
 import type {KeyboardEvent} from '@react-types/shared';
 
-import {Input, useAutosizeInput} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
+import {Input} from '@sentry/scraps/input/input';
+import {useAutosizeInput} from '@sentry/scraps/input/useAutosizeInput';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 interface InputBoxProps {
   inputLabel: string;

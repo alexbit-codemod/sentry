@@ -3,7 +3,8 @@ import {keyframes} from '@emotion/react';
 import styled from '@emotion/styled';
 import {VisuallyHidden} from '@react-aria/visually-hidden';
 
-import {IconCheckmark, IconWarning} from 'sentry/icons';
+import {IconCheckmark} from 'sentry/icons/iconCheckmark';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {fadeOut, pulse} from 'sentry/styles/animations';
 
 const spin = keyframes`

@@ -2,11 +2,12 @@ import {Fragment} from 'react';
 import {css} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {openModal} from 'sentry/actionCreators/modal';
-import {IconEdit, IconStack} from 'sentry/icons';
+import {IconEdit} from 'sentry/icons/iconEdit';
+import {IconStack} from 'sentry/icons/iconStack';
 
 import {EditAdminOptionModal} from 'admin/components/editAdminOptionModal';
 import {PageHeader} from 'admin/components/pageHeader';

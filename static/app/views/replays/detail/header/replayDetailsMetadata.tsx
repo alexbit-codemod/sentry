@@ -1,4 +1,4 @@
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {ReplayMetaData} from 'sentry/components/replays/header/replayMetaData';

@@ -1,8 +1,8 @@
 import {Fragment, useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {CheckInPlaceholder} from 'sentry/components/checkInTimeline/checkInPlaceholder';
 import {CheckInTimeline} from 'sentry/components/checkInTimeline/checkInTimeline';
@@ -16,7 +16,7 @@ import {getTimeRangeFromEvent} from 'sentry/components/checkInTimeline/utils/get
 import {Overlay} from 'sentry/components/overlay';
 import {Panel} from 'sentry/components/panels/panel';
 import {useTimezone} from 'sentry/components/timezoneProvider';
-import {IconOpen} from 'sentry/icons';
+import {IconOpen} from 'sentry/icons/iconOpen';
 import {t} from 'sentry/locale';
 import {fadeIn} from 'sentry/styles/animations';
 import type {Event} from 'sentry/types/event';

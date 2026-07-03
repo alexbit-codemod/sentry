@@ -1,9 +1,9 @@
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
 
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {RELEASES_SORT_OPTIONS, ReleasesSortOption} from 'sentry/constants/releases';
-import {IconSort} from 'sentry/icons';
+import {IconSort} from 'sentry/icons/iconSort';
 import {t} from 'sentry/locale';
 
 interface ReleasesSortSelectProps {

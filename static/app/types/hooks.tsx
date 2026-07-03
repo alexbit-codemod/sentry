@@ -1,5 +1,5 @@
-import type {ButtonProps} from '@sentry/scraps/button';
-import type {SelectKey} from '@sentry/scraps/compactSelect';
+import type {ButtonProps} from '@sentry/scraps/button/button';
+import type {SelectKey} from '@sentry/scraps/compactSelect/compactSelect';
 
 import type {ChildrenRenderFn} from 'sentry/components/acl/feature';
 import type {Guide} from 'sentry/components/assistant/types';

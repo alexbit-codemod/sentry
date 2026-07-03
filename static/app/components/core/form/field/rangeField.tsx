@@ -2,8 +2,8 @@ import {Fragment} from 'react';
 import type {DistributedOmit} from 'type-fest';
 
 import {useAutoSaveContext} from '@sentry/scraps/form/autoSaveContext';
-import {Flex} from '@sentry/scraps/layout';
-import {Slider, type SliderProps} from '@sentry/scraps/slider';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Slider, type SliderProps} from '@sentry/scraps/slider/slider';
 
 import {BaseField, type BaseFieldProps} from './baseField';
 

@@ -1,21 +1,20 @@
 import {useState} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {ExternalLink} from '@sentry/scraps/link';
-import {Select} from '@sentry/scraps/select';
-import {Text} from '@sentry/scraps/text';
+import {Button} from '@sentry/scraps/button/button';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {ExternalLink} from '@sentry/scraps/link/link';
+import {Select} from '@sentry/scraps/select/select';
+import {Text} from '@sentry/scraps/text/text';
 
 import {openProjectCreationModal} from 'sentry/actionCreators/modal';
 import {IdBadge} from 'sentry/components/idBadge';
-import {
-  IconAdd,
-  IconArrow,
-  IconDelete,
-  IconGeneric,
-  IconOpen,
-  IconVercel,
-} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconArrow} from 'sentry/icons/iconArrow';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconGeneric} from 'sentry/icons/iconGeneric';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconVercel} from 'sentry/icons/iconVercel';
 import {t} from 'sentry/locale';
 
 import type {JsonFormAdapterFieldConfig} from './types';

@@ -1,7 +1,7 @@
 import {Fragment, useEffect} from 'react';
 import type {Location} from 'history';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import type {Organization} from 'sentry/types/organization';

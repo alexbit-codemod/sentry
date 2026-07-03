@@ -1,7 +1,7 @@
 import {Fragment, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {TextArea} from '@sentry/scraps/textarea';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import * as Storybook from 'sentry/stories';
 

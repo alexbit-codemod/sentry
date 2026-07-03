@@ -1,7 +1,7 @@
 import {useCallback, useMemo} from 'react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {updateProjects} from 'sentry/components/pageFilters/actions';
 import {t, tct} from 'sentry/locale';

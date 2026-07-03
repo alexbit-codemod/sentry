@@ -7,7 +7,7 @@ import {
   Grid,
   type GridProps,
   type GridPropsWithRenderFunction,
-} from '@sentry/scraps/layout';
+} from '@sentry/scraps/layout/grid';
 
 describe('Grid', () => {
   it('renders children', () => {

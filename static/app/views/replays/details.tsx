@@ -2,7 +2,7 @@ import {Fragment} from 'react';
 import styled from '@emotion/styled';
 import invariant from 'invariant';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {AnalyticsArea} from 'sentry/components/analyticsArea';
 import {FullViewport} from 'sentry/components/layouts/fullViewport';

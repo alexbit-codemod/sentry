@@ -18,7 +18,7 @@ import {getSeriesSelection, isChartHovered} from 'sentry/components/charts/utils
 import {LoadingIndicator} from 'sentry/components/loadingIndicator';
 import type {PlaceholderProps} from 'sentry/components/placeholder';
 import {Placeholder} from 'sentry/components/placeholder';
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import type {PageFilters} from 'sentry/types/core';
 import type {

@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {Form} from 'sentry/components/forms/form';
 import {NarrowLayout} from 'sentry/components/narrowLayout';

@@ -1,11 +1,14 @@
 import * as Sentry from '@sentry/react';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
-import type {MenuItemProps} from 'sentry/components/dropdownMenu';
 import {DropdownMenu} from 'sentry/components/dropdownMenu';
-import {IconDelete, IconDownload, IconEllipsis, IconUpload} from 'sentry/icons';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
+import {IconDelete} from 'sentry/icons/iconDelete';
+import {IconDownload} from 'sentry/icons/iconDownload';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconUpload} from 'sentry/icons/iconUpload';
 import {t} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {downloadObjectAsJson} from 'sentry/utils/downloadObjectAsJson';

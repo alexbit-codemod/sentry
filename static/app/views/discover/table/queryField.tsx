@@ -3,15 +3,15 @@ import {withTheme, type CSSObject, type Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 import cloneDeep from 'lodash/cloneDeep';
 
-import type {InputProps} from '@sentry/scraps/input';
-import {Input} from '@sentry/scraps/input';
-import type {ControlProps} from '@sentry/scraps/select';
-import {Select} from '@sentry/scraps/select';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import type {InputProps} from '@sentry/scraps/input/input';
+import {Input} from '@sentry/scraps/input/input';
+import type {ControlProps} from '@sentry/scraps/select/select';
+import {Select} from '@sentry/scraps/select/select';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import type {SingleValueProps} from 'sentry/components/forms/controls/reactSelectWrapper';
 import {components} from 'sentry/components/forms/controls/reactSelectWrapper';
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import {t} from 'sentry/locale';
 import {pulse} from 'sentry/styles/animations';
 import type {SelectValue} from 'sentry/types/core';

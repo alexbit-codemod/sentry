@@ -3,7 +3,7 @@ import styled from '@emotion/styled';
 
 import {FeatureDisabled} from 'sentry/components/acl/featureDisabled';
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconCursorArrow} from 'sentry/icons';
+import {IconCursorArrow} from 'sentry/icons/iconCursorArrow';
 import {t} from 'sentry/locale';
 import {useDeadRageSelectors} from 'sentry/utils/replays/hooks/useDeadRageSelectors';
 import {useOrganization} from 'sentry/utils/useOrganization';

@@ -1,9 +1,9 @@
 import {Fragment} from 'react';
 
-import {Stack} from '@sentry/scraps/layout';
+import {Stack} from '@sentry/scraps/layout/stack';
 
 import {ServiceIncidentDetails} from 'sentry/components/serviceIncidentDetails';
-import {IconFire} from 'sentry/icons';
+import {IconFire} from 'sentry/icons/iconFire';
 import {t} from 'sentry/locale';
 import type {StatuspageIncident} from 'sentry/types/system';
 import {useServiceIncidents} from 'sentry/utils/useServiceIncidents';

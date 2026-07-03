@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {TextOverflow} from 'sentry/components/textOverflow';
-import {IconFire} from 'sentry/icons';
+import {IconFire} from 'sentry/icons/iconFire';
 import {t, tct} from 'sentry/locale';
 import type {Thread} from 'sentry/types/event';
 import type {EntryData} from 'sentry/types/group';

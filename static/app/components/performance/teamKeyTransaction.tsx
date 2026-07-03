@@ -1,9 +1,9 @@
 import {useCallback, useMemo} from 'react';
 import styled from '@emotion/styled';
 
-import {TeamAvatar} from '@sentry/scraps/avatar';
-import type {MultipleSelectProps} from '@sentry/scraps/compactSelect';
-import {CompactSelect} from '@sentry/scraps/compactSelect';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import type {MultipleSelectProps} from '@sentry/scraps/compactSelect/compactSelect';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
 
 import type {TeamSelection} from 'sentry/components/performance/teamKeyTransactionsManager';
 import {t} from 'sentry/locale';

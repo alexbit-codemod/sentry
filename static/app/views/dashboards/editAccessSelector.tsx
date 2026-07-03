@@ -5,13 +5,15 @@ import debounce from 'lodash/debounce';
 import isEqual from 'lodash/isEqual';
 import sortBy from 'lodash/sortBy';
 
-import {AvatarList, CollapsedAvatars, TeamAvatar} from '@sentry/scraps/avatar';
-import {Tag} from '@sentry/scraps/badge';
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
-import {InnerWrap, LeadingItems} from '@sentry/scraps/menuListItem';
+import {AvatarList, CollapsedAvatars} from '@sentry/scraps/avatar/avatarList';
+import {TeamAvatar} from '@sentry/scraps/avatar/teamAvatar';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {InnerWrap, LeadingItems} from '@sentry/scraps/menuListItem/menuListItem';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {hasEveryAccess} from 'sentry/components/acl/access';
 import {UserBadge} from 'sentry/components/idBadge/userBadge';

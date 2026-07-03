@@ -1,4 +1,4 @@
-import {SelectAsync, type SelectAsyncControlProps} from '@sentry/scraps/select';
+import {SelectAsync, type SelectAsyncControlProps} from '@sentry/scraps/select/async';
 
 import {
   SelectField,

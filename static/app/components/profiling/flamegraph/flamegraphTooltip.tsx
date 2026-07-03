@@ -3,7 +3,7 @@ import styled from '@emotion/styled';
 import type {vec2} from 'gl-matrix';
 
 import {BoundTooltip} from 'sentry/components/profiling/boundTooltip';
-import {IconLightning} from 'sentry/icons';
+import {IconLightning} from 'sentry/icons/iconLightning';
 import {t, tn} from 'sentry/locale';
 import {defined} from 'sentry/utils';
 import {formatPercentage} from 'sentry/utils/number/formatPercentage';

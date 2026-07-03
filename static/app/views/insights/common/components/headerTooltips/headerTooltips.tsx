@@ -1,4 +1,4 @@
-import {ExternalLink} from '@sentry/scraps/link';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {t} from 'sentry/locale';
 import {MODULE_PRODUCT_DOC_LINKS} from 'sentry/views/insights/settings';

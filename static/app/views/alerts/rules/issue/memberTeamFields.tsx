@@ -1,7 +1,7 @@
 import {Component} from 'react';
 import styled from '@emotion/styled';
 
-import {Select} from '@sentry/scraps/select';
+import {Select} from '@sentry/scraps/select/select';
 
 import {PanelItem} from 'sentry/components/panels/panelItem';
 import SelectMembers from 'sentry/components/selectMembers';

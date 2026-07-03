@@ -1,4 +1,4 @@
-import type {AlertProps} from '@sentry/scraps/alert';
+import type {AlertProps} from '@sentry/scraps/alert/alert';
 
 import type {JsonFormAdapterFieldConfig} from 'sentry/components/backendJsonFormAdapter/types';
 import type {Field} from 'sentry/components/forms/types';

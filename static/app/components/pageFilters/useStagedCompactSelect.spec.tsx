@@ -3,9 +3,10 @@ import xor from 'lodash/xor';
 
 import {render, screen, userEvent, waitFor} from 'sentry-test/reactTestingLibrary';
 
-import {Checkbox} from '@sentry/scraps/checkbox';
-import {CompactSelect, MenuComponents} from '@sentry/scraps/compactSelect';
-import {Flex} from '@sentry/scraps/layout';
+import {Checkbox} from '@sentry/scraps/checkbox/checkbox';
+import {CompactSelect} from '@sentry/scraps/compactSelect/compactSelect';
+import {MenuComponents} from '@sentry/scraps/compactSelect/menuComponents';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {useStagedCompactSelect} from 'sentry/components/pageFilters/useStagedCompactSelect';
 

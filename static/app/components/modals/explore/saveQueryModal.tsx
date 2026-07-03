@@ -2,10 +2,10 @@ import {Fragment, useCallback, useState} from 'react';
 import styled from '@emotion/styled';
 import * as Sentry from '@sentry/react';
 
-import {Button} from '@sentry/scraps/button';
-import {Input} from '@sentry/scraps/input';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
+import {Button} from '@sentry/scraps/button/button';
+import {Input} from '@sentry/scraps/input/input';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {
   addErrorMessage,

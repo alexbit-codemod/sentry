@@ -1,10 +1,12 @@
 import styled from '@emotion/styled';
 import invariant from 'invariant';
 
-import {ProjectAvatar, UserAvatar} from '@sentry/scraps/avatar';
-import InteractionStateLayer from '@sentry/scraps/interactionStateLayer';
-import {Container, Flex} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {ProjectAvatar} from '@sentry/scraps/avatar/projectAvatar';
+import {UserAvatar} from '@sentry/scraps/avatar/userAvatar';
+import {InteractionStateLayer} from '@sentry/scraps/interactionStateLayer/interactionStateLayer';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Text} from '@sentry/scraps/text/text';
 
 import {TimeSince} from 'sentry/components/timeSince';
 import {IconCalendar} from 'sentry/icons/iconCalendar';

@@ -1,9 +1,9 @@
 import {keyframes} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 import {useSizeContext} from '@sentry/scraps/sizeContext';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {IconDefaultsProvider} from 'sentry/icons/useIconDefaults';
 

@@ -1,8 +1,8 @@
 import type {ReactNode} from 'react';
 import {Children, Fragment, useEffect} from 'react';
 
-import {Container} from '@sentry/scraps/layout';
-import {Heading} from '@sentry/scraps/text';
+import {Container} from '@sentry/scraps/layout/container';
+import {Heading} from '@sentry/scraps/text/heading';
 
 import {StoryHeading} from 'sentry/stories/view/storyHeading';
 

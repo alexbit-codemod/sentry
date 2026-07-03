@@ -2,7 +2,7 @@ import isPropValid from '@emotion/is-prop-valid';
 import styled from '@emotion/styled';
 
 import {growIn} from 'sentry/styles/animations';
-import type {StrictCSSObject, Theme} from 'sentry/utils/theme';
+import type {StrictCSSObject, SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 interface RadioProps extends Omit<
   React.InputHTMLAttributes<HTMLInputElement>,

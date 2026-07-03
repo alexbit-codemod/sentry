@@ -2,9 +2,9 @@ import {Fragment, useCallback} from 'react';
 import styled from '@emotion/styled';
 import type {Location} from 'history';
 
-import {Grid} from '@sentry/scraps/layout';
-import {TabList} from '@sentry/scraps/tabs';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {TabList} from '@sentry/scraps/tabs/tabList';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import Feature from 'sentry/components/acl/feature';
 import {GuideAnchor} from 'sentry/components/assistant/guideAnchor';

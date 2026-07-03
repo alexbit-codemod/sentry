@@ -1,5 +1,5 @@
-import {Button} from '@sentry/scraps/button';
-import {Grid} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Grid} from '@sentry/scraps/layout/grid';
 
 import {openDiffModal} from 'sentry/actionCreators/modal';
 import {Confirm} from 'sentry/components/confirm';

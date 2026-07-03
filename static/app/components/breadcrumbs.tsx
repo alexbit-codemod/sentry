@@ -1,12 +1,13 @@
 import {Fragment} from 'react';
 
-import {Container, Flex} from '@sentry/scraps/layout';
-import type {LinkProps} from '@sentry/scraps/link';
-import {Link} from '@sentry/scraps/link';
-import {Text} from '@sentry/scraps/text';
+import {Container} from '@sentry/scraps/layout/container';
+import {Flex} from '@sentry/scraps/layout/flex';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {Link} from '@sentry/scraps/link/link';
+import {Text} from '@sentry/scraps/text/text';
 
 import {extractSelectionParameters} from 'sentry/components/pageFilters/parse';
-import {IconSlashForward} from 'sentry/icons';
+import {IconSlashForward} from 'sentry/icons/iconSlashForward';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useLocation} from 'sentry/utils/useLocation';
 

@@ -1,11 +1,11 @@
 import {Fragment, useCallback, useRef} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import type {SelectKey} from '@sentry/scraps/compactSelect';
+import {Button} from '@sentry/scraps/button/button';
+import type {SelectKey} from '@sentry/scraps/compactSelect/compactSelect';
 
 import {GlobalModal} from 'sentry/components/globalModal';
-import {IconLightning} from 'sentry/icons';
+import {IconLightning} from 'sentry/icons/iconLightning';
 import {t} from 'sentry/locale';
 import {trackAnalytics} from 'sentry/utils/analytics';
 import {useOrganization} from 'sentry/utils/useOrganization';

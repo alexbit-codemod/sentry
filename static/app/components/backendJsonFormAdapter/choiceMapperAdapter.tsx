@@ -2,19 +2,21 @@ import {useState, type ReactNode} from 'react';
 import {useQuery} from '@tanstack/react-query';
 import type {DistributedPick} from 'type-fest';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 import {
   CompactSelect,
   type SelectOption,
   type SelectProps,
-} from '@sentry/scraps/compactSelect';
-import {Flex, Stack} from '@sentry/scraps/layout';
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Stack} from '@sentry/scraps/layout/stack';
 import {OverlayTrigger} from '@sentry/scraps/overlayTrigger';
-import {Select} from '@sentry/scraps/select';
-import {Text} from '@sentry/scraps/text';
+import {Select} from '@sentry/scraps/select/select';
+import {Text} from '@sentry/scraps/text/text';
 
 import {Client} from 'sentry/api';
-import {IconAdd, IconDelete} from 'sentry/icons';
+import {IconAdd} from 'sentry/icons/iconAdd';
+import {IconDelete} from 'sentry/icons/iconDelete';
 import {t} from 'sentry/locale';
 import {useApi} from 'sentry/utils/useApi';
 import {useDebouncedValue} from 'sentry/utils/useDebouncedValue';

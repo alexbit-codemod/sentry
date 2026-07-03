@@ -1,10 +1,10 @@
 import {useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {AnnotatedText} from 'sentry/components/events/meta/annotatedText';
-import {IconSliders} from 'sentry/icons';
+import {IconSliders} from 'sentry/icons/iconSliders';
 import {t} from 'sentry/locale';
 import type {Meta} from 'sentry/types/group';
 

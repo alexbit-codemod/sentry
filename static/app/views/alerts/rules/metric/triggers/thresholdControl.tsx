@@ -1,9 +1,9 @@
 import {Component} from 'react';
 import styled from '@emotion/styled';
 
-import {NumberDragInput} from '@sentry/scraps/input';
-import {Flex} from '@sentry/scraps/layout';
-import {Select} from '@sentry/scraps/select';
+import {NumberDragInput} from '@sentry/scraps/input/numberDragInput';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Select} from '@sentry/scraps/select/select';
 
 import {t} from 'sentry/locale';
 import type {ThresholdControlValue} from 'sentry/views/alerts/rules/metric/types';

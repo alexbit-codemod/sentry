@@ -4,9 +4,9 @@ import type {Location} from 'history';
 import isEqual from 'lodash/isEqual';
 import * as qs from 'query-string';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {Grid, type GridProps} from '@sentry/scraps/layout';
-import {SegmentedControl} from '@sentry/scraps/segmentedControl';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {Grid, type GridProps} from '@sentry/scraps/layout/grid';
+import {SegmentedControl} from '@sentry/scraps/segmentedControl/segmentedControl';
 
 import type {Client} from 'sentry/api';
 import {GroupList} from 'sentry/components/issues/groupList';

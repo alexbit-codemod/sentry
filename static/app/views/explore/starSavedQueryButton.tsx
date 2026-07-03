@@ -2,7 +2,7 @@ import {useEffect, useMemo, useState} from 'react';
 import * as Sentry from '@sentry/react';
 import debounce from 'lodash/debounce';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {addErrorMessage} from 'sentry/actionCreators/indicator';
 import {IconStar} from 'sentry/icons/iconStar';

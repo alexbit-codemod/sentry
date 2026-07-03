@@ -1,9 +1,9 @@
 import {useState} from 'react';
 import {useTheme} from '@emotion/react';
 
-import {Grid} from '@sentry/scraps/layout';
+import {Grid} from '@sentry/scraps/layout/grid';
 
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import {t} from 'sentry/locale';
 import {IssueType, type Group} from 'sentry/types/group';
 import {parseLinkHeader} from 'sentry/utils/parseLinkHeader';

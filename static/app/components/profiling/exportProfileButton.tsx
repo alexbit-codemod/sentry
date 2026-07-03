@@ -1,9 +1,9 @@
 import styled from '@emotion/styled';
 
-import type {LinkButtonProps} from '@sentry/scraps/button';
-import {LinkButton} from '@sentry/scraps/button';
+import type {LinkButtonProps} from '@sentry/scraps/button/linkButton';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
-import {IconDownload} from 'sentry/icons';
+import {IconDownload} from 'sentry/icons/iconDownload';
 import {t} from 'sentry/locale';
 import {useApi} from 'sentry/utils/useApi';
 import {useOrganization} from 'sentry/utils/useOrganization';

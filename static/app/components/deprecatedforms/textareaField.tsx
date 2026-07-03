@@ -1,4 +1,4 @@
-import {TextArea} from '@sentry/scraps/textarea';
+import {TextArea} from '@sentry/scraps/textarea/textarea';
 
 import InputField from 'sentry/components/deprecatedforms/inputField';
 import {withFormContext} from 'sentry/components/deprecatedforms/withFormContext';

@@ -3,8 +3,8 @@ import styled from '@emotion/styled';
 import {mergeRefs} from '@react-aria/utils';
 import type {Transition} from 'framer-motion';
 
-import {Button} from '@sentry/scraps/button';
-import {SlideOverPanel} from '@sentry/scraps/slideOverPanel';
+import {Button} from '@sentry/scraps/button/button';
+import {SlideOverPanel} from '@sentry/scraps/slideOverPanel/slideOverPanel';
 
 import type {DrawerOptions} from 'sentry/components/globalDrawer';
 import {IconClose} from 'sentry/icons/iconClose';

@@ -1,9 +1,11 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
-import {ExternalLink} from '@sentry/scraps/link';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
-import {IconBitbucket, IconGithub, IconGitlab} from 'sentry/icons';
+import {IconBitbucket} from 'sentry/icons/iconBitbucket';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconGitlab} from 'sentry/icons/iconGitlab';
 import type {PullRequest, Repository} from 'sentry/types/integrations';
 
 function renderIcon(repo: Repository) {

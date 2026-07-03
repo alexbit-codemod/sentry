@@ -1,5 +1,5 @@
-import {Flex} from '@sentry/scraps/layout';
-import {Switch} from '@sentry/scraps/switch';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Switch} from '@sentry/scraps/switch/switch';
 
 import {t} from 'sentry/locale';
 

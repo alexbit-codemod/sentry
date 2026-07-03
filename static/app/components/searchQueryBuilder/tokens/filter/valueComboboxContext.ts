@@ -1,6 +1,6 @@
 import {createContext, useContext, type RefObject} from 'react';
 
-import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect';
+import type {SelectOptionWithKey} from '@sentry/scraps/compactSelect/types';
 
 import {Token, type TokenResult} from 'sentry/components/searchSyntax/parser';
 

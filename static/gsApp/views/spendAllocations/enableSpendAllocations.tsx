@@ -1,7 +1,7 @@
 import type {Dispatch} from 'react';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import type {Client} from 'sentry/api';
 import {Panel} from 'sentry/components/panels/panel';

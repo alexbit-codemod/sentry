@@ -1,4 +1,4 @@
-import {IconChevron} from 'sentry/icons';
+import {IconChevron} from 'sentry/icons/iconChevron';
 import type {TableOrientation} from 'sentry/views/explore/metrics/hooks/useOrientationControl';
 
 export const HIDE_BUTTONS_BY_ORIENTATION: Record<

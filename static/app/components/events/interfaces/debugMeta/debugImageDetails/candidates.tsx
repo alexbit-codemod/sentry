@@ -4,9 +4,12 @@ import debounce from 'lodash/debounce';
 import isEqual from 'lodash/isEqual';
 import pick from 'lodash/pick';
 
-import {Button} from '@sentry/scraps/button';
-import type {SelectOption, SelectSection} from '@sentry/scraps/compactSelect';
-import {ExternalLink} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import type {
+  SelectOption,
+  SelectSection,
+} from '@sentry/scraps/compactSelect/compactSelect';
+import {ExternalLink} from '@sentry/scraps/link/link';
 
 import {SearchBarAction} from 'sentry/components/events/interfaces/searchBarAction';
 import {PanelTable} from 'sentry/components/panels/panelTable';

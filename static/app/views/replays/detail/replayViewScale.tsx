@@ -1,4 +1,4 @@
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {Placeholder} from 'sentry/components/placeholder';
 import {CountTooltipContent} from 'sentry/components/replays/countTooltipContent';

@@ -1,8 +1,8 @@
 import {useCallback} from 'react';
 import moment from 'moment-timezone';
 
-import {Button} from '@sentry/scraps/button';
-import {Link} from '@sentry/scraps/link';
+import {Button} from '@sentry/scraps/button/button';
+import {Link} from '@sentry/scraps/link/link';
 
 import {openModal} from 'sentry/actionCreators/modal';
 import {ConfigStore} from 'sentry/stores/configStore';

@@ -1,8 +1,8 @@
 import styled from '@emotion/styled';
 
-import {LinkButton} from '@sentry/scraps/button';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
-import {IconShow} from 'sentry/icons';
+import {IconShow} from 'sentry/icons/iconShow';
 import {t} from 'sentry/locale';
 import {useLocation} from 'sentry/utils/useLocation';
 

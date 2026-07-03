@@ -1,6 +1,6 @@
 import sortBy from 'lodash/sortBy';
 
-import {OrganizationAvatar} from '@sentry/scraps/avatar';
+import {OrganizationAvatar} from '@sentry/scraps/avatar/organizationAvatar';
 
 import {IdBadge} from 'sentry/components/idBadge';
 import {t} from 'sentry/locale';

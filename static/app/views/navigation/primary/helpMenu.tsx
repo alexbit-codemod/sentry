@@ -1,22 +1,20 @@
-import {Flex} from '@sentry/scraps/layout';
+import {Flex} from '@sentry/scraps/layout/flex';
 
 import {openHelpSearchModal} from 'sentry/actionCreators/modal';
-import type {MenuItemProps} from 'sentry/components/dropdownMenu';
-import {
-  IconBuilding,
-  IconDiscord,
-  IconDocs,
-  IconEllipsis,
-  IconGithub,
-  IconGlobe,
-  IconGroup,
-  IconMegaphone,
-  IconOpen,
-  IconQuestion,
-  IconSearch,
-  IconSentry,
-  IconSupport,
-} from 'sentry/icons';
+import type {MenuItemProps} from 'sentry/components/dropdownMenu/item';
+import {IconBuilding} from 'sentry/icons/iconBuilding';
+import {IconDiscord} from 'sentry/icons/iconDiscord';
+import {IconDocs} from 'sentry/icons/iconDocs';
+import {IconEllipsis} from 'sentry/icons/iconEllipsis';
+import {IconGithub} from 'sentry/icons/iconGithub';
+import {IconGlobe} from 'sentry/icons/iconGlobe';
+import {IconGroup} from 'sentry/icons/iconGroup';
+import {IconMegaphone} from 'sentry/icons/iconMegaphone';
+import {IconOpen} from 'sentry/icons/iconOpen';
+import {IconQuestion} from 'sentry/icons/iconQuestion';
+import {IconSearch} from 'sentry/icons/iconSearch';
+import {IconSentry} from 'sentry/icons/iconSentry';
+import {IconSupport} from 'sentry/icons/iconSupport';
 import {IconDefaultsProvider} from 'sentry/icons/useIconDefaults';
 import {t} from 'sentry/locale';
 import {ConfigStore} from 'sentry/stores/configStore';

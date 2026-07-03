@@ -1,7 +1,7 @@
 import {Fragment, useEffect, type ReactNode} from 'react';
 
-import {Switch} from '@sentry/scraps/switch';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {Switch} from '@sentry/scraps/switch/switch';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
 import {usePageFilters} from 'sentry/components/pageFilters/usePageFilters';
 import {t, tct} from 'sentry/locale';

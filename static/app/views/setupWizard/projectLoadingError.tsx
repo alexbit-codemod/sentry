@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 
-import {Alert} from '@sentry/scraps/alert';
-import {LinkButton} from '@sentry/scraps/button';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {LinkButton} from '@sentry/scraps/button/linkButton';
 
 import {LoadingError} from 'sentry/components/loadingError';
 import {t} from 'sentry/locale';

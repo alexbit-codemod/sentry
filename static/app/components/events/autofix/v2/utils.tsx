@@ -1,7 +1,7 @@
 import styled from '@emotion/styled';
 import {type MotionNodeAnimationOptions} from 'framer-motion';
 
-import {inlineCodeStyles} from '@sentry/scraps/code';
+import {inlineCodeStyles} from '@sentry/scraps/code/inlineCode';
 
 import {MarkedText} from 'sentry/utils/marked/markedText';
 import {testableTransition} from 'sentry/utils/testableTransition';

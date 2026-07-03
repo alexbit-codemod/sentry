@@ -1,7 +1,8 @@
 import {useTheme} from '@emotion/react';
 
-import {Flex, Grid} from '@sentry/scraps/layout';
-import {Text} from '@sentry/scraps/text';
+import {Flex} from '@sentry/scraps/layout/flex';
+import {Grid} from '@sentry/scraps/layout/grid';
+import {Text} from '@sentry/scraps/text/text';
 
 import {ErrorLevel} from 'sentry/components/events/errorLevel';
 import {ShortId} from 'sentry/components/group/inboxBadges/shortId';

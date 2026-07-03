@@ -3,7 +3,7 @@ import type {Location} from 'history';
 
 import {ErrorPanel} from 'sentry/components/charts/errorPanel';
 import {LoadingPanel} from 'sentry/components/charts/loadingPanel';
-import {IconWarning} from 'sentry/icons';
+import {IconWarning} from 'sentry/icons/iconWarning';
 import type {OrganizationSummary} from 'sentry/types/organization';
 import {defined} from 'sentry/utils';
 import {getApiUrl} from 'sentry/utils/api/getApiUrl';

@@ -11,11 +11,12 @@ import type {Node} from '@react-types/shared';
 import type {CollectionChildren} from '@react-types/shared/src/collections';
 import {LayoutGroup} from 'framer-motion';
 
-import {DO_NOT_USE_getButtonStyles} from '@sentry/scraps/button';
-import type {TooltipProps} from '@sentry/scraps/tooltip';
-import {Tooltip} from '@sentry/scraps/tooltip';
+import {DO_NOT_USE_getButtonStyles} from '@sentry/scraps/button/styles';
+import type {TooltipProps} from '@sentry/scraps/tooltip/tooltip';
+import {Tooltip} from '@sentry/scraps/tooltip/tooltip';
 
-import type {FormSize, Theme} from 'sentry/utils/theme';
+import type {FormSize} from 'sentry/utils/theme';
+import type {SentryTheme as Theme} from 'sentry/utils/theme/theme';
 
 type Priority = 'default' | 'primary';
 

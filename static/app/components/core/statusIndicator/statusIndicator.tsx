@@ -1,7 +1,7 @@
 import type {Theme} from '@emotion/react';
 import styled from '@emotion/styled';
 
-import {Container} from '@sentry/scraps/layout';
+import {Container} from '@sentry/scraps/layout/container';
 
 import {unreachable} from 'sentry/utils/unreachable';
 

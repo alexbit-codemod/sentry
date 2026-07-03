@@ -1,4 +1,4 @@
-import {ExternalLink, Link} from '@sentry/scraps/link';
+import {ExternalLink, Link} from '@sentry/scraps/link/link';
 
 import {tct} from 'sentry/locale';
 import {useOrganization} from 'sentry/utils/useOrganization';

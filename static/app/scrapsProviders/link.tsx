@@ -1,7 +1,8 @@
 import {useMemo} from 'react';
 import {Link as RouterLink} from 'react-router-dom';
 
-import {LinkBehaviorContextProvider, type LinkProps} from '@sentry/scraps/link';
+import type {LinkProps} from '@sentry/scraps/link/link';
+import {LinkBehaviorContextProvider} from '@sentry/scraps/link/linkBehaviorContext';
 
 import {preload} from 'sentry/router/preload';
 import {useRouteConfig} from 'sentry/router/routeConfigContext';

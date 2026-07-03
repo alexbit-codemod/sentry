@@ -1,5 +1,5 @@
-import {Tag} from '@sentry/scraps/badge';
-import {Container} from '@sentry/scraps/layout';
+import {Tag} from '@sentry/scraps/badge/tag';
+import {Container} from '@sentry/scraps/layout/container';
 
 export type RawFlag = {
   action: string;

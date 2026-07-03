@@ -1,15 +1,18 @@
 import {Fragment} from 'react';
 import {useTheme, type Theme} from '@emotion/react';
 
-import {Alert} from '@sentry/scraps/alert';
-import {Button} from '@sentry/scraps/button';
-import {CodeBlock} from '@sentry/scraps/code';
+import {Alert} from '@sentry/scraps/alert/alert';
+import {Button} from '@sentry/scraps/button/button';
+import {CodeBlock} from '@sentry/scraps/code/codeBlock';
 
 import {
   KeyValueData,
   type KeyValueDataContentProps,
 } from 'sentry/components/keyValueData';
-import {IconCodecov, IconEdit, IconSentry, IconSettings} from 'sentry/icons';
+import {IconCodecov} from 'sentry/icons/iconCodecov';
+import {IconEdit} from 'sentry/icons/iconEdit';
+import {IconSentry} from 'sentry/icons/iconSentry';
+import {IconSettings} from 'sentry/icons/iconSettings';
 import * as Storybook from 'sentry/stories';
 
 export default Storybook.story('KeyValueData', story => {

@@ -1,10 +1,10 @@
 import {useCallback, useState} from 'react';
 import styled from '@emotion/styled';
 
-import {Button} from '@sentry/scraps/button';
-import {Flex} from '@sentry/scraps/layout';
+import {Button} from '@sentry/scraps/button/button';
+import {Flex} from '@sentry/scraps/layout/flex';
 
-import {IconThumb} from 'sentry/icons';
+import {IconThumb} from 'sentry/icons/iconThumb';
 import {t} from 'sentry/locale';
 import type {Commit} from 'sentry/types/integrations';
 import type {Organization} from 'sentry/types/organization';

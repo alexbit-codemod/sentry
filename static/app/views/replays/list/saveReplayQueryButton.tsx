@@ -1,6 +1,6 @@
 import {useCallback} from 'react';
 
-import {Button} from '@sentry/scraps/button';
+import {Button} from '@sentry/scraps/button/button';
 
 import {openSaveQueryModal} from 'sentry/actionCreators/modal';
 import {t} from 'sentry/locale';
