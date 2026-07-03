@@ -1353,4 +1353,15 @@ export default typescript.config([
       'boundaries/element-types': 'off',
     },
   },
+  // TEMPORARY: Disable boundaries enforcement while evaluating debarrel impact.
+  // Removing barrel files rewrites imports to concrete modules (e.g.
+  // `@sentry/scraps/badge/tag`) instead of index entry points; boundaries
+  // intentionally restricts those deep imports today. Re-enable after the showcase.
+  {
+    name: 'TEMP/debarrel-showcase-disable-boundaries',
+    rules: {
+      'boundaries/element-types': 'off',
+      'boundaries/entry-point': 'off',
+    },
+  },
 ]);
