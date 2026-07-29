@@ -6,13 +6,12 @@ from functools import reduce
 from operator import or_
 from typing import Any
 
-from django.db.models import Subquery
 from django.db.models.query_utils import Q
 
+from sentry.constants import ObjectStatus
 from sentry.integrations.models.external_actor import ExternalActor
 from sentry.integrations.types import ExternalProviders
 from sentry.issues.ownership.grammar import parse_code_owners
-from sentry.models.organizationmember import OrganizationMember
 from sentry.models.organizationmemberteam import OrganizationMemberTeam
 from sentry.models.project import Project
 from sentry.models.team import Team
@@ -80,18 +79,23 @@ def build_codeowners_associations(
                 filter(lambda username: username.lower() == xa.external_name.lower(), usernames)
             )
 
+    project_team_ids = (
+        set(project.teams.values_list("id", flat=True))
+        if project.status == ObjectStatus.ACTIVE
+        else set()
+    )
+
+    team_ids_by_user_id: dict[int, set[int]] = defaultdict(set)
+    for user_id, team_id in OrganizationMemberTeam.objects.filter(
+        organizationmember__organization_id=project.organization_id,
+        organizationmember__user_id__in=list(user_ids_to_external_names.keys()),
+    ).values_list("organizationmember__user_id", "team_id"):
+        team_ids_by_user_id[user_id].add(team_id)
+
     for user in user_service.get_many(
         filter=dict(user_ids=list(user_ids_to_external_names.keys()))
     ):
-        organization_members_ids = OrganizationMember.objects.filter(
-            user_id=user.id, organization_id=project.organization_id
-        ).values_list("id", flat=True)
-        team_ids = OrganizationMemberTeam.objects.filter(
-            organizationmember_id__in=Subquery(organization_members_ids)
-        ).values_list("team_id", flat=True)
-        projects = Project.objects.get_for_team_ids(Subquery(team_ids))
-
-        if project in projects:
+        if team_ids_by_user_id[user.id] & project_team_ids:
             for external_name in user_ids_to_external_names[user.id]:
                 users_dict[external_name] = user.email
         else:
@@ -101,7 +105,7 @@ def build_codeowners_associations(
     for team in Team.objects.filter(id__in=list(team_ids_to_external_names.keys())):
         # make sure the sentry team has access to the project
         # tied to the codeowner
-        if project in team.get_projects():
+        if team.id in project_team_ids:
             for external_name in team_ids_to_external_names[team.id]:
                 teams_dict[external_name] = f"#{team.slug}"
         else:

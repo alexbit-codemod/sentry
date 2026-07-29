@@ -1,9 +1,9 @@
 import dataclasses
-from collections.abc import Mapping, MutableMapping, Sequence
+from collections import defaultdict
+from collections.abc import Iterable, Mapping, MutableMapping, Sequence
 from typing import Any
 
 from django.contrib.auth.models import AnonymousUser
-from django.db.models import QuerySet
 
 from sentry.api.serializers import Serializer, register
 from sentry.models.importchunk import BaseImportChunk, ControlImportChunkReplica, RegionImportChunk
@@ -29,7 +29,7 @@ class RelocationMetadata:
     imported_org_ids: list[int]
 
 
-def get_all_imported_ids_of_model(chunks: QuerySet[BaseImportChunk]) -> list[int]:
+def get_all_imported_ids_of_model(chunks: Iterable[BaseImportChunk]) -> list[int]:
     all_imported_ids = set()
     for chunk in chunks:
         all_imported_ids |= (
@@ -112,28 +112,44 @@ class RelocationSerializer(Serializer):
     def get_attrs(
         self, item_list: Sequence[Relocation], user: User | RpcUser | AnonymousUser, **kwargs: Any
     ) -> MutableMapping[Relocation, RelocationMetadata]:
+        # Pull down the "meta" users to finish building out the `RelocationMetadata`.
+        user_ids = {relocation.creator_id for relocation in item_list} | {
+            relocation.owner_id for relocation in item_list
+        }
+        meta_user_ids = [user_id for user_id in user_ids if user_id is not None]
+        users_by_id = (
+            {u.id: u for u in user_service.get_many(filter=dict(user_ids=meta_user_ids))}
+            if meta_user_ids
+            else {}
+        )
+
+        # If the Relocation has finished, we should be able to pull the imported user and org
+        # pks from the correct `ControlImportChunkReplica` and `RegionImportChunk` entries,
+        # respectively. If it has not yet completed the `IMPORTING` step, these will both be
+        # empty.
+        import_uuids = [str(relocation.uuid) for relocation in item_list]
+        user_import_chunks = defaultdict(list)
+        for chunk in ControlImportChunkReplica.objects.filter(
+            import_uuid__in=import_uuids, model="sentry.user"
+        ):
+            user_import_chunks[str(chunk.import_uuid)].append(chunk)
+        org_import_chunks = defaultdict(list)
+        for chunk in RegionImportChunk.objects.filter(
+            import_uuid__in=import_uuids, model="sentry.organization"
+        ):
+            org_import_chunks[str(chunk.import_uuid)].append(chunk)
+
         metadata_map = {}
         for relocation in item_list:
-            # Pull down the "meta" users to finish building out the `RelocationMetadata`.
-            user_ids = set()
-            user_ids.add(relocation.creator_id)
-            user_ids.add(relocation.owner_id)
-            users = user_service.get_many(filter=dict(user_ids=list(user_ids)))
-
-            # If the Relocation has finished, we should be able to pull the imported user and org
-            # pks from the correct `ControlImportChunkReplica` and `RegionImportChunk` entries,
-            # respectively. If it has not yet completed the `IMPORTING` step, these will both be
-            # empty.
-            user_import_chunks = ControlImportChunkReplica.objects.filter(
-                import_uuid=str(relocation.uuid), model="sentry.user"
-            )
-            org_import_chunks = RegionImportChunk.objects.filter(
-                import_uuid=str(relocation.uuid), model="sentry.organization"
-            )
+            import_uuid = str(relocation.uuid)
             metadata_map[relocation] = RelocationMetadata(
-                meta_users={u.id: u for u in users},
-                imported_user_ids=get_all_imported_ids_of_model(user_import_chunks),
-                imported_org_ids=get_all_imported_ids_of_model(org_import_chunks),
+                meta_users={
+                    user_id: users_by_id[user_id]
+                    for user_id in (relocation.creator_id, relocation.owner_id)
+                    if user_id in users_by_id
+                },
+                imported_user_ids=get_all_imported_ids_of_model(user_import_chunks[import_uuid]),
+                imported_org_ids=get_all_imported_ids_of_model(org_import_chunks[import_uuid]),
             )
 
         return metadata_map

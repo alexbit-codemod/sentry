@@ -1,12 +1,15 @@
 from __future__ import annotations
 
 import functools
+import operator
 from abc import abstractmethod
+from collections import defaultdict
 from collections.abc import Mapping, Sequence
 from datetime import datetime, timedelta
 from typing import Any, NamedTuple, NotRequired, Protocol, TypedDict
 
 from django.contrib.auth.models import AnonymousUser
+from django.db.models import Q
 from django.utils import timezone
 
 from sentry import features, release_health, tsdb
@@ -470,35 +473,69 @@ class StreamGroupSerializerSnuba(GroupSerializerSnuba, GroupStatsMixin):
                 attrs[item]["pluginIssues"] = plugin_issue_list
 
         if self._expand("integrationIssues"):
+            group_ids_by_linked_id: dict[int, set[int]] = defaultdict(set)
+            for group_id, linked_id in GroupLink.objects.filter(
+                group_id__in=[item.id for item in item_list]
+            ).values_list("group_id", "linked_id"):
+                group_ids_by_linked_id[linked_id].add(group_id)
+
+            external_issues = list(
+                ExternalIssue.objects.filter(id__in=list(group_ids_by_linked_id))
+            )
+            serialized_external_issues = serialize(
+                external_issues, serializer=ExternalIssueSerializer()
+            )
+            integration_issues_by_group_id: dict[int, list[Any]] = defaultdict(list)
+            for external_issue, serialized in zip(external_issues, serialized_external_issues):
+                for group_id in group_ids_by_linked_id[external_issue.id]:
+                    integration_issues_by_group_id[group_id].append(serialized)
+
             for item in item_list:
-                external_issues = ExternalIssue.objects.filter(
-                    id__in=GroupLink.objects.filter(group_id__in=[item.id]).values_list(
-                        "linked_id", flat=True
-                    ),
-                )
-                integration_issues = serialize(
-                    list(external_issues), serializer=ExternalIssueSerializer()
-                )
-                attrs[item]["integrationIssues"] = integration_issues
+                attrs[item]["integrationIssues"] = integration_issues_by_group_id[item.id]
 
         if self._expand("sentryAppIssues"):
+            platform_external_issues = list(
+                PlatformExternalIssue.objects.filter(group_id__in=[item.id for item in item_list])
+            )
+            serialized_platform_issues = serialize(
+                platform_external_issues, serializer=PlatformExternalIssueSerializer()
+            )
+            sentry_app_issues_by_group_id: dict[int, list[Any]] = defaultdict(list)
+            for platform_external_issue, serialized in zip(
+                platform_external_issues, serialized_platform_issues
+            ):
+                sentry_app_issues_by_group_id[platform_external_issue.group_id].append(serialized)
+
             for item in item_list:
-                platform_external_issues = PlatformExternalIssue.objects.filter(group_id=item.id)
-                sentry_app_issues = serialize(
-                    list(platform_external_issues), serializer=PlatformExternalIssueSerializer()
-                )
-                attrs[item]["sentryAppIssues"] = sentry_app_issues
+                attrs[item]["sentryAppIssues"] = sentry_app_issues_by_group_id[item.id]
 
         if self._expand("latestEventHasAttachments") and features.has(
             "organizations:event-attachments", item.project.organization
         ):
+            latest_events = {}
             for item in item_list:
                 latest_event = item.get_latest_event()
                 if latest_event is not None:
-                    num_attachments = EventAttachment.objects.filter(
-                        project_id=latest_event.project_id, event_id=latest_event.event_id
-                    ).count()
-                    attrs[item]["latestEventHasAttachments"] = num_attachments > 0
+                    latest_events[item] = latest_event
+
+            if latest_events:
+                event_filter = functools.reduce(
+                    operator.or_,
+                    (
+                        Q(project_id=event.project_id, event_id=event.event_id)
+                        for event in latest_events.values()
+                    ),
+                )
+                events_with_attachments = set(
+                    EventAttachment.objects.filter(event_filter).values_list(
+                        "project_id", "event_id"
+                    )
+                )
+                for item, latest_event in latest_events.items():
+                    attrs[item]["latestEventHasAttachments"] = (
+                        latest_event.project_id,
+                        latest_event.event_id,
+                    ) in events_with_attachments
 
         return attrs
 

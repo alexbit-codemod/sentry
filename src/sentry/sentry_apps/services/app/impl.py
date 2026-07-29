@@ -118,15 +118,21 @@ class DatabaseBackedAppService(AppService):
 
     def find_alertable_services(self, *, organization_id: int) -> list[RpcSentryAppService]:
         result: list[RpcSentryAppService] = []
-        for app in SentryApp.objects.filter(
-            installations__organization_id=organization_id,
-            is_alertable=True,
-            installations__status=SentryAppInstallationStatus.INSTALLED,
-            installations__date_deleted=None,
-        ).distinct("id"):
-            if SentryAppComponent.objects.filter(
-                sentry_app_id=app.id, type="alert-rule-action"
-            ).exists():
+        apps = list(
+            SentryApp.objects.filter(
+                installations__organization_id=organization_id,
+                is_alertable=True,
+                installations__status=SentryAppInstallationStatus.INSTALLED,
+                installations__date_deleted=None,
+            ).distinct("id")
+        )
+        app_ids_with_alert_rule_action = set(
+            SentryAppComponent.objects.filter(
+                sentry_app_id__in=[app.id for app in apps], type="alert-rule-action"
+            ).values_list("sentry_app_id", flat=True)
+        )
+        for app in apps:
+            if app.id in app_ids_with_alert_rule_action:
                 continue
             result.append(
                 RpcSentryAppService(
