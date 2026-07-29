@@ -297,8 +297,14 @@ class TraceEvent:
 
     def load_performance_issues(self, light: bool, snuba_params: SnubaParams) -> None:
         """Doesn't get suspect spans, since we don't need that for the light view"""
+        groups_by_id = {
+            group.id: group
+            for group in Group.objects.filter(
+                id__in=self.event["issue.ids"], project=self.event["project.id"]
+            )
+        }
         for group_id in self.event["issue.ids"]:
-            group = Group.objects.filter(id=group_id, project=self.event["project.id"]).first()
+            group = groups_by_id.get(group_id)
             if group is None:
                 continue
 

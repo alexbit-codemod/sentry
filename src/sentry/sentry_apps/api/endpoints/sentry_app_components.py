@@ -1,4 +1,5 @@
 import logging
+from collections import defaultdict
 
 import sentry_sdk
 from rest_framework.request import Request
@@ -63,20 +64,26 @@ class OrganizationSentryAppComponentsEndpoint(ControlSiloOrganizationEndpoint):
 
         with sentry_sdk.start_transaction(name="sentry.api.sentry_app_components.get"):
             with sentry_sdk.start_span(op="sentry-app-components.get_installs"):
-                installs = SentryAppInstallation.objects.get_installed_for_organization(
-                    organization.id
+                installs = list(
+                    SentryAppInstallation.objects.get_installed_for_organization(organization.id)
+                    .select_related("sentry_app")
+                    .order_by("pk")
+                )
+
+            with sentry_sdk.start_span(op="sentry-app-components.filter_components"):
+                components_queryset = SentryAppComponent.objects.filter(
+                    sentry_app_id__in=[install.sentry_app_id for install in installs]
                 ).order_by("pk")
 
+                if "filter" in request.GET:
+                    components_queryset = components_queryset.filter(type=request.GET["filter"])
+
+                components_by_app_id: dict[int, list[SentryAppComponent]] = defaultdict(list)
+                for component in components_queryset:
+                    components_by_app_id[component.sentry_app_id].append(component)
+
             for install in installs:
-                with sentry_sdk.start_span(op="sentry-app-components.filter_components"):
-                    _components = SentryAppComponent.objects.filter(
-                        sentry_app_id=install.sentry_app_id
-                    ).order_by("pk")
-
-                    if "filter" in request.GET:
-                        _components = _components.filter(type=request.GET["filter"])
-
-                for component in _components:
+                for component in components_by_app_id[install.sentry_app_id]:
                     with sentry_sdk.start_span(op="sentry-app-components.prepare_components"):
                         try:
                             SentryAppComponentPreparer(component=component, install=install).run()
