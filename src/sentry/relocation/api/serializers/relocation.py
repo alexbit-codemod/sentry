@@ -132,12 +132,12 @@ class RelocationSerializer(Serializer):
         for chunk in ControlImportChunkReplica.objects.filter(
             import_uuid__in=import_uuids, model="sentry.user"
         ):
-            user_import_chunks[chunk.import_uuid].append(chunk)
+            user_import_chunks[str(chunk.import_uuid)].append(chunk)
         org_import_chunks = defaultdict(list)
         for chunk in RegionImportChunk.objects.filter(
             import_uuid__in=import_uuids, model="sentry.organization"
         ):
-            org_import_chunks[chunk.import_uuid].append(chunk)
+            org_import_chunks[str(chunk.import_uuid)].append(chunk)
 
         metadata_map = {}
         for relocation in item_list:

@@ -473,11 +473,11 @@ class StreamGroupSerializerSnuba(GroupSerializerSnuba, GroupStatsMixin):
                 attrs[item]["pluginIssues"] = plugin_issue_list
 
         if self._expand("integrationIssues"):
-            group_ids_by_linked_id: dict[int, list[int]] = defaultdict(list)
+            group_ids_by_linked_id: dict[int, set[int]] = defaultdict(set)
             for group_id, linked_id in GroupLink.objects.filter(
                 group_id__in=[item.id for item in item_list]
             ).values_list("group_id", "linked_id"):
-                group_ids_by_linked_id[linked_id].append(group_id)
+                group_ids_by_linked_id[linked_id].add(group_id)
 
             external_issues = list(
                 ExternalIssue.objects.filter(id__in=list(group_ids_by_linked_id))
