@@ -25,13 +25,13 @@ export default Storybook.story('NegativeSpaceContainer', story => {
 
   story('Centered in a fixed space', () => (
     <NegativeSpaceContainer style={{width: '600px', height: '200px'}}>
-      <img src={bgPattern} />
+      <img alt="" src={bgPattern} />
     </NegativeSpaceContainer>
   ));
 
   story('Transparent Content', () => (
     <NegativeSpaceContainer>
-      <img src={onboardingFrameworkSelectionJavascript} />
+      <img alt="" src={onboardingFrameworkSelectionJavascript} />
     </NegativeSpaceContainer>
   ));
 });

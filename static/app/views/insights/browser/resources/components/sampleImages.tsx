@@ -252,6 +252,7 @@ function ImageContainer(props: {
           }}
         >
           <img
+            alt={fileName}
             data-test-id="sample-image"
             onError={handleError}
             src={src}

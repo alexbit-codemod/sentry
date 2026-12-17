@@ -23,7 +23,7 @@ export default Storybook.story('OnboardingPanel', story => {
           this:
         </p>
 
-        <OnboardingPanel image={<img src={emptyStateImg} />}>
+        <OnboardingPanel image={<img alt="" src={emptyStateImg} />}>
           <h3>What do users think?</h3>
           <p>
             You can't read minds. At least we hope not. Ask users for feedback on the
@@ -41,7 +41,7 @@ export default Storybook.story('OnboardingPanel', story => {
         </p>
         <p>The panel also automatically resizes correctly for narrow screens:</p>
         <Storybook.SizingWindow>
-          <OnboardingPanel image={<img src={emptyStateImg} />}>
+          <OnboardingPanel image={<img alt="" src={emptyStateImg} />}>
             <h3>What do users think?</h3>
             <p>
               You can't read minds. At least we hope not. Ask users for feedback on the

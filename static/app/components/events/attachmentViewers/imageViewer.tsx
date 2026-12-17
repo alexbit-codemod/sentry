@@ -10,6 +10,7 @@ type Props = Omit<ViewerProps, 'attachment'> & {
 export function ImageViewer({onLoad, onError, className, ...props}: Props) {
   return (
     <img
+      alt={props.attachment.name}
       className={className}
       data-test-id="image-viewer"
       src={`/api/0${getAttachmentUrl(props)}?download`}

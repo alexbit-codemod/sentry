@@ -365,6 +365,7 @@ function ResourceImage(props: {
       {showImage && !hasError ? (
         <ImageWrapper>
           <img
+            alt={fileName}
             data-test-id="sample-image"
             onError={() => setHasError(true)}
             src={src}
