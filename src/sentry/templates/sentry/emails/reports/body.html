@@ -532,7 +532,7 @@
       <div style="font-size: 14px; margin-left: auto; display: flex;">
         {% if a.p95_prev_week %}
         <span>{{a.p95_prev_week | duration}}</span>
-        <img src="{% absolute_asset_url 'sentry' 'images/email/arrow-right.png' %}" width="16px" height="16px" style="margin: 0 8px;">
+        <img alt="" src="{% absolute_asset_url 'sentry' 'images/email/arrow-right.png' %}" width="16px" height="16px" style="margin: 0 8px;">
         {% endif %}
         <span>{{a.p95 | duration}}</span>
       </div>

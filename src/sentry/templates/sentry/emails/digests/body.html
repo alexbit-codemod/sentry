@@ -12,7 +12,7 @@
     {{ block.super }}
     {% if not has_alert_integration %}
       <a href="{{ slack_link }}" class="btn btn-default integration-link">
-        <img src="{% absolute_asset_url 'sentry' 'images/email/slack-logo.png' %}" class="logo-small" />
+        <img alt="" src="{% absolute_asset_url 'sentry' 'images/email/slack-logo.png' %}" class="logo-small" />
         Set up in Slack
       </a>
     {% endif %}

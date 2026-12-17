@@ -131,7 +131,7 @@ def get_email_avatar(
                 if resp.status_code == 200:
                     # default to mm if including in emails
                     gravatar_url = get_gravatar_url(identifier, size=size)
-                    return format_html('<img class="avatar" src="{}">', gravatar_url)
+                    return format_html('<img alt="" class="avatar" src="{}">', gravatar_url)
     return get_letter_avatar(display_name, identifier, size, use_svg=False)
 
 
@@ -141,7 +141,7 @@ def get_platform_avatar(
 ) -> SafeString:
     # TODO: @taylangocmen add platformicons from package when available
     return format_html(
-        '<img class="avatar" src="https://raw.githubusercontent.com/getsentry/platformicons/master/svg/{display_name}.svg" height={size}>',
+        '<img alt="" class="avatar" src="https://raw.githubusercontent.com/getsentry/platformicons/master/svg/{display_name}.svg" height={size}>',
         display_name=display_name,
         size=size,
     )

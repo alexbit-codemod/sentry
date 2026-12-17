@@ -1,7 +1,7 @@
 {% load sentry_avatars %}
 <span class="avatar">
   {% if avatar_type == 'upload' %}
-    <img src="{% profile_photo_url user_id size %}">
+    <img alt="" src="{% profile_photo_url user_id size %}">
   {% else %}
     {% if for_email %}
       {% if avatar_type == 'letter_avatar' %}
@@ -11,7 +11,7 @@
       {% endif %}
     {% else %}
       {% if avatar_type == 'gravatar' %}
-        <img src="{% gravatar_url email size 'blank' %}">
+        <img alt="" src="{% gravatar_url email size 'blank' %}">
       {% else %}
           {% letter_avatar_svg display_name label size %}
       {% endif %}
