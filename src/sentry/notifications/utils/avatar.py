@@ -39,14 +39,14 @@ def get_sentry_avatar_url() -> str:
 def avatar_as_html(user: User | RpcUser | None, size: int = 20) -> SafeString:
     if not user:
         return format_html(
-            '<img class="avatar" src="{}" width="{}px" height="{}px" />',
+            '<img alt="" class="avatar" src="{}" width="{}px" height="{}px" />',
             get_sentry_avatar_url(),
             size,
             size,
         )
     avatar_type = user.get_avatar_type()
     if avatar_type == "upload":
-        return format_html('<img class="avatar" src="{}" />', get_user_avatar_url(user))
+        return format_html('<img alt="" class="avatar" src="{}" />', get_user_avatar_url(user))
     elif avatar_type == "letter_avatar":
         return get_email_avatar(user.get_display_name(), user.get_label(), size, False)
     else:

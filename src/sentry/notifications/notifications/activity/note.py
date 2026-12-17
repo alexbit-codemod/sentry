@@ -51,7 +51,7 @@ class NoteActivityNotification(GroupActivityNotification):
         if self.user:
             if self.user.get_avatar_type() == "upload":
                 return format_html(
-                    '<img class="avatar" src="{}">', get_user_avatar_url(self.user, 48)
+                    '<img alt="" class="avatar" src="{}">', get_user_avatar_url(self.user, 48)
                 )
             return format_html(fmt, avatar_as_html(self.user, 48))
         return format_html(description)

@@ -58,7 +58,7 @@
               <td class="avatar-column">
                 {% if user %}
                   {% if user.get_avatar_type == 'upload' %}
-                    <img class="avatar" src="{% profile_photo_url user.id 36 %}">
+                    <img alt="" class="avatar" src="{% profile_photo_url user.id 36 %}">
                   {% elif user.get_avatar_type == 'letter_avatar' %}
                     {% email_avatar user.get_display_name user.get_label 36 False %}
                   {% else %}
