@@ -173,5 +173,5 @@ export function ContextIcon({name, size: providedSize = 'xl'}: ContextIconProps)
   const extraCass = isDarkmode && INVERT_IN_DARKMODE.includes(name) ? darkCss : null;
   const imageName = getLogoImage(name);
 
-  return <img height={size} width={size} css={extraCass} src={imageName} />;
+  return <img alt={name} height={size} width={size} css={extraCass} src={imageName} />;
 }

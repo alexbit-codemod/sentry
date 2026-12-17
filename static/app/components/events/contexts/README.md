@@ -101,7 +101,7 @@ export function getFormattedContextData({}) {
 export function getContextIcon({}) {
   switch (type) {
     case 'my_context':
-      return <img src={'my-logo.svg'} size={iconSize} />;
+      return <img alt="" src={'my-logo.svg'} size={iconSize} />;
     // ...
   }
 }

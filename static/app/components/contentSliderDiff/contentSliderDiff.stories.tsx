@@ -39,8 +39,8 @@ export default Storybook.story('ContentSliderDiff', story => {
             </Flex>
           </ContentSliderDiff.Header>
           <ContentSliderDiff.Body
-            before={<img src={BadStackTraceExample} />}
-            after={<img src={GoodStackTraceExample} />}
+            before={<img alt="Stack trace before improvements" src={BadStackTraceExample} />}
+            after={<img alt="Stack trace after improvements" src={GoodStackTraceExample} />}
             minHeight="300px"
           />
         </div>

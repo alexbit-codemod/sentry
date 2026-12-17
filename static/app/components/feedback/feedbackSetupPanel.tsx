@@ -25,7 +25,7 @@ export function FeedbackSetupPanel() {
     <NoMarginPanel>
       <Container>
         <IlloBox>
-          <img src={feedbackOnboardingImg} />
+          <img alt="" src={feedbackOnboardingImg} />
         </IlloBox>
         <StyledBox>
           <Fragment>

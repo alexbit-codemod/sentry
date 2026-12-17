@@ -18,7 +18,7 @@ interface Props {
 
 export function PlatformPickerPanel({onSelect}: Props) {
   return (
-    <OnboardingPanel image={<img src={onboardingImg} />}>
+    <OnboardingPanel image={<img alt="" src={onboardingImg} />}>
       <OnboardingTitle>{t('Monitor Your Cron Jobs')}</OnboardingTitle>
       <p>
         {t(

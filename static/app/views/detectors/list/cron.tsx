@@ -153,7 +153,7 @@ function CronEmptyState() {
   };
 
   return (
-    <OnboardingPanel image={<img src={onboardingImg} />}>
+    <OnboardingPanel image={<img alt="" src={onboardingImg} />}>
       <Stack gap="2xl">
         <Stack gap="md">
           <Heading as="h1">{t('Monitor Your Cron Jobs')}</Heading>

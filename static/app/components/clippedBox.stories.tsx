@@ -22,7 +22,7 @@ export default Storybook.story('ClippedBox', story => {
       </p>
       <Storybook.SizingWindow>
         <ClippedBox>
-          <img src={onboardingFrameworkSelectionJavascript} height={300} />
+          <img alt="" src={onboardingFrameworkSelectionJavascript} height={300} />
         </ClippedBox>
       </Storybook.SizingWindow>
     </Fragment>
@@ -42,7 +42,7 @@ export default Storybook.story('ClippedBox', story => {
   story('Title', () => (
     <Storybook.SizingWindow>
       <ClippedBox title="This is the title">
-        <img src={onboardingFrameworkSelectionJavascript} height={300} />
+        <img alt="" src={onboardingFrameworkSelectionJavascript} height={300} />
       </ClippedBox>
     </Storybook.SizingWindow>
   ));
@@ -59,7 +59,7 @@ export default Storybook.story('ClippedBox', story => {
           ({showMoreButton}) => <CustomFade>{showMoreButton}</CustomFade>,
         ],
         children: [
-          <img key="img" src={onboardingFrameworkSelectionJavascript} height={150} />,
+          <img alt="" key="img" src={onboardingFrameworkSelectionJavascript} height={150} />,
         ],
       }}
       selectedProps={['buttonProps', 'clipFade']}
@@ -96,6 +96,7 @@ export default Storybook.story('ClippedBox', story => {
                     onSetRenderedHeight={setRenderedHeight}
                   >
                     <img
+                      alt=""
                       src={onboardingFrameworkSelectionJavascript}
                       height={imgHeight}
                     />
